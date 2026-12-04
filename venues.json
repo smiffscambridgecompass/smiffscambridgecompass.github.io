@@ -1,7 +1,7 @@
 {
  "meta": {
-  "checked": "2026-12-03",
-  "checkedLabel": "Thu 3 Dec 2026"
+  "checked": "2026-12-04",
+  "checkedLabel": "Fri 4 Dec 2026"
  },
  "venues": [
   {
@@ -28,7 +28,7 @@
    "offers": [
     "Greene King app Spin to Win: chance to win a main, pud or pint",
     "Chapel Down competition: chance to win an experience for two at Chapel Down Vineyard (T&Cs apply)",
-    "Christmas 2026: festive menus, Christmas Day menu and buffet menu"
+    "Christmas 2026: festive menus, Christmas Day menu, buffet menu and festive drinks"
    ],
    "eventsUrl": "https://www.greeneking.co.uk/pubs/cambridgeshire/eagle/whats-on",
    "amen": {
@@ -41,7 +41,7 @@
    "weekly": [
     {
      "day": "Sun",
-     "title": "Sunday roast (served 12-9pm)",
+     "title": "Sunday roast (kitchen 12-9pm)",
      "kind": "offer"
     }
    ],
@@ -100,11 +100,10 @@
     "src": "https://www.themillpubcambridge.com"
    },
    "offers": [
-    "Christmas Kindness charity raffle (£5 tickets, proceeds to charity), drawn in January",
-    "Festive menus for Christmas 2026"
+    "Christmas Kindness charity raffle with Wooden Spoon (£5 tickets, proceeds to charity), drawn in January",
+    "Winter cocktails and mulled wine"
    ],
-   "indie": false,
-   "checkSocials": "Website has no listings (What's On says no events in calendar this month)"
+   "indie": false
   },
   {
    "id": "anchor",
@@ -150,8 +149,8 @@
     "src": "https://www.anchorcambridge.com/"
    },
    "offers": [
-    "Festive season menus at The Anchor (no end date stated)",
-    "Live sport on Sky Sports and TNT Sports (no fixtures listed)"
+    "Festive menus (no details or end date stated)",
+    "Live sport on Sky Sports and TNT Sports (fixtures page did not load)"
    ],
    "indie": false,
    "group": "Greene King"
@@ -296,14 +295,13 @@
    "events": [
     {
      "date": "2026-12-13",
-     "title": "Carols at the Free Press, from 6pm (free, with mince pies, hot chocolate and mulled wine)",
+     "title": "Christmas carols, from 6pm (free mince pies, hot chocolate and mulled wine)",
      "kind": "event"
     }
    ],
    "indie": false,
    "group": "Greene King",
    "offers": [
-    "Christmas Pressed beef burger £16 on the menu",
     "Christmas hours: 24 Dec bar 12-5pm; closed 25-28 Dec; 31 Dec bar 12-8pm; closed 1 Jan"
    ]
   },
@@ -350,7 +348,7 @@
    "indie": false,
    "group": "Wells & Co",
    "offers": [
-    "Quizzes on selected Tuesdays, run by Cambridge University Quiz Society (dates on social media)",
+    "Quizzes on selected Tuesdays, run by Cambridge University Quiz Society, open to everyone",
     "Festive hours: open until 12:30am New Year's Eve; closed Christmas Day, Boxing Day and New Year's Day"
    ]
   },
@@ -450,7 +448,7 @@
      "kind": "quiz"
     }
    ],
-   "checkSocials": "Website has no listings (only a quiz-setters banner; no quiz night stated)"
+   "checkSocials": "Website has no listings (only a call for quiz setters)"
   },
   {
    "id": "castle-inn",
@@ -530,20 +528,14 @@
    "group": "Greene King",
    "offers": [
     "Spin to Win: newcomers can win a free main, pud or pint via the Greene King app",
-    "Chapel Down Vineyard experience for two prize competition (T&Cs apply)",
-    "Festive Fayre menu, 12 Nov 2026 to 3 Jan 2027, excl. Christmas Day and New Year's Eve (£5 deposit); festive buffet; festive cocktails",
-    "Greene King gift cards £5-£250"
+    "Festive Fayre menu, festive buffet and Christmas Day dinner (no prices shown)",
+    "Sunday roast"
    ],
    "weekly": [
     {
      "day": "Mon",
-     "title": "Pub quiz (tables from 5pm)",
+     "title": "Pub quiz",
      "kind": "quiz"
-    },
-    {
-     "day": "Sun",
-     "title": "Sunday roast (served 12-8:30pm, bookable)",
-     "kind": "offer"
     }
    ],
    "amen": {
@@ -554,11 +546,6 @@
    },
    "pos": "exact",
    "events": [
-    {
-     "date": "2026-12-25",
-     "title": "Christmas Day menu (£10 deposit; online bookings close 18 Dec)",
-     "kind": "event"
-    },
     {
      "date": "2027-03-17",
      "title": "St Patrick's Day",
@@ -588,8 +575,8 @@
    "lng": 0.127743,
    "group": "Greene King",
    "offers": [
-    "Spin to Win in the Greene King app: chance of a free food or drink item",
-    "Chapel Down competition: win an experience for two at Chapel Down Vineyard (T&Cs apply)",
+    "Spin to Win in the Greene King app: newcomers can win a main, pud or pint",
+    "Chapel Down competition (T&Cs apply)",
     "Book now for the festive period (Christmas quizzes and karaoke mentioned, no dates)"
    ],
    "amen": {
@@ -599,16 +586,6 @@
    },
    "pos": "exact",
    "events": [
-    {
-     "date": "2026-12-12",
-     "title": "Queer Beers (second Saturday of the month, evening)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-01-09",
-     "title": "Queer Beers (second Saturday of the month, evening)",
-     "kind": "event"
-    },
     {
      "date": "2027-03-17",
      "title": "St Patrick's Day",
@@ -643,11 +620,6 @@
      "day": "Thu",
      "title": "Cocktail Club: 2-for-1 cocktails 4-8pm",
      "kind": "offer"
-    },
-    {
-     "day": "Sun",
-     "title": "Sunday roast, 12-5pm (limited, booking advised)",
-     "kind": "offer"
     }
    ],
    "amen": {
@@ -658,8 +630,8 @@
    },
    "pos": "exact",
    "offers": [
-    "10% off meal and drinks on Cambridge United match days (show your ticket)",
-    "Matchday meal on CUFC game days: any burger, Greek skepasti or fish and chips plus any beer",
+    "10% off on Cambridge United match days (show your ticket)",
+    "Matchday meal before CUFC games: any burger, Greek skepasti or fish and chips plus any beer",
     "Live sport (Premier League, Champions League and more on TNT Sports); no fixtures listed",
     "Monday 2-for-1 pizza, Wed-Fri Greek Nights and Saturday happy hour (6-7pm half-price draught beer/cider) are paused for December, back January 2027"
    ],
@@ -668,7 +640,7 @@
    "events": [
     {
      "date": "2026-12-31",
-     "title": "New Year's Eve live music with The Lonely, from 9:15pm till 00:30 (free entry)",
+     "title": "New Year's Eve live music (free entry)",
      "kind": "music"
     }
    ]
@@ -695,8 +667,7 @@
    "lng": 0.119004,
    "offers": [
     "Kids' mains £6.95 (incl. 2 sides)",
-    "Christmas party menu 19 Nov-24 Dec (£15pp deposit, book via events@pintshop.co.uk)",
-    "New Year's Eve open till 1am"
+    "Basket meals at the bar, all £16.50"
    ],
    "amen": {
     "garden": true,
@@ -711,7 +682,7 @@
    "weekly": [
     {
      "day": "Sun",
-     "title": "Sunday menu (all day): 2 courses £33.50, 3 courses £38.50",
+     "title": "Sunday menu (all day): any starter, roast, pudding - 2 courses £33.50, 3 courses £38.50",
      "kind": "offer"
     }
    ],
@@ -741,7 +712,7 @@
    "weekly": [
     {
      "day": "Sun",
-     "title": "Sunday roasts",
+     "title": "Brewhouse Sundays: smoked meat, loaded Yorkies, Bloody Marys and Sunday roasts",
      "kind": "offer"
     }
    ],
@@ -760,17 +731,12 @@
     "src": "https://www.kingstbrewhousecambridge.co.uk/"
    },
    "offers": [
-    "Christmas 2026 bookings: party menus and private rooms (see website)",
+    "Christmas 2026 dining: see Christmas page for menus",
     "Christmas Kindness charity raffle (£5 tickets), drawn in January",
-    "Six Nations 2027 (February): book a match-day table",
-    "Festive hours: Christmas Eve 12-11pm, Christmas Day 12-6pm, Boxing Day 12-11pm, 27 Dec 11am-midnight, 28 Dec 10am-10pm, 29-30 Dec 12-11pm, New Year's Eve 12pm-1am, New Year's Day 12-11pm"
+    "Six Nations 2027 (February): book a table for your fixture",
+    "Weekend brunch and winter cocktails"
    ],
    "events": [
-    {
-     "date": "2026-12-15",
-     "title": "Festive Party Night",
-     "kind": "event"
-    },
     {
      "date": "2026-12-25",
      "title": "Christmas Day 4-Course Dinner",
@@ -778,17 +744,7 @@
     },
     {
      "date": "2026-12-31",
-     "title": "New Year's Eve: DJ 7pm-12:30am, spin-the-wheel giveaway, free bottle of Prosecco when you book a table (£5 pre-authorisation)",
-     "kind": "club"
-    },
-    {
-     "date": "2026-12-31",
      "title": "New Year's Eve Celebration",
-     "kind": "event"
-    },
-    {
-     "date": "2027-01-04",
-     "title": "Festive Party Night",
      "kind": "event"
     }
    ],
@@ -934,7 +890,7 @@
      "kind": "event"
     }
    ],
-   "checkSocials": "Events page out of date (latest listings July/August 2026); nothing current"
+   "checkSocials": "Events page out of date (latest listing 10 Aug 2026, last updated July 2026); nothing current"
   },
   {
    "id": "devonshire-arms",
@@ -999,7 +955,7 @@
    "weekly": [
     {
      "day": "Mon",
-     "title": "Quiz night, 8.30pm (£2)",
+     "title": "Quiz night, 8.30pm (£2; chocolate, cash or jackpot prizes)",
      "kind": "quiz"
     },
     {
@@ -1022,14 +978,14 @@
    "indie": false,
    "events": [
     {
-     "date": "2026-12-03",
-     "title": "Sam Ludwick, 8.30pm (free, musicians' collection)",
-     "kind": "music"
+     "date": "2026-12-05",
+     "title": "Mill Road Winter Fair, open all day from 10.30am (sausage baguettes, mulled wine & cider, mince pies)",
+     "kind": "event"
     },
     {
-     "date": "2026-12-05",
-     "title": "Mill Road Winter Fair, from 10.30am",
-     "kind": "event"
+     "date": "2026-12-07",
+     "title": "Quiz Night, 8.30pm (£2)",
+     "kind": "quiz"
     },
     {
      "date": "2026-12-08",
@@ -1052,13 +1008,23 @@
      "kind": "music"
     },
     {
+     "date": "2026-12-14",
+     "title": "Quiz Night, 8pm (£2)",
+     "kind": "quiz"
+    },
+    {
      "date": "2026-12-15",
      "title": "Poetry Open Mic, 7.30pm (free)",
      "kind": "event"
     },
     {
+     "date": "2026-12-16",
+     "title": "Language Swap, 7.30pm (free)",
+     "kind": "event"
+    },
+    {
      "date": "2026-12-17",
-     "title": "Carol Concert, 8pm (free)",
+     "title": "Carol Concert, 8pm (free; raffle for Jimmy's Nightshelter)",
      "kind": "music"
     }
    ]
@@ -1087,8 +1053,8 @@
     {
      "day": "Tue",
      "title": "Live music",
-     "by": "J",
-     "kind": "music"
+     "kind": "music",
+     "by": "J"
     }
    ],
    "events": [
@@ -1100,6 +1066,11 @@
     {
      "date": "2026-12-08",
      "title": "Sean O'Hanrahan's Flying Hammond Trio, 8:30-10:30pm (£7/£5 students)",
+     "kind": "music"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "Flying Hammond Trio: Winter Special (£7)",
      "kind": "music"
     },
     {
@@ -1168,19 +1139,9 @@
      "kind": "music"
     },
     {
-     "date": "2026-12-29",
-     "title": "Boozy Book Club (last Tuesday of the month)",
-     "kind": "event"
-    },
-    {
      "date": "2027-01-03",
      "title": "Sunday Session Nomads (traditional music), 2-5pm, free",
      "kind": "music"
-    },
-    {
-     "date": "2027-01-26",
-     "title": "Boozy Book Club (last Tuesday of the month)",
-     "kind": "event"
     },
     {
      "date": "2027-02-07",
@@ -1234,9 +1195,7 @@
     }
    ],
    "offers": [
-    "Loyalty card: earn points every visit, redeemable against your next bar bill",
-    "Christmas 2026 menu",
-    "Monthly karaoke (no dates given)"
+    "Christmas 2026 menu"
    ],
    "eventsUrl": "https://www.thealexcambridge.com/events/",
    "lat": 52.2038,
@@ -1370,38 +1329,10 @@
     "wc": true
    },
    "pos": "exact",
-   "weekly": [
-    {
-     "day": "Tue",
-     "title": "Tacoman food truck (from 5:30pm, most weeks)",
-     "kind": "event"
-    },
-    {
-     "day": "Wed",
-     "title": "Pizza Mondo food truck (from 5:30pm, most weeks)",
-     "kind": "event"
-    }
-   ],
    "offers": [
-    "Mikkeller Running Club (first Saturday of the month, 3pm): 10% off tap beer and soft drinks afterwards",
-    "Closed 25-26 December and 1 January"
+    "Mikkeller Running Club (first Saturday of the month, 3pm): 10% off tap beer and soft drinks afterwards"
    ],
    "events": [
-    {
-     "date": "2026-12-03",
-     "title": "Papas Locas food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-04",
-     "title": "Al Chile food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "Smash & Grab food truck (from 5:30pm)",
-     "kind": "event"
-    },
     {
      "date": "2026-12-05",
      "title": "Mikkeller Running Club, 3pm: 5k run, then 10% off tap beer and soft drinks",
@@ -1414,72 +1345,22 @@
     },
     {
      "date": "2026-12-10",
-     "title": "Tikka Tonic food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-10",
      "title": "Christmas Quiz (£2pp, teams up to 4; winners get their tab paid)",
      "kind": "quiz"
     },
     {
      "date": "2026-12-10",
-     "title": "Thirsty Boy 6 launch (Baron Brewing collab, Citra & Nelson Sauvin pale ale; can, keg and a little cask)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "Aunty Pams food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-12",
-     "title": "Hitwrap food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-14",
-     "title": "Daruma food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-17",
-     "title": "Azahar food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-18",
-     "title": "Wandering Yak food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-19",
-     "title": "Pasta Bar food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-24",
-     "title": "Christmas Eve: no food truck, open till 7pm",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Smash & Grab food truck (from 5:30pm)",
+     "title": "Thirsty Boy 6 launch (Baron Brewing collab; can, keg and a little cask)",
      "kind": "event"
     },
     {
      "date": "2026-12-31",
-     "title": "NYE Taco Party with Tacoman, 7pm-1am, food till 11pm (£40pp incl. welcome drink, sharing nachos and non-stop tacos, 18+)",
+     "title": "NYE Taco Party, 7pm-1am, food till 11pm (£40pp incl. welcome drink, nachos and non-stop tacos, 18+)",
      "kind": "event"
     },
     {
      "date": "2026-12-31",
      "title": "NYE Non-Stop Taco Party (£40)",
-     "kind": "club"
-    },
-    {
-     "date": "2027-01-02",
-     "title": "Smash & Grab food truck (from 5:30pm)",
      "kind": "event"
     },
     {
@@ -1488,109 +1369,9 @@
      "kind": "event"
     },
     {
-     "date": "2027-01-07",
-     "title": "Papas Locas food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-01-08",
-     "title": "Aunty Pams food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-01-09",
-     "title": "Hitwrap food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-01-15",
-     "title": "Wandering Yak food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-01-16",
-     "title": "Pasta Bar food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
      "date": "2027-01-19",
      "title": "Comical Reactions comedy night, 8pm (doors 7:30pm; tickets TBC)",
      "kind": "comedy"
-    },
-    {
-     "date": "2027-01-21",
-     "title": "Tikka Tonic food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-01-28",
-     "title": "Azahar food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-01-29",
-     "title": "Guerrilla Kitchen food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-01-30",
-     "title": "Steak & Honour food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-04",
-     "title": "Papas Locas food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-05",
-     "title": "Al Chile food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-06",
-     "title": "Smash & Grab food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-12",
-     "title": "Aunty Pams food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-13",
-     "title": "Hitwrap food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-18",
-     "title": "Tikka Tonic food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-19",
-     "title": "Wandering Yak food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-20",
-     "title": "Pasta Bar food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-25",
-     "title": "Azahar food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-26",
-     "title": "Guerrilla Kitchen food truck (from 5:30pm)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-27",
-     "title": "Steak & Honour food truck (from 5:30pm)",
-     "kind": "event"
     }
    ],
    "indie": true,
@@ -1737,57 +1518,43 @@
    "pos": "exact",
    "weekly": [
     {
+     "day": "Sun",
+     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider pint £4.50",
+     "kind": "offer"
+    },
+    {
      "day": "Mon",
-     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider £4.50",
+     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider pint £4.50",
      "kind": "offer"
     },
     {
      "day": "Tue",
-     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider £4.50",
+     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider pint £4.50",
      "kind": "offer"
     },
     {
      "day": "Wed",
-     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider £4.50",
+     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider pint £4.50",
      "kind": "offer"
     },
     {
      "day": "Thu",
-     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider £4.50",
+     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider pint £4.50",
      "kind": "offer"
     },
     {
      "day": "Fri",
-     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider £4.50",
+     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider pint £4.50",
      "kind": "offer"
     },
     {
      "day": "Sat",
      "title": "Live music 7-9pm, then DJ from 9pm",
      "kind": "music"
-    },
-    {
-     "day": "Sun",
-     "title": "Happy hour 5-10pm: 2 cocktails £12, house beer/cider £4.50",
-     "kind": "offer"
-    },
-    {
-     "day": "Wed",
-     "title": "Margs x Margs: Margherita pizza £5 + Margarita £5, open till close",
-     "kind": "offer"
-    },
-    {
-     "day": "Sun",
-     "title": "Industry Club: 40% off food & drink for hospitality workers (groups up to 6)",
-     "kind": "offer"
     }
    ],
    "indie": false,
-   "group": "Revolution Bars",
-   "offers": [
-    "Lunch: salad bowl or sandwich + soft drink £9.95, Mon-Fri until 5pm (+£2 for pint/wine)",
-    "Students: 50% off pizza plus 2-4-1 cocktails and discounted drinks, via the Revs app"
-   ]
+   "group": "Revolution Bars"
   },
   {
    "id": "grain-hop",
@@ -1812,9 +1579,11 @@
    "lng": 0.126708,
    "group": "Greene King",
    "offers": [
+    "Small plates: 3 for £18.95, 5 for £26.95, all day every day",
+    "Lunch offer Mon-Fri 12-4pm: main and a drink from £10.95",
+    "Shots: three for £9; bombs: two for £9",
     "Greene King app Spin to Win: chance to win a main, pud or pint",
-    "Lunch deals and shots & bombs (no prices listed)",
-    "Sunday roast, bingo, karaoke and shuffleboard (no days given)",
+    "Karaoke pods and bingo bookable (no days given)",
     "Christmas 2026 festive menus"
    ],
    "weekly": [
@@ -1915,10 +1684,16 @@
      "date": "2026-12-31",
      "title": "New Year's Eve: DJs on two floors (Terrace bar and The Loft), 9pm-3am (from £20, 200 tickets)",
      "kind": "club"
+    },
+    {
+     "date": "2026-12-31",
+     "title": "New Year's Eve at NOVI (£20)",
+     "kind": "club"
     }
    ],
    "indie": false,
-   "group": "Knight Pub Company"
+   "group": "Knight Pub Company",
+   "checkSocials": "Website could not be read (page came back empty)"
   },
   {
    "id": "alma",
@@ -1981,7 +1756,8 @@
     }
    ],
    "indie": false,
-   "group": "Greene King"
+   "group": "Greene King",
+   "checkSocials": "Website blocks automatic reading (firewall block page)"
   },
   {
    "id": "emperor",
@@ -2097,7 +1873,7 @@
    "offers": [
     "£10 classic cocktails",
     "Beer & Burger, Wine & Dine and Steak Night deals (days and prices not stated)",
-    "Festive menu (brochure on website)"
+    "Festive set menu and New Year's Eve set menu"
    ],
    "amen": {
     "garden": true,
@@ -2130,11 +1906,6 @@
    ],
    "src": "https://camra.org.uk/pubs/131242",
    "events": [
-    {
-     "date": "2026-12-03",
-     "title": "Trash Kit, with Blue Cinema",
-     "kind": "music"
-    },
     {
      "date": "2026-12-05",
      "title": "Countless Skies",
@@ -2396,7 +2167,7 @@
     },
     {
      "day": "Wed",
-     "title": "Quiz night (book a table in advance)",
+     "title": "Quiz night (email ahead to book a table)",
      "kind": "quiz"
     }
    ],
@@ -2423,13 +2194,8 @@
    "pos": "exact",
    "events": [
     {
-     "date": "2026-12-03",
-     "title": "Monthly tap takeover: 10 beers from one brewery, plus street food (first Thursday)",
-     "kind": "event"
-    },
-    {
      "date": "2026-12-04",
-     "title": "The Calling goth club night (first Friday)",
+     "title": "The Calling goth club night (first Friday, sometimes until 2am)",
      "kind": "club"
     },
     {
@@ -2449,12 +2215,12 @@
     },
     {
      "date": "2027-01-01",
-     "title": "The Calling goth club night (first Friday)",
+     "title": "The Calling goth club night (first Friday, sometimes until 2am)",
      "kind": "club"
     },
     {
      "date": "2027-01-07",
-     "title": "Monthly tap takeover: 10 beers from one brewery, plus street food (first Thursday)",
+     "title": "Monthly tap takeover: 10 kegs from one brewery (first Thursday)",
      "kind": "event"
     },
     {
@@ -2471,6 +2237,11 @@
      "date": "2027-01-31",
      "title": "Non de Script improvised comedy (last Sunday)",
      "kind": "comedy"
+    },
+    {
+     "date": "2027-02-04",
+     "title": "Monthly tap takeover: 10 kegs from one brewery (first Thursday)",
+     "kind": "event"
     }
    ],
    "indie": true
@@ -2550,7 +2321,7 @@
     }
    ],
    "offers": [
-    "Lunch Club Mon-Fri 12-5pm (T&Cs say 12-4pm): lunch dish, side and a drink from £10.95",
+    "Lunch Club Mon-Fri 12-5pm (T&Cs say 12-4pm): dish, side and a drink from £10.95",
     "Seniors deal (60+) Mon-Fri 12-5pm: 2 courses from £8.45 / 3 for £9.95 (page also shows £9.95 and £11.95 for 2 courses)",
     "Spin to Win on the Greene King app: win a free main, dessert or pint",
     "Christmas 2026 Festive Fayre menu and bookings"
@@ -2569,16 +2340,6 @@
    },
    "pos": "exact",
    "events": [
-    {
-     "date": "2026-12-31",
-     "title": "Comedy night (last Thursday of the month)",
-     "kind": "comedy"
-    },
-    {
-     "date": "2027-01-28",
-     "title": "Comedy night (last Thursday of the month)",
-     "kind": "comedy"
-    },
     {
      "date": "2027-03-17",
      "title": "St Patrick's Day",
@@ -2617,19 +2378,11 @@
     "wc": true
    },
    "pos": "exact",
-   "weekly": [
-    {
-     "day": "Sun",
-     "title": "Sunday roast (10am-5pm)",
-     "kind": "offer"
-    }
-   ],
    "indie": false,
    "group": "Young's",
    "offers": [
     "Christmas Kindness raffle for charity, drawn in January"
-   ],
-   "checkSocials": "Website has no listings (What's On calendar empty)"
+   ]
   },
   {
    "id": "smokeworks",
@@ -2744,7 +2497,7 @@
     "Kids eat for £1, Mon-Fri in school holidays",
     "Matchday Club: 10% off food and drink, free drink on sign-up",
     "Lunch deal: any sub, salad or personal pizza with a drink £8",
-    "Christmas menus available (Christmas at the Carpenter's Arms)",
+    "Christmas menus available",
     "Note: website says the kitchen is temporarily closed for maintenance (food offers may be affected)"
    ],
    "eventsUrl": "https://www.carpentersarmscambridge.com/whats-on-cambridge/",
@@ -2762,13 +2515,6 @@
    "notes": [
     "Website says the kitchen is temporarily closed for maintenance, so food deals may be paused",
     "Website says the kitchen is temporarily closed for maintenance"
-   ],
-   "events": [
-    {
-     "date": "2027-01-29",
-     "title": "Live music (last Friday of the month, per CAMRA)",
-     "kind": "music"
-    }
    ]
   },
   {
@@ -2788,21 +2534,6 @@
     "Club nights"
    ],
    "events": [
-    {
-     "date": "2026-12-03",
-     "title": "Dr Feelgood, support from The Lonely",
-     "kind": "music"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "Fatiha El-Ghorri: Cockney Stacking Doll (sold out)",
-     "kind": "comedy"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "Stu Hanna Songwriting Showcase",
-     "kind": "music"
-    },
     {
      "date": "2026-12-04",
      "title": "Funky Club x Total Arts Accessible Club Night (last few tickets)",
@@ -3724,11 +3455,6 @@
      "kind": "club"
     },
     {
-     "date": "2027-04-24",
-     "title": "Jacfest: The Cambridge Day Festival After Party",
-     "kind": "club"
-    },
-    {
      "date": "2027-04-25",
      "title": "Nick Sharratt's Once Upon A Drawalong (family)",
      "kind": "event"
@@ -3752,6 +3478,11 @@
      "date": "2027-04-29",
      "title": "Lucy Spraggan (just announced)",
      "kind": "music"
+    },
+    {
+     "date": "2027-04-29",
+     "title": "Spencer Jones: Dogs (just announced)",
+     "kind": "comedy"
     },
     {
      "date": "2027-04-30",
@@ -3817,6 +3548,11 @@
      "date": "2027-05-11",
      "title": "Caoilfhionn Rose",
      "kind": "music"
+    },
+    {
+     "date": "2027-05-11",
+     "title": "Jurassic (theatre)",
+     "kind": "event"
     },
     {
      "date": "2027-05-12",
@@ -4049,6 +3785,11 @@
      "kind": "music"
     },
     {
+     "date": "2027-10-11",
+     "title": "Laura Cox",
+     "kind": "music"
+    },
+    {
      "date": "2027-10-13",
      "title": "Patrick Spicer: The Big Daddy Spice Tour",
      "kind": "comedy"
@@ -4110,7 +3851,7 @@
     },
     {
      "date": "2028-02-11",
-     "title": "The Rezillos (just announced)",
+     "title": "The Rezillos + EXTC (just announced)",
      "kind": "music"
     },
     {
@@ -4145,11 +3886,6 @@
     "Comedy"
    ],
    "events": [
-    {
-     "date": "2026-12-03",
-     "title": "John Kearns and Jen Brister",
-     "kind": "comedy"
-    },
     {
      "date": "2026-12-05",
      "title": "The Australian Pink Floyd Show",
@@ -4268,11 +4004,6 @@
      "kind": "classical"
     },
     {
-     "date": "2027-02-10",
-     "title": "Academy of Ancient Music with Alexandra Nepomnyashchaya",
-     "kind": "classical"
-    },
-    {
      "date": "2027-03-02",
      "title": "Michael Collins & Talich Quartet (Cambridge Music Festival)",
      "kind": "classical"
@@ -4281,11 +4012,6 @@
      "date": "2027-03-16",
      "title": "Banff Mountain Film Festival World Tour",
      "kind": "event"
-    },
-    {
-     "date": "2027-04-21",
-     "title": "Academy of Ancient Music with Laurence Cummings",
-     "kind": "classical"
     },
     {
      "date": "2027-04-23",
@@ -4344,11 +4070,6 @@
      "date": "2027-04-29",
      "title": "Lanterns on the Lake, with CLOTH",
      "kind": "music"
-    },
-    {
-     "date": "2027-08-07",
-     "title": "Tom Robinson Band",
-     "kind": "music"
     }
    ],
    "src": "https://songkick.com/venues/3725494-storeys-field-centre",
@@ -4376,7 +4097,7 @@
    "events": [
     {
      "date": "2026-12-19",
-     "title": "Christmas Special, 7pm-midnight (from £7)",
+     "title": "Christmas Special pop-up, 7pm-midnight (from £7)",
      "kind": "club"
     },
     {
@@ -4580,8 +4301,7 @@
    "lat": 52.212509,
    "lng": 0.127546,
    "offers": [
-    "Closed 24 Dec-16 Jan for winter",
-    "Christmas menus throughout December: Christmas Corpus £175pp, Christmas Trinity £135pp"
+    "Closed 24 Dec-16 Jan for winter"
    ],
    "events": [
     {
@@ -4658,7 +4378,8 @@
      "title": "New Year's Eve Party, from 10pm (£60pp, £99 per couple)",
      "kind": "event"
     }
-   ]
+   ],
+   "checkSocials": "Website blocks automatic reading (HTTP 401)"
   },
   {
    "id": "ivy",
@@ -4678,7 +4399,7 @@
    ],
    "offers": [
     "Christmas set menu, until 29 Dec",
-    "Festive Afternoon Tea, daily until 29 Dec",
+    "Festive Afternoon Tea with a glass of Nyetimber, daily until 29 Dec",
     "£100 gift card comes with a Christmas Bear, a half bottle of Cuvée and £10 extra",
     "Live music programme daily until 11 Dec"
    ],
@@ -4693,7 +4414,7 @@
     },
     {
      "date": "2026-12-31",
-     "title": "New Year's Eve",
+     "title": "New Year's Eve (set menu)",
      "kind": "event"
     }
    ],
@@ -4722,19 +4443,14 @@
    "lng": 0.138464,
    "events": [
     {
-     "date": "2026-12-03",
-     "title": "Live music: Ted Morcaldi & Tom Rogerson, Gwydir St, 6-11pm",
-     "kind": "music"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "Pizza & Pottery at The Roastery, Shepreth, 6-9pm",
-     "kind": "event"
-    },
-    {
      "date": "2026-12-04",
      "title": "DJ Sessions: Found A Cure, Gwydir St, 6-11pm",
      "kind": "club"
+    },
+    {
+     "date": "2026-12-04",
+     "title": "Found a Cure: Jazz Vinyl Night (£8)",
+     "kind": "music"
     },
     {
      "date": "2026-12-05",
@@ -4755,31 +4471,6 @@
      "date": "2026-12-11",
      "title": "DJ Sessions: Freedom Sound!, Gwydir St, 6-11pm",
      "kind": "club"
-    },
-    {
-     "date": "2027-01-19",
-     "title": "Drink & Draw, Gwydir St, 6:30-8:30pm",
-     "kind": "event"
-    },
-    {
-     "date": "2027-02-09",
-     "title": "Drink & Draw, Gwydir St, 6:30-8:30pm",
-     "kind": "event"
-    },
-    {
-     "date": "2027-03-16",
-     "title": "Drink & Draw, Gwydir St, 6:30-8:30pm",
-     "kind": "event"
-    },
-    {
-     "date": "2027-04-20",
-     "title": "Drink & Draw, Gwydir St, 6:30-8:30pm",
-     "kind": "event"
-    },
-    {
-     "date": "2027-05-18",
-     "title": "Drink & Draw, Gwydir St, 6:30-8:30pm",
-     "kind": "event"
     }
    ],
    "weekly": [
@@ -4884,7 +4575,8 @@
      "title": "Student deal: 15% off, 3:30-7:45pm",
      "kind": "offer"
     }
-   ]
+   ],
+   "checkSocials": "Website has no listings (student deal details not shown on page)"
   },
   {
    "id": "navadhanya",
@@ -5033,7 +4725,7 @@
     "Live sport on Sky Sports & BT Sport: Premiership and Championship matches (fixtures on Facebook only)"
    ],
    "indie": false,
-   "checkSocials": "Website has no event listings or weekly deals (What's On page shows only opening hours; BOGOF burgers and live music not on site); mentions Barrel & Stone pizzas, Irish winter specials and Sky/BT sport without fixtures"
+   "checkSocials": "Website has no event listings or weekly deals; mentions Barrel & Stone pizzas, Irish winter specials and Sky/BT sport without fixtures"
   },
   {
    "id": "earl-beaconsfield",
@@ -5268,7 +4960,7 @@
    "weekly": [
     {
      "day": "Tue",
-     "title": "Quiz night, 9pm (£1pp, teams up to 6; round of drinks for winners, rollover cash jackpot)",
+     "title": "Quiz night, 9pm",
      "kind": "quiz"
     },
     {
@@ -5288,19 +4980,7 @@
     "sport": true
    },
    "pos": "exact",
-   "indie": false,
-   "events": [
-    {
-     "date": "2026-12-17",
-     "title": "Open mic night (third Thursday of the month, per CAMRA)",
-     "kind": "music"
-    },
-    {
-     "date": "2027-01-21",
-     "title": "Open mic night (third Thursday of the month, per CAMRA)",
-     "kind": "music"
-    }
-   ]
+   "indie": false
   },
   {
    "id": "tram-depot",
@@ -5338,27 +5018,7 @@
    "group": "Everards",
    "offers": [
     "Pizza & pies served all day every day"
-   ],
-   "events": [
-    {
-     "date": "2026-12-15",
-     "title": "Comedy night (third Tuesday of the month)",
-     "kind": "comedy"
-    },
-    {
-     "date": "2027-01-19",
-     "title": "Comedy night (third Tuesday of the month)",
-     "kind": "comedy"
-    }
-   ],
-   "weekly": [
-    {
-     "day": "Sun",
-     "title": "Jazz (Sunday evenings)",
-     "kind": "music"
-    }
-   ],
-   "checkSocials": "Website mentions a weekly speakeasy jazz jam and a monthly folk night but gives no days or dates; events diary doesn't load. Comedy night no longer mentioned."
+   ]
   },
   {
    "id": "mitre",
@@ -5416,6 +5076,7 @@
     "Christmas 2026: festive menus and bookings",
     "Christmas Kindness raffle for charity (draw in January)",
     "New Year's Eve celebration (details on website)",
+    "Winter Sips seasonal cocktails",
     "Six Nations 2027 on the big screen"
    ],
    "lat": 52.2141,
@@ -5488,7 +5149,7 @@
    },
    "pos": "exact",
    "indie": false,
-   "checkSocials": "Website blocks automatic reading (403); CAMRA page still lists Thursday quiz and Friday evening live music"
+   "checkSocials": "Website blocks automatic reading (403)"
   },
   {
    "id": "king-street-run",
@@ -5619,11 +5280,11 @@
    "lng": 0.118052,
    "group": "Greene King",
    "offers": [
-    "Students: 20% off",
+    "Students: 20% off food and drink with student discount card",
     "Spin to Win: free main, pudding or pint via the Greene King app",
     "Lunch deals and shots & bombs (no prices listed)",
-    "Live football, rugby, live music, karaoke and Christmas quizzes mentioned (no dates listed)",
-    "Christmas 2026 festive menus and buffets"
+    "Live sport on Sky Sports and TNT Sports; live music, karaoke and Christmas quizzes mentioned (no dates listed)",
+    "Festive drinks incl. Black Forest Margarita"
    ],
    "amen": {
     "garden": true,
@@ -5741,7 +5402,8 @@
     }
    ],
    "offers": [
-    "Festive food specials throughout November and December"
+    "Festive food specials throughout November and December",
+    "Six Nations rugby shown live, Feb-May (no fixtures listed)"
    ],
    "amen": {
     "garden": false,
@@ -5803,7 +5465,8 @@
     "Small plates: 3 for £17.45 or 5 for £25.45 (all day, every day)",
     "Shots 3 for £9; bombs 2 for £9",
     "Spin to Win on the Greene King app: win a main, pudding or pint",
-    "Festive menu and buffet menus available"
+    "Festive menu, buffets, Christmas quizzes and karaoke",
+    "TNT Sports shown; rugby live on the big screen"
    ],
    "src": "https://www.greeneking.co.uk/pubs/cambridgeshire/bath-house",
    "lat": 52.204089,
@@ -5852,7 +5515,7 @@
    "weekly": [
     {
      "day": "Wed",
-     "title": "Burger and a drink £9.95",
+     "title": "Any burger and a drink £9.95",
      "kind": "offer"
     },
     {
@@ -5867,14 +5530,14 @@
     }
    ],
    "offers": [
-    "Two mains for £15.95, all day Mon-Sat",
+    "Two mains for £15.95, Mon-Sat",
     "Lunch Club from £8.95, Mon-Sat 12-4pm",
     "3 small plates for £15.25, every day",
     "Seniors menu (over 60s) Mon-Fri until 5pm: 2 courses £7.95, 3 courses £8.95",
     "Any 3 shots for £6",
     "Spirit & mixer from £4.50",
-    "Christmas: Festive menu, Christmas Day menu, Breakfast with Santa and New Year's Eve (dates and prices not listed)",
-    "Live sport on Sky Sports & TNT Sports: football, rugby, F1, darts (no fixtures listed)"
+    "Christmas: festive menu, Christmas Day, Breakfast with Santa and New Year's Eve (dates and prices not listed)",
+    "Live sport on Sky Sports & TNT Sports: football, rugby, darts (no fixtures listed)"
    ],
    "src": "https://camra.org.uk/pubs/131494",
    "lat": 52.2276,
@@ -5918,7 +5581,7 @@
     "Family friendly"
    ],
    "offers": [
-    "Spin to Win: free main, pud or pint for Greene King app users (newcomers)",
+    "Spin to Win in the Greene King app: chance of a free main, pud or pint",
     "Festive Fayre menu (book ahead, £5 deposit)"
    ],
    "src": "https://www.greeneking.co.uk/pubs/cambridgeshire/robin-hood",
@@ -5986,7 +5649,7 @@
     },
     {
      "date": "2026-12-25",
-     "title": "Christmas Day menu (book ahead, £10 deposit per person)",
+     "title": "Christmas Day menu (book 11-23 Dec, £10 deposit per person)",
      "kind": "offer"
     },
     {
@@ -6288,7 +5951,7 @@
     "Weekend brunch: South Indian breakfast"
    ],
    "indie": false,
-   "checkSocials": "Website has no listings (What's On page empty; homepage mentions a quiz night but no day)"
+   "checkSocials": "Website has no listings (What's On page not found; homepage mentions a quiz night but no day)"
   },
   {
    "id": "king-street-cellar",
@@ -6311,13 +5974,6 @@
     "Online shop: 10% off your first online order with code FIRSTWINE10",
     "Online shop: free delivery on local orders over £20 (nationwide over £100)",
     "Tastings and Book & Wine Club listed on Eventbrite"
-   ],
-   "events": [
-    {
-     "date": "2026-12-03",
-     "title": "Book and Wine Club: a drinking club with books, 7pm",
-     "kind": "event"
-    }
    ],
    "notes": [
     "Smiff's tip: pick a bottle and drink it outside on King Street",
@@ -6362,20 +6018,12 @@
      "day": "Mon",
      "title": "Pub quiz",
      "kind": "quiz"
-    },
-    {
-     "day": "Fri",
-     "title": "DJ from 10pm",
-     "kind": "club"
-    },
-    {
-     "day": "Sat",
-     "title": "DJ from 10pm",
-     "kind": "club"
     }
    ],
    "offers": [
-    "Christmas menu 12 Nov-31 Dec (not Christmas Day)"
+    "Christmas menu 12 Nov-31 Dec (not Christmas Day)",
+    "Hot honey Chicken Bowl",
+    "Spritz cocktails (nine recipes)"
    ],
    "src": "https://camra.org.uk/pubs/131265",
    "lat": 52.2029,
@@ -6414,7 +6062,7 @@
    "weekly": [
     {
      "day": "Sat",
-     "title": "Rooftop brunch, 1-3pm",
+     "title": "Rooftop brunch (pizzas & Prosecco), 1-3pm",
      "kind": "offer"
     },
     {
@@ -6424,12 +6072,12 @@
     }
    ],
    "offers": [
-    "Christmas Kindness raffle: £5 tickets, proceeds to charity, draw in January"
+    "Christmas Kindness raffle: proceeds to charity, draw in January"
    ],
    "events": [
     {
      "date": "2026-12-31",
-     "title": "New Year's Eve: Monte Carlo on the Cam, blackjack, roulette, bubbles, bites and live music; mini golf until 11:45pm then midnight countdown in the Assembly Hall (tickets)",
+     "title": "New Year's Eve: Monte Carlo on the Cam, mini golf until 11:45pm then midnight countdown in the Assembly Hall (tickets)",
      "kind": "event"
     }
    ],
@@ -6479,24 +6127,12 @@
     }
    ],
    "offers": [
-    "Christmas Kindness raffle, £5 a ticket, drawn in January (proceeds to charity)",
-    "Christmas wreath-making workshop (date not listed)",
-    "Festive hours: Christmas Eve 9am-10pm, closed Christmas Day, Boxing Day and New Year's Day, 27-30 Dec 9am-11pm"
+    "Christmas Kindness raffle (with Wooden Spoon), £5 a ticket, drawn in January (proceeds to charity)"
    ],
    "events": [
     {
      "date": "2026-12-06",
-     "title": "Christmas Wreath Workshop",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-16",
-     "title": "Christmas Party Night (festive feast, live music and DJ)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve party (open 9am-1am)",
+     "title": "Christmas Wreath Workshop, afternoon",
      "kind": "event"
     }
    ],
@@ -6543,7 +6179,7 @@
     }
    ],
    "offers": [
-    "Lunch Card menu (lunchtime offer; no price listed)"
+    "Festive Party Menu 2026"
    ],
    "src": "https://camra.org.uk/pubs/131464",
    "lat": 52.207199,
@@ -6621,7 +6257,7 @@
    "events": [
     {
      "date": "2026-12-10",
-     "title": "Autreau de Champillon Champagne masterclass, 8pm (£40)",
+     "title": "Autreau de Champillon Champagne masterclass, 8pm (£40, 18+)",
      "kind": "event"
     }
    ],
@@ -6816,9 +6452,6 @@
      "kind": "offer"
     }
    ],
-   "offers": [
-    "Christmas set menu 23 Nov-24 Dec: 2 courses £31, 3 courses £39"
-   ],
    "events": [
     {
      "date": "2026-12-16",
@@ -6827,8 +6460,13 @@
     },
     {
      "date": "2026-12-31",
-     "title": "Masquerade New Year's Eve party with Rising Blues Band, 9:30pm till after midnight (free entry)",
+     "title": "Masquerade New Year's Eve party with The Rising Blues Band, 9:30pm till after midnight (free entry)",
      "kind": "music"
+    },
+    {
+     "date": "2026-12-31",
+     "title": "New Year's Eve Masquerade Party (Free)",
+     "kind": "club"
     }
    ],
    "src": "https://camra.org.uk/pubs/198836",
@@ -6922,7 +6560,7 @@
     "note": "Guinness is on their drinks list",
     "src": "https://www.northstarrestaurants.co.uk/_files/ugd/8f028f_e0f51778a4754eb384c01b977c85b44a.pdf"
    },
-   "checkSocials": "Website has no listings (only links to lunch set menu PDF and Christmas page)"
+   "checkSocials": "Website has no listings (opening hours and menu links only)"
   },
   {
    "id": "bar-oh",
@@ -6944,7 +6582,7 @@
    "weekly": [
     {
      "day": "Mon",
-     "title": "-OHpen Mic (performers arrive by 8:30pm; free drink for performers)",
+     "title": "-OHpen Mic",
      "kind": "music"
     },
     {
@@ -6995,7 +6633,7 @@
    },
    "pos": "exact",
    "indie": false,
-   "checkSocials": "Website has no event listings or regular nights (only raffle and festive hours)"
+   "checkSocials": "Website has no event listings or regular nights (only raffle and breakfast baps)"
   },
   {
    "id": "red-lion-cherry-hinton",
@@ -7046,11 +6684,6 @@
     }
    ],
    "events": [
-    {
-     "date": "2026-12-03",
-     "title": "Tottenham Hotspur v Fulham, 8pm (Sky Sports 1 Main Event)",
-     "kind": "sport"
-    },
     {
      "date": "2026-12-04",
      "title": "Bath Rugby v Bristol Bears, 7:45pm (TNT Sports 2)",
@@ -7171,10 +6804,7 @@
     "Garden"
    ],
    "offers": [
-    "Free glass of champagne when you register for Rewards",
-    "3 small plates and a bottle of wine for £35 (selected wines; +£5 for house Prosecco)",
-    "Cocktails 2 for £16, Mon-Fri all day (not 17-31 Dec)",
-    "Alcohol-free cocktails 2 for £8, Mon-Fri"
+    "Free glass of champagne when you register (Rewards)"
    ],
    "src": "https://camra.org.uk/pubs/131504",
    "lat": 52.176556,
@@ -7186,14 +6816,7 @@
     "sport": false
    },
    "group": "Mitchells & Butlers",
-   "indie": false,
-   "weekly": [
-    {
-     "day": "Fri",
-     "title": "Sparkling Fridays: 30% off champagne and sparkling wine via Rewards app (not 18 or 25 Dec)",
-     "kind": "offer"
-    }
-   ]
+   "indie": false
   },
   {
    "id": "hudsons",
@@ -7211,6 +6834,21 @@
     "Real ales"
    ],
    "events": [
+    {
+     "date": "2026-12-05",
+     "title": "Clean Sneak, live music, 7:30-10:30pm (free)",
+     "kind": "music"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "The Sound Of Pop Art, live music, 7:30-10:30pm (free)",
+     "kind": "music"
+    },
+    {
+     "date": "2026-12-19",
+     "title": "Allotment, live music, 7:30-10pm (free)",
+     "kind": "music"
+    },
     {
      "date": "2027-01-06",
      "title": "Hudson's Quiz Night (first Wednesday of the month), 7-9:30pm",
@@ -7242,7 +6880,7 @@
    "weekly": [
     {
      "day": "Sat",
-     "title": "Live music",
+     "title": "Live music, 7:30pm (free)",
      "kind": "music"
     }
    ]
@@ -7359,23 +6997,13 @@
    "events": [
     {
      "date": "2026-12-05",
-     "title": "Breakfast with Santa, 11am-2pm (book ahead)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-05",
-     "title": "Wreath making workshop, 3pm (book ahead)",
+     "title": "Breakfast with Santa, 11am-2pm (tickets online)",
      "kind": "event"
     },
     {
      "date": "2026-12-15",
      "title": "Festive quiz, 7:30pm (cash entry, no booking needed)",
      "kind": "quiz"
-    },
-    {
-     "date": "2026-12-26",
-     "title": "Boxing Day barrel race (doors and breakfast 10am) + live music from The Pearson Brothers from 1:30pm",
-     "kind": "event"
     }
    ],
    "src": "https://camra.org.uk/pubs/131500",
@@ -7395,16 +7023,9 @@
    },
    "indie": false,
    "group": "Star Pubs (Heineken)",
-   "weekly": [
-    {
-     "day": "Sun",
-     "title": "Live music, Sunday evenings (per CAMRA)",
-     "kind": "music"
-    }
-   ],
    "offers": [
-    "Through December: Elf on the Shelf, Santa photo booth for your dog (donations to Woodgreen) and Memory Tree",
-    "Christmas bookings now open"
+    "Sunday lunch now served until 8pm",
+    "Christmas lunches and dinners bookable"
    ]
   },
   {
@@ -7446,14 +7067,7 @@
    "guinness": {
     "note": "Guinness is on their drinks list",
     "src": "https://therupertbrooke.com/wp-content/uploads/2025/06/Drinks-Menu-Website.pdf"
-   },
-   "events": [
-    {
-     "date": "2026-12-26",
-     "title": "Boxing Day Barrel Run (Grantchester); bookings taken from 1:30pm that day",
-     "kind": "event"
-    }
-   ]
+   }
   },
   {
    "id": "blue-ball",
@@ -7509,11 +7123,6 @@
     "Pool and darts"
    ],
    "events": [
-    {
-     "date": "2026-12-03",
-     "title": "Tottenham Hotspur v Fulham, 8pm (Sky Sports 1 Main Event)",
-     "kind": "sport"
-    },
     {
      "date": "2026-12-04",
      "title": "Bath Rugby v Bristol Bears, 7:45pm",
@@ -7620,45 +7229,8 @@
     "wc": false
    },
    "indie": false,
-   "weekly": [
-    {
-     "day": "Mon",
-     "title": "Free pool",
-     "kind": "event"
-    },
-    {
-     "day": "Tue",
-     "title": "Curry night with special offers",
-     "kind": "offer"
-    },
-    {
-     "day": "Wed",
-     "title": "Pizza night with special offers",
-     "kind": "offer"
-    },
-    {
-     "day": "Thu",
-     "title": "Pool league",
-     "kind": "event"
-    },
-    {
-     "day": "Fri",
-     "title": "Karaoke (evening)",
-     "kind": "event"
-    },
-    {
-     "day": "Sat",
-     "title": "Live music (night)",
-     "kind": "music"
-    },
-    {
-     "day": "Sun",
-     "title": "Bingo (evening)",
-     "kind": "event"
-    }
-   ],
    "offers": [
-    "Festive menu: two courses £21.95, three courses £24.95 (£10pp deposit)"
+    "Festive menu: two courses £21.95, three courses £24.95 (£10pp non-refundable deposit)"
    ]
   },
   {
@@ -7832,11 +7404,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-03",
-     "title": "Tottenham v Fulham, 8pm",
-     "kind": "sport"
-    },
-    {
      "date": "2026-12-05",
      "title": "Chelsea v Liverpool, 12:30pm",
      "kind": "sport"
@@ -7862,7 +7429,8 @@
     "sport": true
    },
    "group": "Greene King-owned, run independently",
-   "indie": false
+   "indie": false,
+   "checkSocials": "Website has no listings (points to Instagram for events; shows Sky Sports, TNT Sports and Prime Video)"
   },
   {
    "id": "architect",
@@ -7960,7 +7528,10 @@
     "dogs": true
    },
    "group": "Greene King",
-   "indie": false
+   "indie": false,
+   "offers": [
+    "Lebanese street food menu"
+   ]
   },
   {
    "id": "engineers-house",
@@ -8011,7 +7582,8 @@
    ],
    "offers": [
     "New winter menu"
-   ]
+   ],
+   "checkSocials": "Website has no listings (no events, regular nights or deals stated)"
   },
   {
    "id": "wrestlers",
@@ -8101,7 +7673,7 @@
    ],
    "offers": [
     "10% off collection orders placed by phone or at the bar",
-    "Live sport on Sky Sports, TNT Sports, DAZN and Prime Video; no fixture list, phone to check"
+    "Live sport on Sky Sports, TNT Sports, DAZN and Prime Video; no fixture list"
    ],
    "src": "https://camra.org.uk/pubs/131458",
    "lat": 52.2094,
@@ -8123,14 +7695,7 @@
    "guinness": {
     "note": "Guinness is on their drinks list",
     "src": "https://www.thecornerhousepub.co/menu?menu=drinks"
-   },
-   "weekly": [
-    {
-     "day": "Sun",
-     "title": "Free pool all day from midday",
-     "kind": "event"
-    }
-   ]
+   }
   },
   {
    "id": "earl-of-derby",
@@ -8206,7 +7771,7 @@
    "weekly": [
     {
      "day": "Sun",
-     "title": "Sunday roast: 2 courses from £29 or 3 for £35",
+     "title": "Sunday roast",
      "kind": "offer"
     }
    ],
@@ -8225,11 +7790,7 @@
     "wc": true,
     "note": "Side door with a ramp"
    },
-   "indie": true,
-   "offers": [
-    "Punt & Dine offer",
-    "Christmas 2026 menu"
-   ]
+   "indie": true
   },
   {
    "id": "plough-fen-ditton",
@@ -8346,7 +7907,7 @@
     "note": "Guinness is on their drinks list",
     "src": "https://thekingsheadfenditton.wordpress.com/"
    },
-   "checkSocials": "Website has no dated listings (quiz night and Sky Sports football mentioned in social posts, no dates)"
+   "checkSocials": "Website has no dated listings (quiz night and Sky Sports football mentioned in posts, no dates)"
   },
   {
    "id": "ancient-shepherds",
@@ -8391,7 +7952,7 @@
    },
    "indie": true,
    "offers": [
-    "Tasting menus: 3 courses £40, 5 courses £60, 7 courses £85 (wine flights extra)"
+    "Tasting menus: 3 courses £40, 5 courses £60, 7 courses £85 (wine flights £30/£50/£70)"
    ]
   },
   {
@@ -8566,11 +8127,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-03",
-     "title": "Bridgemas: Carols at Trinity, 5:30pm (free, unticketed)",
-     "kind": "classical"
-    },
-    {
      "date": "2026-12-12",
      "title": "Christingle with carols, 4pm",
      "kind": "classical"
@@ -8647,17 +8203,17 @@
    "events": [
     {
      "date": "2026-12-04",
-     "title": "Michaelhouse Singers, at Michaelhouse, 2:30pm",
+     "title": "Michaelhouse Singers, 2:30pm",
      "kind": "classical"
     },
     {
      "date": "2026-12-06",
-     "title": "Academy of Great St Mary's orchestral concert, 7:30pm (tickets)",
+     "title": "Academy of Great St Mary's concert, 7:30pm (tickets)",
      "kind": "classical"
     },
     {
      "date": "2026-12-08",
-     "title": "University Staff Carol Service, 4pm (all welcome)",
+     "title": "University Carol Service with Cambridge University Schola Cantorum, 4pm (free, all welcome)",
      "kind": "classical"
     },
     {
@@ -8682,24 +8238,24 @@
     },
     {
      "date": "2026-12-25",
-     "title": "Christmas Day: Holy Communion 8am; Choral Eucharist 10am; Choral Mattins 11:45am",
+     "title": "Christmas Day: Choral Eucharist 10am; Choral Mattins 11:45am",
      "kind": "classical"
     },
     {
      "date": "2026-12-27",
-     "title": "Sung Eucharist with carols, 10am; Evening Prayer 4pm",
+     "title": "Sung Eucharist with carols, 10am",
      "kind": "classical"
     },
     {
      "date": "2027-01-03",
-     "title": "Celebrating the Epiphany: Choral Eucharist 10am; Choral Evensong 4pm",
+     "title": "Epiphany: Choral Eucharist 10am; Choral Evensong 4pm",
      "kind": "classical"
     }
    ],
    "weekly": [
     {
      "day": "Fri",
-     "title": "Lunchtime recital, 1pm (free; not Aug/Sep; autumn series ended 27 Nov)",
+     "title": "Lunchtime recital, 1pm (free; not Aug/Sep)",
      "kind": "classical"
     }
    ],
@@ -8730,16 +8286,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-03",
-     "title": "Exhibition tour: Sunil Gupta, 1pm (free with exhibition ticket)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "New Music: Bozzini Quartet, 8pm",
-     "kind": "classical"
-    },
-    {
      "date": "2026-12-05",
      "title": "Guided House Tour, 11am-12pm",
      "kind": "event"
@@ -8748,6 +8294,11 @@
      "date": "2027-01-14",
      "title": "New Music: John Butcher (saxophone) and Angharad Davies (violin), 8pm",
      "kind": "classical"
+    },
+    {
+     "date": "2027-01-14",
+     "title": "John Butcher & Angharad Davies",
+     "kind": "music"
     },
     {
      "date": "2027-01-16",
@@ -8785,6 +8336,11 @@
      "kind": "classical"
     },
     {
+     "date": "2027-02-18",
+     "title": "GBSR Duo",
+     "kind": "classical"
+    },
+    {
      "date": "2027-03-04",
      "title": "The Jim and Helen Ede Concert: Nash Ensemble, 8pm",
      "kind": "classical"
@@ -8812,6 +8368,11 @@
     {
      "date": "2027-04-22",
      "title": "New Music: Manchester Collective, 8pm",
+     "kind": "classical"
+    },
+    {
+     "date": "2027-04-22",
+     "title": "Manchester Collective",
      "kind": "classical"
     },
     {
@@ -8874,13 +8435,6 @@
     "Choir of Peterhouse",
     "Visitors welcome at services"
    ],
-   "events": [
-    {
-     "date": "2026-12-03",
-     "title": "Christmas Carol Service, 6pm",
-     "kind": "classical"
-    }
-   ],
    "weekly": [
     {
      "day": "Wed",
@@ -8938,13 +8492,6 @@
    ],
    "notes": [
     "Choir page (sel.cam.ac.uk/node/137) gives Tue/Thu Evensong as 6.15pm; services page says 6.30pm"
-   ],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "Selwyn Carol Service, 6pm",
-     "kind": "classical"
-    }
    ]
   }
  ]
