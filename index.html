@@ -1192,6 +1192,52 @@ a.a2-go{text-decoration:none;display:inline-block}
 .news-go{display:inline-block;background:var(--ink);color:var(--panel);font-weight:600;text-decoration:none;border-radius:999px;padding:8px 16px;font-size:.92rem}
 .news-go:hover{filter:brightness(1.15)}
 .news-go:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Mill Road Winter Fair welcome pop-up */
+.mrf-back{position:fixed;inset:0;z-index:1600;background:rgb(20 28 20/.45);display:grid;place-items:center;padding:max(14px,env(safe-area-inset-top,0px)) 14px max(14px,env(safe-area-inset-bottom,0px));animation:mrfade .2s ease-out}
+.mrf-back[hidden]{display:none!important}
+.mrf{position:relative;width:100%;max-width:440px;max-height:calc(100dvh - 28px);overflow-y:auto;overscroll-behavior:contain;background:var(--panel);color:var(--ink);border:1.5px solid var(--ink);border-radius:20px 16px 22px 16px;box-shadow:0 18px 50px rgb(0 0 0/.3);padding:18px 16px 14px;animation:sheetup .26s cubic-bezier(.2,.8,.2,1)}
+.mrf-x{all:unset;position:sticky;top:0;float:right;margin:-6px -4px 0 8px;cursor:pointer;width:40px;height:40px;display:grid;place-items:center;border-radius:999px;background:var(--soft);color:var(--ink);font-size:1.5rem;line-height:1;z-index:2}
+.mrf-x:hover{background:var(--line)}
+.mrf-x:focus-visible,.mrf button:focus-visible,.mrf a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mrf-kick{margin:0;font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.mrf h2{font-family:var(--display);font-weight:400;font-size:1.55rem;line-height:1.15;margin:4px 0 6px}
+.mrf h2 span{background:linear-gradient(transparent 52%,#FFE45C 52%,#FFE45C 90%,transparent 90%);padding:0 2px;color:#2A3627}
+:root[data-theme="dark"] .mrf h2 span{color:var(--ink);background:linear-gradient(transparent 52%,rgb(255 228 92/.35) 52%,rgb(255 228 92/.35) 90%,transparent 90%)}
+#mrf-title:focus{outline:none}
+.mrf-sub{margin:0 0 12px;font-size:.92rem;line-height:1.4;color:var(--muted)}
+.mrf-near{all:unset;box-sizing:border-box;cursor:pointer;display:flex;width:100%;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:var(--panel);font-weight:600;font-size:1rem;border-radius:999px;padding:12px 16px;text-align:center}
+.mrf-near:hover{filter:brightness(1.15)}
+.mrf-near svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mrf-msg{margin:8px 2px 0;font-size:.88rem;color:var(--muted)}
+.mrf-msg[hidden]{display:none}
+.mrf-best{margin:10px 0 0;padding:10px 12px;border:1.5px dashed var(--ink);border-radius:14px;background:var(--bg)}
+.mrf-best[hidden]{display:none}
+.mrf-best p{margin:0 0 6px;font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.mrf h3{font-family:var(--display);font-weight:400;font-size:1.08rem;margin:16px 0 6px}
+.mrf ul{list-style:none;margin:0;padding:0}
+.mrf li+li{border-top:1px solid var(--soft)}
+.mrf-pub{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:2px 10px;width:100%;padding:9px 4px;border-radius:10px}
+.mrf-pub:hover{background:var(--soft)}
+.mrf-pub b{font-weight:600;font-size:.98rem}
+.mrf-pub .d{grid-column:2;grid-row:1;font-size:.8rem;color:var(--muted);white-space:nowrap;align-self:center}
+.mrf-pub .s{grid-column:1/-1;font-size:.84rem;color:var(--muted);line-height:1.35}
+.mrf-pub .on{color:var(--c-music);font-weight:500}
+.mrf-pub .cl{color:var(--warn)}
+.mrf-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.mrf-row>*{all:unset;box-sizing:border-box;cursor:pointer;flex:1 1 150px;text-align:center;border:1.5px solid var(--ink);border-radius:999px;padding:10px 12px;font-weight:600;font-size:.92rem;color:var(--ink);background:transparent}
+.mrf-row>.mrf-news{background:#FFE45C;color:#1F2A1D;border-color:#1F2A1D}
+.mrf-row>*:hover{filter:brightness(.96)}
+.mrf-skip{all:unset;cursor:pointer;display:block;margin:12px auto 2px;padding:6px 10px;font-size:.88rem;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+@keyframes mrfade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){.mrf-back,.mrf{animation:none}}
+/* newsletter link near the top of What's on */
+.newsbar{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:10px;width:100%;margin:10px 0 12px;padding:9px 14px;border:1.5px solid var(--ink);border-radius:999px;background:#FFE45C;color:#1F2A1D;font-weight:600;font-size:.92rem;text-decoration:none}
+.newsbar .nic{width:20px;height:20px;flex:none}
+.newsbar small{font-weight:400;opacity:.8;margin-left:auto;white-space:nowrap}
+@media (max-width:420px){.newsbar small{display:none}}
+.newsbar:hover{filter:brightness(.97)}
+.newsbar:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @keyframes sheetup{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
 @keyframes pop{from{transform:translateY(-4px) scale(.98);opacity:0}to{transform:none;opacity:1}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
@@ -1359,6 +1405,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!p.hidden){
   <div class="fsheet calsheet" id="calsheet" role="dialog" aria-modal="true" aria-labelledby="cal-title" hidden></div>
   <section class="a2hs" id="a2hs" aria-labelledby="a2-title" hidden></section>
   <section class="a2hs" id="newsp" aria-labelledby="np-title" hidden></section>
+  <div class="mrf-back" id="mrf" hidden><div class="mrf" role="dialog" aria-modal="true" aria-labelledby="mrf-title" id="mrfbox"></div></div>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1968,7 +2015,7 @@ function featuredSlot(onlyKind){
 }
 function renderWhatson(p){
   if(S.day&&S.day<T0)S.day=null;
-  const vs=visible();let out=gameRow()+sunBar()+tonightHtml(vs)+`<div class="kinds" role="group" aria-label="Filter listings">${KINDS.map(([k,l])=>`<button class="chip" data-kind="${k}" aria-pressed="${S.kind===k}">${l}</button>`).join("")}<button class="chip daypick" data-daypick aria-haspopup="dialog" aria-pressed="${!!S.day}">${CAL_ICO}${S.day?esc(dayName(S.day)):"Pick a day"}</button>${S.day?`<button class="chip dayx" data-dayclear aria-label="Show all upcoming days">&times;</button>`:""}</div>`+featuredSlot(true);
+  const vs=visible();let out=gameRow()+sunBar()+tonightHtml(vs)+newsBar()+`<div class="kinds" role="group" aria-label="Filter listings">${KINDS.map(([k,l])=>`<button class="chip" data-kind="${k}" aria-pressed="${S.kind===k}">${l}</button>`).join("")}<button class="chip daypick" data-daypick aria-haspopup="dialog" aria-pressed="${!!S.day}">${CAL_ICO}${S.day?esc(dayName(S.day)):"Pick a day"}</button>${S.day?`<button class="chip dayx" data-dayclear aria-label="Show all upcoming days">&times;</button>`:""}</div>`+featuredSlot(true);
   if(S.day&&S.kind!=="sport"){
     const d=pd(S.day),rows=[];
     vs.forEach(v=>onDay(v,d).forEach(e=>{if(kindPass(e))rows.push([v,e])}));
@@ -2523,7 +2570,7 @@ function laterNews(){if(!NP_MANUAL){nSave({until:Date.now()+14*864e5});gc("news/
 (function(){
   if(!newsDue())return;
   let tries=0;
-  const go=()=>{if(!$("fsheet").hidden&&++tries<20){setTimeout(go,3000);return}if($("newsp").hidden)showNews(false)};
+  const go=()=>{if((!$("fsheet").hidden||!$("mrf").hidden)&&++tries<20){setTimeout(go,3000);return}if($("newsp").hidden)showNews(false)};
   setTimeout(go,9000);
 })();
 document.addEventListener("click",e=>{
@@ -2545,7 +2592,7 @@ addEventListener("message",e=>{
   if(!a2Offer()||VISITS<2||newsDue())return;
   const s=a2Get();if(s.never||(s.until&&s.until>Date.now())||(s.n||0)>=3)return;
   let tries=0;
-  const go=()=>{if(!a2Offer())return;if(!$("fsheet").hidden&&++tries<20){setTimeout(go,3000);return}showA2hs(false)};
+  const go=()=>{if(!a2Offer())return;if((!$("fsheet").hidden||!$("mrf").hidden)&&++tries<20){setTimeout(go,3000);return}showA2hs(false)};
   setTimeout(go,9000);
 })();
 document.addEventListener("click",e=>{
@@ -2721,7 +2768,120 @@ function boot(data){
   }
   if(LAND&&$("landing")&&!$("landing").hidden&&!$("landing").querySelector(".ld-cs"))landShow(); /* fill in tonight's real numbers */
   if(LAND)try{history.replaceState({k:"landing",i:0},"",location.pathname)}catch(e){}
+  mrfMaybe();
 }
+
+/* ---------- Mill Road Winter Fair pop-up (Sat 5 Dec 2026) ----------
+   Shows once per visit up to and including MRF_UNTIL, and always when the link has ?s=millroad or ?mr=1.
+   Never shows when someone opens a pub's own link (?p=...). */
+const MRF_UNTIL="2026-12-06";
+const MRF_IDS=["live-let-live","salisbury-arms","six-bells","geldart","devonshire-arms","kingston-arms","alexandra-arms","cambridge-blue","white-swan","petersfield","calverleys","earl-beaconsfield","empress","royal-standard","brook"];
+const MRF_SK="smiff-mrf";
+let MRF_RET=null;
+const PIN_IC='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+function newsBar(){
+  if(!NEWS_URL)return "";
+  const inner=`${MAIL_IC}<span>Get the weekly newsletter</span><small>Free · gigs, quizzes, deals</small>`;
+  return PUBLIC&&NEWS_FORM?`<button class="newsbar" data-newsopen="topbar">${inner}</button>`:`<a class="newsbar" href="${esc(newsLink("topbar"))}" target="_blank" rel="noopener" data-news="topbar">${inner}<span class="sr-only"> (opens in a new tab)</span></a>`;
+}
+function mrfPubs(){
+  const vs=MRF_IDS.map(id=>BYID[id]).filter(Boolean);
+  if(LOC)vs.sort((a,b)=>distBetween(LOC,a)-distBetween(LOC,b));else vs.sort((a,b)=>a.lng-b.lng);
+  return vs;
+}
+function mrfToday(v){
+  const cn=closedNote(v);if(cn)return `<span class="cl">${esc(cn)}</span>`;
+  const t=onDay(v,TODAY).filter(e=>e.kind!=="sport").map(e=>e.title);
+  if(!t.length)return esc(v.address);
+  return `<span class="on">Today:</span> ${esc(t.slice(0,2).join(" · "))}${t.length>2?" +"+(t.length-2)+" more":""}`;
+}
+function mrfRow(v){
+  return `<li><button class="mrf-pub" data-mrv="${esc(v.id)}"><b>${esc(v.name)}</b><span class="d">${LOC?esc(walkLabel(distBetween(LOC,v)).split(" · ")[1]):"›"}</span><span class="s">${mrfToday(v)}</span></button></li>`;
+}
+function mrfFill(){
+  const fair=T0<="2026-12-05";
+  const pubs=mrfPubs();
+  $("mrfbox").innerHTML=`<button class="mrf-x" data-mrf="close" aria-label="Close and go to the full guide">×</button>
+  <p class="mrf-kick">${fair?"Mill Road Winter Fair · Sat 5 Dec":"Smiff's Cambridge Compass"}</p>
+  <h2 id="mrf-title" tabindex="-1"><span>Pubs on Mill Road</span></h2>
+  <p class="mrf-sub">${pubs.length} pubs on and just off Mill Road. Tap one for what's on, opening hours and directions.</p>
+  <button class="mrf-near" data-mrf="near">${PIN_IC}Find my closest pub</button>
+  <p class="mrf-msg" id="mrfmsg" role="status" hidden></p>
+  <div class="mrf-best" id="mrfbest" hidden></div>
+  <h3>${LOC?"Mill Road pubs, nearest first":"Mill Road pubs, town end first"}</h3>
+  <ul>${pubs.map(mrfRow).join("")}</ul>
+  <div class="mrf-row"><button data-mrf="map">See them on the map</button><button class="mrf-news" data-mrf="news">Get the weekly newsletter</button></div>
+  <button class="mrf-skip" data-mrf="close">Skip to the full Cambridge guide</button>`;
+}
+function mrfBest(){
+  if(!LOC)return;
+  const all=V.filter(v=>(v.cats||[]).includes("pub")&&!closedNote(v)).map(v=>[v,distBetween(LOC,v)]).sort((a,b)=>a[1]-b[1]);
+  if(!all.length)return;
+  const [v,m]=all[0];
+  const b=$("mrfbest");b.hidden=false;
+  b.innerHTML=`<p>Your closest pub</p><ul>${`<li><button class="mrf-pub" data-mrv="${esc(v.id)}"><b>${esc(v.name)}</b><span class="d">${esc(walkLabel(m).split(" · ")[1])}</span><span class="s">${mrfToday(v)}</span></button></li>`}</ul>`;
+}
+function mrfOpen(){
+  MRF_RET=document.activeElement;
+  mrfFill();$("mrf").hidden=false;document.body.style.overflow="hidden";
+  try{sessionStorage.setItem(MRF_SK,"1")}catch(e){}
+  gc("millroad/shown");
+  setTimeout(()=>{const t=$("mrf-title");if(t)t.focus({preventScroll:true})},30);
+}
+function mrfClose(how){
+  if($("mrf").hidden)return;
+  $("mrf").hidden=true;document.body.style.overflow="";
+  if(how)gc("millroad/"+how);
+  if(MRF_RET&&MRF_RET.focus&&MRF_RET!==document.body)try{MRF_RET.focus({preventScroll:true})}catch(e){}
+}
+function mrfMaybe(){
+  const force=QS&&(QS.get("s")==="millroad"||QS.get("mr")==="1");
+  if(QS&&QS.get("p"))return;
+  if(!force){
+    if(T0>MRF_UNTIL)return;
+    try{if(sessionStorage.getItem(MRF_SK))return}catch(e){}
+  }
+  mrfOpen();
+}
+function mrfNear(){
+  const msg=$("mrfmsg");
+  const say=t=>{msg.textContent=t;msg.hidden=!t};
+  if(!navigator.geolocation){say("Your browser can't share your location. Pick a pub from the list instead.");return}
+  say("Finding where you are…");gc("millroad/near");
+  navigator.geolocation.getCurrentPosition(pos=>{
+    LOC={lat:pos.coords.latitude,lng:pos.coords.longitude};S.near=true;
+    const far=distBetween(LOC,{lat:52.2053,lng:0.1218})>15000;
+    mrfFill();
+    const m2=$("mrfmsg");m2.textContent=far?"You look to be outside Cambridge, so the distances are long.":"";m2.hidden=!far;
+    mrfBest();
+    renderChips();render();drawPins();
+    const b=$("mrfbest");if(b)b.scrollIntoView({block:"nearest",behavior:RM.matches?"auto":"smooth"});
+  },err=>{
+    say(window.claude&&!PUBLIC?"Finding your location doesn't work inside Claude. It works on smiffs.uk.":err&&err.code===1?"Location is switched off for this site. Allow it in your browser settings, or pick a pub from the list.":"Couldn't find where you are just now. Pick a pub from the list instead.");
+  },{enableHighAccuracy:true,timeout:12000,maximumAge:60000});
+}
+$("mrf").addEventListener("click",e=>{
+  if(e.target===$("mrf")){mrfClose("backdrop");return}
+  const v=e.target.closest("[data-mrv]");
+  if(v){const id=v.dataset.mrv;mrfClose("pub/"+id);if(typeof landClose==="function")landClose();openVenue(id,true);return}
+  const b=e.target.closest("[data-mrf]");if(!b)return;
+  const a=b.dataset.mrf;
+  if(a==="close")mrfClose("close");
+  else if(a==="near")mrfNear();
+  else if(a==="map"){mrfClose("map");if(typeof landClose==="function")landClose();if(isMobile())setView("map");if(map){setTimeout(()=>{map.invalidateSize();moveMap([52.1995,0.1405],15.5)},80)}}
+  else if(a==="news"){mrfClose("news");showNews(true,"millroad")}
+});
+document.addEventListener("keydown",e=>{
+  if($("mrf").hidden)return;
+  if(e.key==="Escape"){e.preventDefault();mrfClose("esc");return}
+  if(e.key==="Tab"){
+    const f=[...$("mrfbox").querySelectorAll("button,a[href]")].filter(x=>x.offsetParent!==null);
+    if(!f.length)return;
+    const first=f[0],last=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+  }
+});
 initMap();
 fetch("stories.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.pubs){STORIES=j.pubs;if(S.view==="detail"&&S.sel)renderDetail(BYID[S.sel])}}).catch(()=>{});
 fetch("venues.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(boot).catch(()=>{
