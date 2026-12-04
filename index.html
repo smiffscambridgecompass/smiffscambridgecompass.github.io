@@ -1224,8 +1224,6 @@ a.a2-go{text-decoration:none;display:inline-block}
 .mrf-p:hover{border-color:var(--ink)}
 .mrf-p .n{flex:1;min-width:0}
 .mrf-p .m{font-size:.72rem;font-weight:500;color:var(--muted);white-space:nowrap}
-.mrf-p .st{color:#C8372D;font-size:.9rem}
-.mrf-p.fair{border-color:#C8372D;background:#FFF1EC}
 .mrf-row{display:flex;gap:8px;margin:12px 0 0}
 .mrf-row>*{all:unset;box-sizing:border-box;cursor:pointer;flex:1;text-align:center;border:1.5px solid var(--ink);border-radius:999px;padding:9px 8px;font-weight:600;font-size:.86rem;color:var(--ink)}
 .mrf-row>.mrf-news{background:#FFE45C;color:#1F2A1D;border-color:#1F2A1D}
@@ -2791,16 +2789,13 @@ function mrfPubs(){
   if(LOC)vs.sort((a,b)=>distBetween(LOC,a)-distBetween(LOC,b));else vs.sort((a,b)=>a.lng-b.lng);
   return vs;
 }
-function mrfFairDay(v){return listings(v).dated.some(e=>e.date==="2026-12-05"&&/winter fair/i.test(e.title))}
 function mrfShort(n){return n.replace(/^The /,"").replace(/ Brewery Tap$/,"")}
 function mrfCell(v){
-  const fair=mrfFairDay(v);
-  return `<li><button class="mrf-p${fair?" fair":""}" data-mrv="${esc(v.id)}" aria-label="${esc(v.name)}${fair?", fair-day special":""}"><span class="n">${esc(mrfShort(v.name))}</span>${fair?'<span class="st" aria-hidden="true">★</span>':""}${LOC?`<span class="m">${walkMin(distBetween(LOC,v))} min</span>`:""}</button></li>`;
+  return `<li><button class="mrf-p" data-mrv="${esc(v.id)}"><span class="n">${esc(mrfShort(v.name))}</span>${LOC?`<span class="m">${walkMin(distBetween(LOC,v))} min</span>`:""}</button></li>`;
 }
 function mrfWhen(){return T0==="2026-12-05"?"Today, Saturday 5 December":T0==="2026-12-04"?"Tomorrow, Saturday 5 December":"Saturday 5 December"}
 function mrfFill(){
   const pubs=mrfPubs();
-  const anyFair=pubs.some(mrfFairDay);
   let best="";
   if(LOC){
     const all=V.filter(v=>(v.cats||[]).includes("pub")&&!closedNote(v)).map(v=>[v,distBetween(LOC,v)]).sort((a,b)=>a[1]-b[1]);
@@ -2813,7 +2808,7 @@ function mrfFill(){
   <div class="mrf-body">
   ${best||`<button class="mrf-near" data-mrf="near">${PIN_IC}Find my closest pub</button>`}
   <p class="mrf-msg" id="mrfmsg" role="status" hidden></p>
-  <div class="mrf-lh"><h3>${pubs.length} Mill Road pubs</h3>${anyFair?`<span><b style="color:#C8372D">★</b> fair-day special</span>`:`<span>${LOC?"nearest first":"tap for what's on"}</span>`}</div>
+  <div class="mrf-lh"><h3>${pubs.length} Mill Road pubs</h3><span>${LOC?"nearest first":"tap for what's on"}</span></div>
   <ul class="mrf-grid">${pubs.map(mrfCell).join("")}</ul>
   <div class="mrf-row"><button data-mrf="map">See on the map</button><button class="mrf-news" data-mrf="news">Weekly newsletter</button></div>
   <button class="mrf-skip" data-mrf="close">Skip to the full Cambridge guide</button>
