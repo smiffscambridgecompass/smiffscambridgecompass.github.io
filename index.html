@@ -1193,42 +1193,44 @@ a.a2-go{text-decoration:none;display:inline-block}
 .news-go:hover{filter:brightness(1.15)}
 .news-go:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
-/* Mill Road Winter Fair welcome pop-up */
-.mrf-back{position:fixed;inset:0;z-index:1600;background:rgb(20 28 20/.45);display:grid;place-items:center;padding:max(14px,env(safe-area-inset-top,0px)) 14px max(14px,env(safe-area-inset-bottom,0px));animation:mrfade .2s ease-out}
+/* Mill Road Winter Fair welcome pop-up: one screen, no scrolling on phones */
+.mrf-back{position:fixed;inset:0;z-index:1600;background:rgb(20 28 20/.5);display:grid;place-items:center;padding:max(10px,env(safe-area-inset-top,0px)) 10px max(10px,env(safe-area-inset-bottom,0px));animation:mrfade .2s ease-out}
 .mrf-back[hidden]{display:none!important}
-.mrf{position:relative;width:100%;max-width:440px;max-height:calc(100dvh - 28px);overflow-y:auto;overscroll-behavior:contain;background:var(--panel);color:var(--ink);border:1.5px solid var(--ink);border-radius:20px 16px 22px 16px;box-shadow:0 18px 50px rgb(0 0 0/.3);padding:18px 16px 14px;animation:sheetup .26s cubic-bezier(.2,.8,.2,1)}
-.mrf-x{all:unset;position:sticky;top:0;float:right;margin:-6px -4px 0 8px;cursor:pointer;width:40px;height:40px;display:grid;place-items:center;border-radius:999px;background:var(--soft);color:var(--ink);font-size:1.5rem;line-height:1;z-index:2}
-.mrf-x:hover{background:var(--line)}
-.mrf-x:focus-visible,.mrf button:focus-visible,.mrf a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.mrf-kick{margin:0;font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.mrf h2{font-family:var(--display);font-weight:400;font-size:1.55rem;line-height:1.15;margin:4px 0 6px}
-.mrf h2 span{background:linear-gradient(transparent 52%,#FFE45C 52%,#FFE45C 90%,transparent 90%);padding:0 2px;color:#2A3627}
-:root[data-theme="dark"] .mrf h2 span{color:var(--ink);background:linear-gradient(transparent 52%,rgb(255 228 92/.35) 52%,rgb(255 228 92/.35) 90%,transparent 90%)}
+.mrf{position:relative;width:100%;max-width:420px;max-height:calc(100dvh - 20px);overflow-y:auto;overscroll-behavior:contain;background:var(--panel);color:var(--ink);border:2px solid var(--ink);border-radius:20px;box-shadow:3px 3px 0 var(--ink),0 18px 50px rgb(0 0 0/.3);animation:sheetup .26s cubic-bezier(.2,.8,.2,1)}
+.mrf-top{position:relative;background:#2F4A2C;color:#F6F0E4;padding:14px 56px 14px 16px;border-radius:17px 17px 0 0;overflow:hidden}
+.mrf-top::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:repeating-linear-gradient(90deg,#FFE45C 0 14px,#C8372D 14px 28px,#F6F0E4 28px 42px)}
+.mrf-flag{display:inline-block;background:#FFE45C;color:#1F2A1D;font-weight:700;font-size:.74rem;letter-spacing:.07em;text-transform:uppercase;padding:3px 9px;border-radius:999px;transform:rotate(-2deg)}
+.mrf h2{font-family:var(--display);font-weight:400;font-size:1.45rem;line-height:1.05;margin:8px 0 4px;color:#FFE45C}
+.mrf-date{margin:0 0 4px;font-size:.95rem;font-weight:600}
+.mrf-x{all:unset;position:absolute;top:10px;right:10px;cursor:pointer;width:40px;height:40px;display:grid;place-items:center;border-radius:999px;background:#F6F0E4;color:#1F2A1D;font-size:1.5rem;line-height:1;z-index:2}
+.mrf-x:hover{background:#FFE45C}
+.mrf-x:focus-visible,.mrf button:focus-visible,.mrf a:focus-visible{outline:3px solid #FFE45C;outline-offset:2px}
 #mrf-title:focus{outline:none}
-.mrf-sub{margin:0 0 12px;font-size:.92rem;line-height:1.4;color:var(--muted)}
-.mrf-near{all:unset;box-sizing:border-box;cursor:pointer;display:flex;width:100%;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:var(--panel);font-weight:600;font-size:1rem;border-radius:999px;padding:12px 16px;text-align:center}
+.mrf-body{padding:12px 14px 10px}
+.mrf-near{all:unset;box-sizing:border-box;cursor:pointer;display:flex;width:100%;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:var(--panel);font-weight:600;font-size:.98rem;border-radius:999px;padding:11px 14px}
 .mrf-near:hover{filter:brightness(1.15)}
-.mrf-near svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.mrf-msg{margin:8px 2px 0;font-size:.88rem;color:var(--muted)}
+.mrf-near svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mrf-msg{margin:6px 2px 0;font-size:.84rem;color:var(--muted)}
 .mrf-msg[hidden]{display:none}
-.mrf-best{margin:10px 0 0;padding:10px 12px;border:1.5px dashed var(--ink);border-radius:14px;background:var(--bg)}
-.mrf-best[hidden]{display:none}
-.mrf-best p{margin:0 0 6px;font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
-.mrf h3{font-family:var(--display);font-weight:400;font-size:1.08rem;margin:16px 0 6px}
-.mrf ul{list-style:none;margin:0;padding:0}
-.mrf li+li{border-top:1px solid var(--soft)}
-.mrf-pub{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:2px 10px;width:100%;padding:9px 4px;border-radius:10px}
-.mrf-pub:hover{background:var(--soft)}
-.mrf-pub b{font-weight:600;font-size:.98rem}
-.mrf-pub .d{grid-column:2;grid-row:1;font-size:.8rem;color:var(--muted);white-space:nowrap;align-self:center}
-.mrf-pub .s{grid-column:1/-1;font-size:.84rem;color:var(--muted);line-height:1.35}
-.mrf-pub .on{color:var(--c-music);font-weight:500}
-.mrf-pub .cl{color:var(--warn)}
-.mrf-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
-.mrf-row>*{all:unset;box-sizing:border-box;cursor:pointer;flex:1 1 150px;text-align:center;border:1.5px solid var(--ink);border-radius:999px;padding:10px 12px;font-weight:600;font-size:.92rem;color:var(--ink);background:transparent}
+.mrf-best{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;width:100%;padding:9px 12px;border:2px dashed var(--ink);border-radius:14px;background:#FFF6C2;color:#1F2A1D}
+.mrf-best small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
+.mrf-best b{font-size:1.02rem}
+.mrf-best .go{font-weight:700;white-space:nowrap}
+.mrf-lh{display:flex;justify-content:space-between;align-items:baseline;margin:12px 2px 6px}
+.mrf-lh h3{font-family:var(--display);font-weight:400;font-size:1.02rem;margin:0}
+.mrf-lh span{font-size:.76rem;color:var(--muted);white-space:nowrap}
+.mrf-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.mrf-p{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:6px;width:100%;min-height:36px;padding:6px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);font-weight:600;font-size:.86rem;line-height:1.15}
+.mrf-p:hover{border-color:var(--ink)}
+.mrf-p .n{flex:1;min-width:0}
+.mrf-p .m{font-size:.72rem;font-weight:500;color:var(--muted);white-space:nowrap}
+.mrf-p .st{color:#C8372D;font-size:.9rem}
+.mrf-p.fair{border-color:#C8372D;background:#FFF1EC}
+.mrf-row{display:flex;gap:8px;margin:12px 0 0}
+.mrf-row>*{all:unset;box-sizing:border-box;cursor:pointer;flex:1;text-align:center;border:1.5px solid var(--ink);border-radius:999px;padding:9px 8px;font-weight:600;font-size:.86rem;color:var(--ink)}
 .mrf-row>.mrf-news{background:#FFE45C;color:#1F2A1D;border-color:#1F2A1D}
-.mrf-row>*:hover{filter:brightness(.96)}
-.mrf-skip{all:unset;cursor:pointer;display:block;margin:12px auto 2px;padding:6px 10px;font-size:.88rem;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.mrf-skip{all:unset;cursor:pointer;display:block;margin:8px auto 0;padding:4px 10px;font-size:.84rem;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+@media (max-height:700px){.mrf-top{padding-top:10px;padding-bottom:12px}.mrf h2{font-size:1.3rem;margin-top:6px}.mrf-p{min-height:32px;padding:4px 9px;font-size:.82rem}.mrf-grid{gap:5px}.mrf-lh{margin-top:9px}.mrf-row{margin-top:9px}}
 @keyframes mrfade{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion: reduce){.mrf-back,.mrf{animation:none}}
 /* newsletter link near the top of What's on */
@@ -2789,38 +2791,35 @@ function mrfPubs(){
   if(LOC)vs.sort((a,b)=>distBetween(LOC,a)-distBetween(LOC,b));else vs.sort((a,b)=>a.lng-b.lng);
   return vs;
 }
-function mrfToday(v){
-  const cn=closedNote(v);if(cn)return `<span class="cl">${esc(cn)}</span>`;
-  const t=onDay(v,TODAY).filter(e=>e.kind!=="sport").map(e=>e.title);
-  if(!t.length)return esc(v.address);
-  return `<span class="on">Today:</span> ${esc(t.slice(0,2).join(" · "))}${t.length>2?" +"+(t.length-2)+" more":""}`;
+function mrfFairDay(v){return listings(v).dated.some(e=>e.date==="2026-12-05"&&/winter fair/i.test(e.title))}
+function mrfShort(n){return n.replace(/^The /,"").replace(/ Brewery Tap$/,"")}
+function mrfCell(v){
+  const fair=mrfFairDay(v);
+  return `<li><button class="mrf-p${fair?" fair":""}" data-mrv="${esc(v.id)}" aria-label="${esc(v.name)}${fair?", fair-day special":""}"><span class="n">${esc(mrfShort(v.name))}</span>${fair?'<span class="st" aria-hidden="true">★</span>':""}${LOC?`<span class="m">${walkMin(distBetween(LOC,v))} min</span>`:""}</button></li>`;
 }
-function mrfRow(v){
-  return `<li><button class="mrf-pub" data-mrv="${esc(v.id)}"><b>${esc(v.name)}</b><span class="d">${LOC?esc(walkLabel(distBetween(LOC,v)).split(" · ")[1]):"›"}</span><span class="s">${mrfToday(v)}</span></button></li>`;
-}
+function mrfWhen(){return T0==="2026-12-05"?"Today, Saturday 5 December":T0==="2026-12-04"?"Tomorrow, Saturday 5 December":"Saturday 5 December"}
 function mrfFill(){
-  const fair=T0<="2026-12-05";
   const pubs=mrfPubs();
-  $("mrfbox").innerHTML=`<button class="mrf-x" data-mrf="close" aria-label="Close and go to the full guide">×</button>
-  <p class="mrf-kick">${fair?"Mill Road Winter Fair · Sat 5 Dec":"Smiff's Cambridge Compass"}</p>
-  <h2 id="mrf-title" tabindex="-1"><span>Pubs on Mill Road</span></h2>
-  <p class="mrf-sub">${pubs.length} pubs on and just off Mill Road. Tap one for what's on, opening hours and directions.</p>
-  <button class="mrf-near" data-mrf="near">${PIN_IC}Find my closest pub</button>
+  const anyFair=pubs.some(mrfFairDay);
+  let best="";
+  if(LOC){
+    const all=V.filter(v=>(v.cats||[]).includes("pub")&&!closedNote(v)).map(v=>[v,distBetween(LOC,v)]).sort((a,b)=>a[1]-b[1]);
+    if(all.length){const [v,m]=all[0];best=`<button class="mrf-best" data-mrv="${esc(v.id)}">${PIN_IC}<span><small>Your closest pub</small><b>${esc(v.name)}</b></span><span class="go">${walkMin(m)} min ›</span></button>`}
+  }
+  $("mrfbox").innerHTML=`<div class="mrf-top"><button class="mrf-x" data-mrf="close" aria-label="Close and go to the full guide">×</button>
+  <span class="mrf-flag">Mill Road Winter Fair</span>
+  <h2 id="mrf-title" tabindex="-1">Your fair-day pub guide</h2>
+  <p class="mrf-date">${mrfWhen()}</p></div>
+  <div class="mrf-body">
+  ${best||`<button class="mrf-near" data-mrf="near">${PIN_IC}Find my closest pub</button>`}
   <p class="mrf-msg" id="mrfmsg" role="status" hidden></p>
-  <div class="mrf-best" id="mrfbest" hidden></div>
-  <h3>${LOC?"Mill Road pubs, nearest first":"Mill Road pubs, town end first"}</h3>
-  <ul>${pubs.map(mrfRow).join("")}</ul>
-  <div class="mrf-row"><button data-mrf="map">See them on the map</button><button class="mrf-news" data-mrf="news">Get the weekly newsletter</button></div>
-  <button class="mrf-skip" data-mrf="close">Skip to the full Cambridge guide</button>`;
+  <div class="mrf-lh"><h3>${pubs.length} Mill Road pubs</h3>${anyFair?`<span><b style="color:#C8372D">★</b> fair-day special</span>`:`<span>${LOC?"nearest first":"tap for what's on"}</span>`}</div>
+  <ul class="mrf-grid">${pubs.map(mrfCell).join("")}</ul>
+  <div class="mrf-row"><button data-mrf="map">See on the map</button><button class="mrf-news" data-mrf="news">Weekly newsletter</button></div>
+  <button class="mrf-skip" data-mrf="close">Skip to the full Cambridge guide</button>
+  </div>`;
 }
-function mrfBest(){
-  if(!LOC)return;
-  const all=V.filter(v=>(v.cats||[]).includes("pub")&&!closedNote(v)).map(v=>[v,distBetween(LOC,v)]).sort((a,b)=>a[1]-b[1]);
-  if(!all.length)return;
-  const [v,m]=all[0];
-  const b=$("mrfbest");b.hidden=false;
-  b.innerHTML=`<p>Your closest pub</p><ul>${`<li><button class="mrf-pub" data-mrv="${esc(v.id)}"><b>${esc(v.name)}</b><span class="d">${esc(walkLabel(m).split(" · ")[1])}</span><span class="s">${mrfToday(v)}</span></button></li>`}</ul>`;
-}
+function mrfBest(){}
 function mrfOpen(){
   MRF_RET=document.activeElement;
   mrfFill();$("mrf").hidden=false;document.body.style.overflow="hidden";
@@ -2855,7 +2854,6 @@ function mrfNear(){
     const m2=$("mrfmsg");m2.textContent=far?"You look to be outside Cambridge, so the distances are long.":"";m2.hidden=!far;
     mrfBest();
     renderChips();render();drawPins();
-    const b=$("mrfbest");if(b)b.scrollIntoView({block:"nearest",behavior:RM.matches?"auto":"smooth"});
   },err=>{
     say(window.claude&&!PUBLIC?"Finding your location doesn't work inside Claude. It works on smiffs.uk.":err&&err.code===1?"Location is switched off for this site. Allow it in your browser settings, or pick a pub from the list.":"Couldn't find where you are just now. Pick a pub from the list instead.");
   },{enableHighAccuracy:true,timeout:12000,maximumAge:60000});
