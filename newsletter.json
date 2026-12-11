@@ -1,34 +1,57 @@
 {
   "_note": "The latest newsletter issue, shown on smiffs.uk/newsletter/. Replace this each Friday after the email goes out; the page rebuilds on push.",
   "subscribe_url": "https://justins-newsletter-bec391.beehiiv.com/subscribe",
-  "sent": "2026-11-27",
-  "title": "Black Friday? Lovely time for a Guinness: your week in Cambridge pubs",
-  "range": "Friday 27 November to Thursday 3 December",
-  "web_url": "https://justins-newsletter-bec391.beehiiv.com/p/comedy-flamenco-and-a-star-wars-quiz-your-week-in-cambridge-pubs-1-1",
+  "sent": "2026-12-11",
+  "title": "Carols at the Free Press: your week in Cambridge pubs",
+  "range": "Friday 11 to Thursday 17 December",
+  "web_url": "https://justins-newsletter-bec391.beehiiv.com/p/comedy-flamenco-and-a-star-wars-quiz-your-week-in-cambridge-pubs-1-1-1-1",
   "pick": {
-    "what": "Vinyl All-Dayer",
-    "venue": "kingston-arms",
-    "venue_name": "The Kingston Arms",
-    "detail": "Sunday 29 November, free. A whole day of records spinning at a much-loved local just off Mill Road. Settle in with a pint and let the needle do the work."
+    "what": "Christmas carols",
+    "venue": "free-press",
+    "venue_name": "The Free Press",
+    "detail": "Sunday 13 December, from 6pm. Carols in one of Cambridge's cosiest little pubs, with free mince pies, hot chocolate and mulled wine. Get there early, it's not a big room."
   },
   "days": [
     {
-      "day": "Friday 27 Nov",
+      "day": "Friday 11 Dec",
       "items": [
         {
-          "what": "Off The Rails open jam night, with Jam Sandwich",
-          "venue": "earl-beaconsfield",
-          "venue_name": "the Earl of Beaconsfield",
+          "what": "Irish trad music",
+          "venue": "st-radegund",
+          "venue_name": "St Radegund",
           "detail": "8pm"
         },
         {
-          "what": "Pub quiz (last Friday of the month)",
+          "what": "Horace Andy & The Dub Asante Band",
+          "venue": "junction",
+          "venue_name": "Cambridge Junction",
+          "detail": ""
+        },
+        {
+          "what": "DJ Sessions: Freedom Sound!",
+          "venue": "hot-numbers",
+          "venue_name": "Hot Numbers",
+          "detail": "Gwydir St, 6 to 11pm"
+        }
+      ]
+    },
+    {
+      "day": "Saturday 12 Dec",
+      "items": [
+        {
+          "what": "The Sound Of Pop Art, free live music",
+          "venue": "hudsons",
+          "venue_name": "Hudson's Ale House",
+          "detail": "7.30 to 10.30pm"
+        },
+        {
+          "what": "Music bingo",
           "venue": "kings-head-fen-ditton",
           "venue_name": "the Kings Head, Fen Ditton",
           "detail": ""
         },
         {
-          "what": "The Comedy Store",
+          "what": "Mr Wilson's Second Liners",
           "venue": "junction",
           "venue_name": "Cambridge Junction",
           "detail": ""
@@ -36,88 +59,65 @@
       ]
     },
     {
-      "day": "Saturday 28 Nov",
+      "day": "Sunday 13 Dec",
       "items": [
         {
-          "what": "Beans and Biscuits, free live music",
-          "venue": "hudsons",
-          "venue_name": "Hudson's Ale House",
-          "detail": "7.30 to 10.30pm"
-        },
-        {
-          "what": "Live music (the monthly last-Saturday gig)",
-          "venue": "panton-arms",
-          "venue_name": "The Panton Arms",
-          "detail": ""
-        },
-        {
-          "what": "Cuban salsa pop-up",
-          "venue": "thirsty",
-          "venue_name": "Thirsty",
-          "detail": ""
-        }
-      ]
-    },
-    {
-      "day": "Sunday 29 Nov",
-      "items": [
-        {
-          "what": "Shake Your Tail Feather",
-          "venue": "elm-tree",
-          "venue_name": "The Elm Tree",
+          "what": "The Fridgidaires",
+          "venue": "kingston-arms",
+          "venue_name": "The Kingston Arms",
           "detail": "free"
         }
       ]
     },
     {
-      "day": "Monday 30 Nov",
+      "day": "Monday 14 Dec",
       "items": [
         {
-          "what": "TRASH: Indie Xmas Party",
-          "venue": "kiki",
-          "venue_name": "Kiki",
-          "detail": "11pm (from £4)"
+          "what": "Pub quiz (second Monday of the month)",
+          "venue": "kingston-arms",
+          "venue_name": "The Kingston Arms",
+          "detail": "7.30pm"
         }
       ]
     },
     {
-      "day": "Tuesday 1 Dec",
+      "day": "Tuesday 15 Dec",
       "items": [
         {
-          "what": "Monthly charity quiz",
-          "venue": "cambridge-blue",
-          "venue_name": "The Cambridge Blue",
-          "detail": "hosted by landlord Jethro, 7pm"
+          "what": "Festive quiz",
+          "venue": "green-man-grantchester",
+          "venue_name": "the Green Man, Grantchester",
+          "detail": "7.30pm: free entry, but book a table and add \"Quiz Night\" in the notes"
         }
       ]
     },
     {
-      "day": "Wednesday 2 Dec",
+      "day": "Wednesday 16 Dec",
       "items": [
         {
-          "what": "Christmas Party Night",
-          "venue": "station-tavern",
-          "venue_name": "Station Tavern",
-          "detail": "festive feast, live music and a DJ"
+          "what": "Christmas movies quiz",
+          "venue": "byrons-bear",
+          "venue_name": "Byron's Bear",
+          "detail": "8pm: £3 entry and a £100 bar tab to win"
         }
       ]
     },
     {
-      "day": "Thursday 3 Dec",
+      "day": "Thursday 17 Dec",
       "items": [
         {
-          "what": "Monthly tap takeover",
-          "venue": "blue-moon",
-          "venue_name": "The Blue Moon",
-          "detail": "10 beers from one brewery, plus street food"
+          "what": "Carol concert",
+          "venue": "six-bells",
+          "venue_name": "The Six Bells",
+          "detail": "8pm (free): mulled wine, mince pies and a raffle for Jimmy's Nightshelter"
         }
       ]
     }
   ],
   "deal": {
-    "what": "Black Friday eGift vouchers",
-    "venue": "eagle",
-    "venue_name": "The Eagle",
-    "detail": "and other Greene King pubs: spend £40, get £10 free, until Monday 30 November"
+    "what": "Cocktail Club",
+    "venue": "carpenters-arms",
+    "venue_name": "The Carpenters Arms",
+    "detail": "£6 cocktails and mocktails from 4pm, Sunday to Thursday"
   }
 }
