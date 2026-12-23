@@ -1,7 +1,7 @@
 {
  "meta": {
-  "checked": "2026-12-22",
-  "checkedLabel": "Tue 22 Dec 2026"
+  "checked": "2026-12-23",
+  "checkedLabel": "Wed 23 Dec 2026"
  },
  "venues": [
   {
@@ -1302,7 +1302,7 @@
    "pos": "exact",
    "offers": [
     "Mikkeller Running Club (first Saturday of the month, 3pm): 10% off tap beer and soft drinks afterwards",
-    "Christmas hours: 24 Dec 10am-6pm, 25 Dec 12-2:30pm, 26 Dec closed, 31 Dec 12pm-1am, New Year's Day closed"
+    "Christmas hours: 23 Dec 12-11pm, 24 Dec 10am-6pm, 25 Dec 12-2:30pm, 26 Dec closed, 27-28 Dec 3-9pm, 29-30 Dec 3-11pm, 31 Dec 12pm-1am, New Year's Day closed"
    ],
    "events": [
     {
@@ -1377,7 +1377,7 @@
     },
     {
      "date": "2026-12-31",
-     "title": "NYE party with live DJ, 9pm",
+     "title": "NYE party with live DJ, 9pm (open until 2am)",
      "kind": "club"
     },
     {
@@ -1406,6 +1406,11 @@
      "kind": "club"
     },
     {
+     "date": "2027-02-14",
+     "title": "Valentine's Day",
+     "kind": "event"
+    },
+    {
      "date": "2027-02-20",
      "title": "Live music with Nick Moyster, 8pm",
      "kind": "music"
@@ -1424,6 +1429,11 @@
      "date": "2027-03-06",
      "title": "Live music with Lawrence Hill, 8pm",
      "kind": "music"
+    },
+    {
+     "date": "2027-03-07",
+     "title": "Mother's Day",
+     "kind": "event"
     },
     {
      "date": "2027-03-13",
@@ -1454,10 +1464,10 @@
    "indie": false,
    "group": "McMullen",
    "offers": [
-    "Six Nations rugby shown live from 4 Feb 2027",
-    "Bottomless brunch menu (no details listed)"
-   ],
-   "checkSocials": "Website blocks automatic reading (bot verification)"
+    "Six Nations live rugby, 4 Feb-27 May 2027 (no fixtures listed)",
+    "Bottomless brunch menu (no details listed)",
+    "Festive hours: Christmas Eve 10am-9pm (kitchen 10am-8pm); closed Christmas Day; Boxing Day 10am-11pm (kitchen 10am-7pm); New Year's Eve 10am-2am (kitchen 10am-7pm); closed New Year's Day"
+   ]
   },
   {
    "id": "revolution",
@@ -1662,7 +1672,8 @@
     }
    ],
    "indie": false,
-   "group": "Knight Pub Company"
+   "group": "Knight Pub Company",
+   "checkSocials": "Website could not be read (no readable content)"
   },
   {
    "id": "alma",
@@ -1820,7 +1831,7 @@
     }
    ],
    "offers": [
-    "Festive hours: 22-23 Dec 1-11pm; Christmas Eve 12-9pm; Christmas Day 12-2pm; Boxing Day 1-6pm; 27 Dec 4-10:30pm; 28-30 Dec 5-11pm; New Year's Eve 1pm-late; closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
+    "Festive hours: 23 Dec 1-11pm; Christmas Eve 12-9pm; Christmas Day 12-2pm; Boxing Day 1-6pm; 27 Dec 4-10:30pm; 28-30 Dec 5-11pm; New Year's Eve 1pm-late; closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
    ]
   },
   {
@@ -2401,7 +2412,9 @@
    "checkSocials": "Website has no listings",
    "events": [],
    "weekly": [],
-   "offers": []
+   "offers": [
+    "Christmas hours: Christmas Eve 12-5pm; closed Christmas Day and Boxing Day"
+   ]
   },
   {
    "id": "chop-house",
@@ -2464,6 +2477,11 @@
     },
     {
      "day": "Tue",
+     "title": "Jam Night, 8pm onwards: live music, come and play",
+     "kind": "music"
+    },
+    {
+     "day": "Tue",
      "title": "£12 Margot pizza + Brewpoint pint or Margarita (or £10 with soft drink), 6-8pm",
      "kind": "offer"
     },
@@ -2499,7 +2517,7 @@
     },
     {
      "day": "Wed",
-     "title": "Pub quiz, 8pm, teams of up to 6, £1 per person",
+     "title": "Hump Day Quiz, 7:30pm (homepage says 8pm), £50 bar tab prize, teams of up to 6, £1 per person",
      "kind": "quiz"
     },
     {
@@ -2573,8 +2591,8 @@
    ],
    "events": [
     {
-     "date": "2026-12-22",
-     "title": "All the Small Things (family Christmas show, 22-23 Dec)",
+     "date": "2026-12-23",
+     "title": "All the Small Things (family Christmas show, last day)",
      "kind": "event"
     },
     {
@@ -2584,7 +2602,7 @@
     },
     {
      "date": "2026-12-27",
-     "title": "Good Times",
+     "title": "Good Times (sold out)",
      "kind": "club"
     },
     {
@@ -2604,7 +2622,7 @@
     },
     {
      "date": "2027-01-08",
-     "title": "The Fiver – January 8th (just announced)",
+     "title": "The Fiver – January 8th",
      "kind": "music"
     },
     {
@@ -3173,6 +3191,11 @@
      "kind": "comedy"
     },
     {
+     "date": "2027-03-20",
+     "title": "Sambroso All Stars Perform: The Buena Vista (just announced)",
+     "kind": "music"
+    },
+    {
      "date": "2027-03-21",
      "title": "Fionn Regan",
      "kind": "music"
@@ -3214,12 +3237,12 @@
     },
     {
      "date": "2027-03-28",
-     "title": "Andy C (just announced)",
+     "title": "Andy C",
      "kind": "club"
     },
     {
      "date": "2027-03-31",
-     "title": "Club Ninja (family, just announced)",
+     "title": "Club Ninja (family)",
      "kind": "event"
     },
     {
@@ -3304,7 +3327,7 @@
     },
     {
      "date": "2027-04-10",
-     "title": "Mad Dog Mcrea, support from Ben McKelvey (just announced)",
+     "title": "Mad Dog Mcrea, support from Ben McKelvey",
      "kind": "music"
     },
     {
@@ -3469,7 +3492,7 @@
     },
     {
      "date": "2027-04-29",
-     "title": "Spencer Jones: Dogs (just announced)",
+     "title": "Spencer Jones: Dogs",
      "kind": "comedy"
     },
     {
@@ -3749,7 +3772,7 @@
     },
     {
      "date": "2027-08-07",
-     "title": "The Luke Combs Experience (tribute, just announced)",
+     "title": "The Luke Combs Experience (tribute)",
      "kind": "music"
     },
     {
@@ -3829,7 +3852,7 @@
     },
     {
      "date": "2027-10-22",
-     "title": "Channel One Sound System (just announced)",
+     "title": "Channel One Sound System",
      "kind": "music"
     },
     {
@@ -3869,7 +3892,7 @@
     },
     {
      "date": "2027-11-24",
-     "title": "We Saw That: Don't Die On That Hill (just announced)",
+     "title": "We Saw That: Don't Die On That Hill (sold out)",
      "kind": "comedy"
     },
     {
@@ -3879,7 +3902,7 @@
     },
     {
      "date": "2027-12-12",
-     "title": "Emmanuel Sonubi: Now What? (just announced)",
+     "title": "Emmanuel Sonubi: Now What?",
      "kind": "comedy"
     },
     {
@@ -3889,7 +3912,7 @@
     },
     {
      "date": "2028-02-11",
-     "title": "The Rezillos + EXTC (just announced)",
+     "title": "The Rezillos + EXTC",
      "kind": "music"
     },
     {
@@ -4014,6 +4037,11 @@
      "date": "2027-03-16",
      "title": "Banff Mountain Film Festival World Tour",
      "kind": "event"
+    },
+    {
+     "date": "2027-04-21",
+     "title": "Academy of Ancient Music with Laurence Cummings",
+     "kind": "classical"
     },
     {
      "date": "2027-04-23",
@@ -4269,7 +4297,7 @@
     "Afternoon tea"
    ],
    "offers": [
-    "Christmas pre-order for delivery or in-store collection; order by Tue 22 Dec, midday (many items now sold out)"
+    "Closed Christmas Day, Boxing Day and New Year's Day; open every other day"
    ],
    "src": "https://www.fitzbillies.com",
    "lat": 52.202458,
@@ -6045,8 +6073,13 @@
     "src": "https://www.thedumplingtree.com/drinks-menu"
    },
    "indie": true,
-   "events": [],
-   "checkSocials": "Website has no event listings",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "title": "New Year's Eve dinner: festive sharing menu from £20pp (tables of 4 or 6), music till late, open until 1am",
+     "kind": "event"
+    }
+   ],
    "weekly": []
   },
   {
@@ -6209,7 +6242,7 @@
    ],
    "offers": [
     "Christmas menu 12 Nov-31 Dec (not Christmas Day)",
-    "Christmas hours: closed Christmas Day; otherwise 8am-1am, 22 Dec-3 Jan"
+    "Christmas hours: closed Christmas Day; otherwise 8am-1am until 3 Jan"
    ],
    "src": "https://camra.org.uk/pubs/131265",
    "lat": 52.2029,
@@ -7193,8 +7226,7 @@
      "title": "Sunday lunch (kitchen open until 8pm)",
      "kind": "offer"
     }
-   ],
-   "checkSocials": "Website could not be read (502)"
+   ]
   },
   {
    "id": "rupert-brooke",
@@ -7520,16 +7552,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-22",
-     "title": "PDC World Darts Championship, 12:30pm",
-     "kind": "sport"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "PDC World Darts Championship, 7pm",
-     "kind": "sport"
-    },
-    {
      "date": "2026-12-23",
      "title": "PDC World Darts Championship, 12:30pm",
      "kind": "sport"
@@ -7562,6 +7584,21 @@
     {
      "date": "2026-12-27",
      "title": "Coventry v Chelsea, 2pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "Manchester United v Nottingham Forest, 4:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "Crystal Palace v Arsenal, 7pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "PDC World Darts Championship, 7pm",
      "kind": "sport"
     }
    ],
@@ -7815,7 +7852,8 @@
    ],
    "offers": [
     "10% off collection orders placed by phone or at the bar",
-    "Christmas Day menu: 3 courses £39.95 with complimentary Buck's Fizz on arrival (open 11:00-18:00 on 25 Dec)"
+    "Christmas Day menu: 3 courses £39.95 with complimentary Buck's Fizz on arrival (open 11:00-18:00 on 25 Dec)",
+    "Festive hours: Christmas Day 11am-6pm; Mon 28 Dec 3-10pm"
    ],
    "src": "https://camra.org.uk/pubs/131458",
    "lat": 52.2094,
@@ -8286,7 +8324,7 @@
     "Tasting menus Thu-Sat: 3 courses £40, 5 courses £60, 7 courses £85 (wine flights £30/£50/£70)"
    ],
    "events": [],
-   "checkSocials": "Website blocks automatic reading (bot verification)"
+   "checkSocials": "Website has no event listings"
   },
   {
    "id": "starman",
@@ -8551,11 +8589,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-22",
-     "title": "Christmas Family Activity Morning, 10:30am-12pm",
-     "kind": "event"
-    },
-    {
      "date": "2026-12-23",
      "title": "Holy Communion, 12:30pm",
      "kind": "event"
@@ -8651,6 +8684,16 @@
      "kind": "classical"
     },
     {
+     "date": "2027-01-21",
+     "title": "Exhibition Tour: Sunil Gupta, 1pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-01-27",
+     "title": "In Conversation: Sunil Gupta and Hal Fischer, 7-8:15pm",
+     "kind": "event"
+    },
+    {
      "date": "2027-01-28",
      "title": "Elizabeth Watts, soprano, and Simon Lepper, piano, 8pm",
      "kind": "classical"
@@ -8676,6 +8719,11 @@
      "kind": "event"
     },
     {
+     "date": "2027-02-12",
+     "title": "Exhibition Opening: Christopher Wood: in love, 6-7:30pm",
+     "kind": "event"
+    },
+    {
      "date": "2027-02-14",
      "title": "Studio Sunday, 1-4pm",
      "kind": "event"
@@ -8691,8 +8739,23 @@
      "kind": "classical"
     },
     {
+     "date": "2027-02-23",
+     "title": "Lunchtime Lecture: Christopher Wood and the Russian Ballet, 1pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-02-25",
+     "title": "Curator's Tour: Christopher Wood: in love, 1pm",
+     "kind": "event"
+    },
+    {
      "date": "2027-02-28",
      "title": "Studio Sunday: Relaxed Session, 12-1pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-02-28",
+     "title": "Studio Sunday, 1-4pm",
      "kind": "event"
     },
     {
@@ -8711,9 +8774,24 @@
      "kind": "event"
     },
     {
+     "date": "2027-03-10",
+     "title": "LATE at Kettle's Yard: Christopher Wood, 6-9pm",
+     "kind": "event"
+    },
+    {
      "date": "2027-03-11",
      "title": "Talland Quartet, 8pm",
      "kind": "classical"
+    },
+    {
+     "date": "2027-03-14",
+     "title": "Studio Sunday, 1-4pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-03-14",
+     "title": "Studio Sunday: Relaxed Session, 12-1pm",
+     "kind": "event"
     },
     {
      "date": "2027-03-18",
@@ -8726,9 +8804,39 @@
      "kind": "event"
     },
     {
+     "date": "2027-03-25",
+     "title": "Curator's Tour: Christopher Wood: in love, 1pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-04-02",
+     "title": "Lunchtime Lecture: Beach Life: Christopher Wood's Bathers, 1925-26, 1pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-04-04",
+     "title": "Studio Sunday, 1-4pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-04-04",
+     "title": "Studio Sunday: Relaxed Session, 12-1pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-04-14",
+     "title": "The Ede Lecture: Avinash Chandra, Kettle's Yard, and Cosmopolitan Modernism, 7-8:15pm",
+     "kind": "event"
+    },
+    {
      "date": "2027-04-22",
      "title": "New Music: Manchester Collective, 8pm",
      "kind": "classical"
+    },
+    {
+     "date": "2027-04-28",
+     "title": "Exhibition Tour: Christopher Wood: in love, 1pm",
+     "kind": "event"
     },
     {
      "date": "2027-05-06",
@@ -8763,6 +8871,7 @@
    "weekly": [],
    "offers": [
     "Exhibition: Sunil Gupta: Life with a Camera, 1970 - Now (until 31 Jan 2027)",
+    "Exhibition: Christopher Wood: in love (opens 12 Feb 2027)",
     "Closed 24-28 December and 1 January; house closed Tue 12 Jan 2027"
    ]
   },
