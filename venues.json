@@ -1,7 +1,7 @@
 {
  "meta": {
-  "checked": "2026-12-23",
-  "checkedLabel": "Wed 23 Dec 2026"
+  "checked": "2026-12-24",
+  "checkedLabel": "Thu 24 Dec 2026"
  },
  "venues": [
   {
@@ -993,7 +993,8 @@
      "kind": "music"
     }
    ],
-   "offers": []
+   "offers": [],
+   "checkSocials": "Website blocks automatic reading (bot verification)"
   },
   {
    "id": "geldart",
@@ -1302,7 +1303,7 @@
    "pos": "exact",
    "offers": [
     "Mikkeller Running Club (first Saturday of the month, 3pm): 10% off tap beer and soft drinks afterwards",
-    "Christmas hours: 23 Dec 12-11pm, 24 Dec 10am-6pm, 25 Dec 12-2:30pm, 26 Dec closed, 27-28 Dec 3-9pm, 29-30 Dec 3-11pm, 31 Dec 12pm-1am, New Year's Day closed"
+    "Christmas hours: 24 Dec 10am-6pm, 25 Dec 12-2:30pm, 26 Dec closed, 27-28 Dec 3-9pm, 29-30 Dec 3-11pm, 31 Dec 12pm-1am, New Year's Day closed"
    ],
    "events": [
     {
@@ -1370,11 +1371,6 @@
    ],
    "src": "https://camra.org.uk/pubs/131340",
    "events": [
-    {
-     "date": "2026-12-23",
-     "title": "Live music with Little White Lies, 8pm",
-     "kind": "music"
-    },
     {
      "date": "2026-12-31",
      "title": "NYE party with live DJ, 9pm (open until 2am)",
@@ -1831,7 +1827,7 @@
     }
    ],
    "offers": [
-    "Festive hours: 23 Dec 1-11pm; Christmas Eve 12-9pm; Christmas Day 12-2pm; Boxing Day 1-6pm; 27 Dec 4-10:30pm; 28-30 Dec 5-11pm; New Year's Eve 1pm-late; closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
+    "Festive hours: Christmas Eve 12-9pm; Christmas Day 12-2pm; Boxing Day 1-6pm; 27 Dec 4-10:30pm; 28-30 Dec 5-11pm; New Year's Eve 1pm-late; closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
    ]
   },
   {
@@ -2409,7 +2405,7 @@
    "lat": 52.203953,
    "lng": 0.11835,
    "pos": "exact",
-   "checkSocials": "Website has no listings",
+   "checkSocials": "Website blocks automatic reading (bot verification)",
    "events": [],
    "weekly": [],
    "offers": [
@@ -2571,7 +2567,8 @@
     "Website says the kitchen is temporarily closed for maintenance, so food deals may be paused",
     "Website says the kitchen is temporarily closed for maintenance"
    ],
-   "events": []
+   "events": [],
+   "checkSocials": "Website blocks automatic reading (bot verification)"
   },
   {
    "id": "junction",
@@ -2590,16 +2587,6 @@
     "Club nights"
    ],
    "events": [
-    {
-     "date": "2026-12-23",
-     "title": "All the Small Things (family Christmas show, last day)",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "Merry Skamas – Big 10 & The Dekkertones",
-     "kind": "music"
-    },
     {
      "date": "2026-12-27",
      "title": "Good Times (sold out)",
@@ -3930,7 +3917,8 @@
    "lat": 52.190751,
    "lng": 0.136535,
    "weekly": [],
-   "offers": []
+   "offers": [],
+   "checkSocials": "Website blocks automatic reading (bot verification)"
   },
   {
    "id": "corn-exchange",
@@ -4893,7 +4881,8 @@
    },
    "pos": "exact",
    "indie": false,
-   "events": []
+   "events": [],
+   "checkSocials": "Website blocks automatic reading (bot verification)"
   },
   {
    "id": "empress",
@@ -5249,7 +5238,8 @@
     "Tub2Pub: bring clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan",
     "Christmas 2026 festive menus and buffets (no dates or prices listed)",
     "Live sport on Sky Sports & TNT Sports (fixtures list not loading)",
-    "Festive hours: Christmas Eve 12pm-12am (food 12-9pm); closed Christmas Day; Boxing Day 12-11pm (food 12-8pm)"
+    "Festive hours: Christmas Eve 12pm-12am (food 12-9pm); closed Christmas Day; Boxing Day 12-11pm (food 12-8pm)",
+    "Student discount: 20% off food and drink with a student discount card"
    ],
    "amen": {
     "garden": true,
@@ -5357,7 +5347,8 @@
     "Spin to Win in the Greene King app: chance of a free main, pud or pint",
     "Tub2Pub: bring clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan",
     "Live sport on Sky Sports & TNT Sports (no fixtures listed)",
-    "Festive menus and Boxing Day dining; Christmas Eve 10am-12am, Christmas Day closed, Boxing Day 11am-11pm"
+    "Festive menus and Boxing Day dining; Christmas Eve 10am-12am, Christmas Day closed, Boxing Day 11am-11pm",
+    "Student discount: 20% off food and drink with a student discount card"
    ],
    "amen": {
     "garden": true,
@@ -5534,7 +5525,8 @@
     "wc": true,
     "note": "Ramped entrance"
    },
-   "pos": "exact"
+   "pos": "exact",
+   "checkSocials": "Website blocks automatic reading (bot verification)"
   },
   {
    "id": "bath-house",
@@ -5558,7 +5550,8 @@
     "Spin to Win in the Greene King app: chance of a free main, pud or pint",
     "Tub2Pub: bring clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan",
     "Festive menus and buffets; Christmas quizzes and karaoke mentioned (no dates)",
-    "Christmas hours: 24 Dec 12-11pm, 25 Dec 11am-3pm, 26 Dec 12-11pm"
+    "Christmas hours: 24 Dec 12-11pm, 25 Dec 11am-3pm, 26 Dec 12-11pm",
+    "Student discount: 20% off food and drink with a student discount card"
    ],
    "src": "https://www.greeneking.co.uk/pubs/cambridgeshire/bath-house",
    "lat": 52.204089,
@@ -6926,7 +6919,23 @@
      "kind": "offer"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "Aston Villa v Leeds, 12:30pm (TNT Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Hull City v Liverpool, 5:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Newcastle v Manchester City, 8pm (Sky Sports 1)",
+     "kind": "sport"
+    }
+   ],
    "offers": [
     "Lunch deal £10",
     "Kids meal deal £5.50",
@@ -7009,7 +7018,7 @@
      "kind": "offer"
     }
    ],
-   "checkSocials": "Website lists drinks deals but no events"
+   "checkSocials": "Website blocks automatic reading (bot verification)"
   },
   {
    "id": "hudsons",
@@ -7061,7 +7070,8 @@
    },
    "indie": false,
    "weekly": [],
-   "offers": []
+   "offers": [],
+   "checkSocials": "Website blocks automatic reading (bot verification)"
   },
   {
    "id": "lord-byron",
@@ -7332,7 +7342,93 @@
     "Grassed garden and covered patio",
     "Pool and darts"
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "Sheffield United v Middlesbrough, 12:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Bolton v Burnley, 12:30pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Aston Villa v Leeds, 12:30pm (TNT Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Cardiff v Millwall, 3pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Lincoln v West Brom, 3pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Portsmouth v Watford, 3pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Preston v Derby, 3pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "QPR v Bristol City, 3pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Stoke v Wrexham, 3pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "West Ham v Norwich, 3pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Wolves v Swansea, 3pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Blackburn v Birmingham, 3pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Hull City v Liverpool, 5:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "Newcastle v Manchester City, 8pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "Coventry v Chelsea, 2pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "Manchester United v Nottingham Forest, 4:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "Crystal Palace v Arsenal, 7pm (Sky Sports 1)",
+     "kind": "sport"
+    }
+   ],
    "src": "https://camra.org.uk/pubs/131277",
    "lat": 52.229599,
    "lng": 0.1277,
@@ -7355,8 +7451,7 @@
      "title": "Sunday roasts (beef, turkey or gammon) £14.95, 12-5pm",
      "kind": "offer"
     }
-   ],
-   "checkSocials": "Website events page is empty"
+   ]
   },
   {
    "id": "carlton-arms",
@@ -7551,16 +7646,6 @@
     }
    ],
    "events": [
-    {
-     "date": "2026-12-23",
-     "title": "PDC World Darts Championship, 12:30pm",
-     "kind": "sport"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "PDC World Darts Championship, 7pm",
-     "kind": "sport"
-    },
     {
      "date": "2026-12-26",
      "title": "Aston Villa v Leeds, 12:30pm",
@@ -8324,7 +8409,7 @@
     "Tasting menus Thu-Sat: 3 courses £40, 5 courses £60, 7 courses £85 (wine flights £30/£50/£70)"
    ],
    "events": [],
-   "checkSocials": "Website has no event listings"
+   "checkSocials": "Website blocks automatic reading (bot verification)"
   },
   {
    "id": "starman",
@@ -8589,11 +8674,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-23",
-     "title": "Holy Communion, 12:30pm",
-     "kind": "event"
-    },
-    {
      "date": "2026-12-24",
      "title": "Nativity Service 4pm; Midnight Mass 11:30pm (free, no booking)",
      "kind": "classical"
@@ -8617,6 +8697,21 @@
      "date": "2027-01-03",
      "title": "Epiphany: Choral Eucharist 10am; Choral Evensong 4pm",
      "kind": "classical"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "Evensong, 4pm: choristers sing Britten's A Ceremony of Carols",
+     "kind": "classical"
+    },
+    {
+     "date": "2027-01-31",
+     "title": "All-together Eucharist for Candlemas, 10am",
+     "kind": "event"
+    },
+    {
+     "date": "2027-01-31",
+     "title": "Candlemas candlelit service, 4pm, processing to Michaelhouse",
+     "kind": "event"
     }
    ],
    "weekly": [
