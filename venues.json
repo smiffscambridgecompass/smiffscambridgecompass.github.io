@@ -1,7 +1,7 @@
 {
  "meta": {
-  "checked": "2026-12-24",
-  "checkedLabel": "Thu 24 Dec 2026"
+  "checked": "2026-12-25",
+  "checkedLabel": "Fri 25 Dec 2026"
  },
  "venues": [
   {
@@ -30,7 +30,7 @@
     "Chapel Down competition: chance to win an experience for two at Chapel Down Vineyard (T&Cs apply)",
     "Tub2Pub is back for 2027: recycle clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan Cancer Support",
     "Christmas 2026: festive menus and parties (Christmas quizzes to karaoke mentioned, no dates)",
-    "Festive hours: Christmas Eve 11am-11pm (food 12-8pm); Christmas Day 12-3pm; Boxing Day 12-10:30pm (food 12-9pm)"
+    "Festive hours: Christmas Day 12-3pm; Boxing Day 12-10:30pm (food 12-9pm); New Year's Eve 12pm-12:30am (food 12-10pm)"
    ],
    "eventsUrl": "https://www.greeneking.co.uk/pubs/cambridgeshire/eagle/whats-on",
    "amen": {
@@ -270,7 +270,7 @@
    ],
    "notes": [
     "Festive menu from the end of November; booking strongly advised",
-    "Christmas: 24 Dec 12–5pm, closed 25–28 Dec, 31 Dec 12–8pm, closed 1 Jan",
+    "Christmas: closed 25–28 Dec, 31 Dec 12–8pm, closed 1 Jan",
     "Private “Press Room” for up to 18",
     "StreetSmart: a voluntary £1 is added to table bills in November and December, and all of it goes to fighting homelessness in Cambridge."
    ],
@@ -295,7 +295,7 @@
    "indie": false,
    "group": "Greene King",
    "offers": [
-    "Christmas hours: 24 Dec bar 12-5pm (kitchen 12-2pm); closed 25-28 Dec; 29-30 Dec bar 12-11pm (kitchen 12-2pm & 6-9pm); 31 Dec bar 12-8pm (kitchen 12-2pm); closed 1 Jan; 2 Jan bar 12-11pm (kitchen 12-4pm & 6-9pm)",
+    "Christmas hours: closed 25-28 Dec; 29-30 Dec bar 12-11pm (kitchen 12-2pm & 6-9pm); 31 Dec bar 12-8pm (kitchen 12-2pm); closed 1 Jan; 2 Jan bar 12-11pm (kitchen 12-4pm & 6-9pm)",
     "Christmas Pressed burger (£16): dry-aged beef, Stilton, lyonnaise onions, cranberry"
    ]
   },
@@ -526,7 +526,7 @@
     "Chapel Down competition: chance to win an experience for two at Chapel Down Vineyard (T&Cs apply)",
     "Tub2Pub is back for 2027: recycle clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan Cancer Support",
     "Christmas: festive menus, buffets and drinks (no prices)",
-    "Festive hours: Christmas Eve 12-10pm (food 12-8pm); Christmas Day 12-3pm; Boxing Day 12-9pm (food 12-8pm)"
+    "Festive hours: Christmas Day 12-3pm; Boxing Day 12-9pm (food 12-8pm); New Year's Eve 12pm-12:30am (food 12-8pm)"
    ],
    "weekly": [
     {
@@ -581,7 +581,7 @@
     "Chapel Down competition: chance to win an experience for two at Chapel Down Vineyard (T&Cs apply)",
     "Tub2Pub is back for 2027: recycle clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan Cancer Support",
     "Christmas: Christmas Day turkey dinner, Festive Fayre and buffet menus, festive cocktails (no prices)",
-    "Festive hours: Christmas Eve 12-10:30pm (food 12-9pm); Christmas Day 11am-3pm (food 12-3pm); Boxing Day 12-10pm (food 12-8:30pm)"
+    "Festive hours: Christmas Day 11am-3pm (food 12-3pm); Boxing Day 12-10pm (food 12-8:30pm); New Year's Eve 12pm-12:30am (food 12-9pm)"
    ],
    "amen": {
     "garden": true,
@@ -745,7 +745,7 @@
     "Christmas 2026 festive party menu, sharers and drinks packages (£10pp food / £5pp drinks deposit)",
     "Christmas Kindness raffle (£5 tickets to charity), drawn in January",
     "Six Nations 2027 (February): book a table for match days",
-    "Festive hours: Christmas Eve 12-11pm, Christmas Day 12-6pm, Boxing Day 12-11pm, 27 Dec 11am-12am, 28 Dec 10am-10pm, 29-30 Dec 12-11pm, NYE 12pm-1am, New Year's Day 12-11pm",
+    "Festive hours: Christmas Day 12-6pm, Boxing Day 12-11pm, 27 Dec 11am-12am, 28 Dec 10am-10pm, 29-30 Dec 12-11pm, NYE 12pm-1am, New Year's Day 12-11pm",
     "Winter Set Menu launching January 2027"
    ],
    "events": [
@@ -937,7 +937,7 @@
    "events": [],
    "weekly": [],
    "offers": [
-    "Christmas hours 2026: 24 Dec 12-9pm, 25 Dec 12-7pm, closed 26-29 Dec, 30 Dec 4-11pm, NYE 12pm-12:30am, closed 1 Jan"
+    "Christmas hours 2026: 25 Dec 12-7pm, closed 26-29 Dec, 30 Dec 4-11pm, NYE 12pm-12:30am, closed 1 Jan"
    ]
   },
   {
@@ -1182,7 +1182,7 @@
    "offers": [
     "Loyalty card: earn points every visit, redeem against your next bar bill",
     "Sunday roasts return from 10 January 2027",
-    "Christmas hours: 24 Dec bar 12-5pm (kitchen 12-2:30pm); closed 25-27 Dec",
+    "Christmas hours: closed 25-27 Dec",
     "Winter Pimms: 50p from each one goes to Cambridge Food Bank"
    ],
    "weekly": []
@@ -1303,7 +1303,7 @@
    "pos": "exact",
    "offers": [
     "Mikkeller Running Club (first Saturday of the month, 3pm): 10% off tap beer and soft drinks afterwards",
-    "Christmas hours: 24 Dec 10am-6pm, 25 Dec 12-2:30pm, 26 Dec closed, 27-28 Dec 3-9pm, 29-30 Dec 3-11pm, 31 Dec 12pm-1am, New Year's Day closed"
+    "Christmas hours: 25 Dec 12-2:30pm, 26 Dec closed, 27-28 Dec 3-9pm, 29-30 Dec 3-11pm, 31 Dec 12pm-1am, New Year's Day closed"
    ],
    "events": [
     {
@@ -1462,8 +1462,9 @@
    "offers": [
     "Six Nations live rugby, 4 Feb-27 May 2027 (no fixtures listed)",
     "Bottomless brunch menu (no details listed)",
-    "Festive hours: Christmas Eve 10am-9pm (kitchen 10am-8pm); closed Christmas Day; Boxing Day 10am-11pm (kitchen 10am-7pm); New Year's Eve 10am-2am (kitchen 10am-7pm); closed New Year's Day"
-   ]
+    "Festive hours: closed Christmas Day; Boxing Day 10am-11pm (kitchen 10am-7pm); New Year's Eve 10am-2am (kitchen 10am-7pm); closed New Year's Day"
+   ],
+   "checkSocials": "Website blocks automatic reading (bot verification)"
   },
   {
    "id": "revolution",
@@ -1564,7 +1565,7 @@
     "Lunch deal Mon-Fri 12-4pm: main and a soft drink £10.95 (alcoholic drink +£2)",
     "Shots: three for £9; bombs: two for £9",
     "Greene King app Spin to Win: chance to win a main, pud or pint",
-    "Christmas hours: Christmas Eve 12pm-12am (food 12-8pm); Christmas Day closed; Boxing Day 11am-11pm (food 12-8pm)",
+    "Christmas hours: Christmas Day closed; Boxing Day 11am-11pm (food 12-8pm); New Year's Eve 12pm-1am (food 12-8pm)",
     "Sky Sports and TNT Sports shown (football, rugby, NFL)"
    ],
    "weekly": [
@@ -1668,8 +1669,7 @@
     }
    ],
    "indie": false,
-   "group": "Knight Pub Company",
-   "checkSocials": "Website could not be read (no readable content)"
+   "group": "Knight Pub Company"
   },
   {
    "id": "alma",
@@ -1827,7 +1827,7 @@
     }
    ],
    "offers": [
-    "Festive hours: Christmas Eve 12-9pm; Christmas Day 12-2pm; Boxing Day 1-6pm; 27 Dec 4-10:30pm; 28-30 Dec 5-11pm; New Year's Eve 1pm-late; closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
+    "Festive hours: Christmas Day 12-2pm; Boxing Day 1-6pm; 27 Dec 4-10:30pm; 28-30 Dec 5-11pm; New Year's Eve 1pm-late; closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
    ]
   },
   {
@@ -1866,7 +1866,7 @@
     "£10 classic cocktails",
     "Beer & Burger, Wine & Dine and Steak Night deals (days and prices not stated)",
     "Cocktail masterclasses and private dining (no dates)",
-    "Festive hours: closed Christmas Day, Boxing Day, 1-4 Jan and 11 Jan; Christmas Eve bookings until 7pm; Mon 28 Dec bar 11am-5pm (food 12-4pm); NYE food until 9.45pm"
+    "Festive hours: closed Christmas Day, Boxing Day, 1-4 Jan and 11 Jan; Mon 28 Dec bar 11am-5pm (food 12-4pm); NYE food until 9.45pm"
    ],
    "amen": {
     "garden": true,
@@ -2007,7 +2007,7 @@
     },
     {
      "date": "2027-03-26",
-     "title": "Oh doom!",
+     "title": "Oh doom!, with No Kaisō",
      "kind": "music"
     },
     {
@@ -2048,6 +2048,11 @@
     {
      "date": "2027-04-29",
      "title": "Doris Brendel and Haze",
+     "kind": "music"
+    },
+    {
+     "date": "2027-04-30",
+     "title": "False Advertising, with No Kaisō",
      "kind": "music"
     },
     {
@@ -2321,7 +2326,7 @@
     "Lunch Club Mon-Fri 12-5pm (T&Cs say 12-4pm): lunch from £10.95",
     "Seniors deal (60+) Mon-Fri 12-5pm: 2 courses from £8.45 / 3 for £9.95 (page also shows £9.95 and £11.95 for 2 courses)",
     "Spin to Win on the Greene King app: win free food or drink",
-    "Christmas hours: Christmas Eve 12-11pm (food 12-8pm); Christmas Day 11am-6pm (food 11:30am-4pm); Boxing Day 12-11pm (food 12-9pm)",
+    "Christmas hours: Christmas Day 11am-6pm (food 11:30am-4pm); Boxing Day 12-11pm (food 12-9pm); New Year's Eve 12-9pm (food 12-8pm)",
     "Sky Sports and TNT Sports shown (no fixtures listed)"
    ],
    "notes": [
@@ -2409,7 +2414,7 @@
    "events": [],
    "weekly": [],
    "offers": [
-    "Christmas hours: Christmas Eve 12-5pm; closed Christmas Day and Boxing Day"
+    "Christmas hours: closed Christmas Day and Boxing Day"
    ]
   },
   {
@@ -4626,7 +4631,6 @@
     "Takeaway Mon–Thu (collection)"
    ],
    "offers": [
-    "Christmas menu 16 Nov-24 Dec",
     "Early Bird menu"
    ],
    "src": "https://www.navadhanya.co.uk",
@@ -4881,8 +4885,7 @@
    },
    "pos": "exact",
    "indie": false,
-   "events": [],
-   "checkSocials": "Website blocks automatic reading (bot verification)"
+   "events": []
   },
   {
    "id": "empress",
@@ -5238,7 +5241,7 @@
     "Tub2Pub: bring clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan",
     "Christmas 2026 festive menus and buffets (no dates or prices listed)",
     "Live sport on Sky Sports & TNT Sports (fixtures list not loading)",
-    "Festive hours: Christmas Eve 12pm-12am (food 12-9pm); closed Christmas Day; Boxing Day 12-11pm (food 12-8pm)",
+    "Festive hours: closed Christmas Day; Boxing Day 12-11pm (food 12-8pm); New Year's Eve 12pm-1am (food 12-9pm)",
     "Student discount: 20% off food and drink with a student discount card"
    ],
    "amen": {
@@ -5347,7 +5350,7 @@
     "Spin to Win in the Greene King app: chance of a free main, pud or pint",
     "Tub2Pub: bring clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan",
     "Live sport on Sky Sports & TNT Sports (no fixtures listed)",
-    "Festive menus and Boxing Day dining; Christmas Eve 10am-12am, Christmas Day closed, Boxing Day 11am-11pm",
+    "Festive hours: closed Christmas Day; Boxing Day 11am-11pm (food 12-8pm); New Year's Eve 11am-1am (food 12-9pm)",
     "Student discount: 20% off food and drink with a student discount card"
    ],
    "amen": {
@@ -5512,7 +5515,7 @@
    ],
    "offers": [
     "Six Nations live rugby, 4 Feb-27 May 2027 (no fixtures listed)",
-    "Festive hours: Christmas Eve 12-11pm (kitchen 12-8pm); closed Christmas Day; Boxing Day 12-6pm (kitchen 12-5pm); New Year's Eve 12pm-2am (kitchen 12-8pm); closed New Year's Day"
+    "Festive hours: closed Christmas Day; Boxing Day 12-6pm (kitchen 12-5pm); New Year's Eve 12pm-2am (kitchen 12-8pm); closed New Year's Day"
    ],
    "amen": {
     "garden": false,
@@ -5550,7 +5553,7 @@
     "Spin to Win in the Greene King app: chance of a free main, pud or pint",
     "Tub2Pub: bring clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan",
     "Festive menus and buffets; Christmas quizzes and karaoke mentioned (no dates)",
-    "Christmas hours: 24 Dec 12-11pm, 25 Dec 11am-3pm, 26 Dec 12-11pm",
+    "Christmas hours: Christmas Day 11am-3pm (food 12-3pm); Boxing Day 12-11pm (food 12-8pm); New Year's Eve 12pm-12:30am (food 12-9pm)",
     "Student discount: 20% off food and drink with a student discount card"
    ],
    "src": "https://www.greeneking.co.uk/pubs/cambridgeshire/bath-house",
@@ -5733,7 +5736,7 @@
     "Festive Fayre menu until 3 Jan 2027 (excl. Christmas Day & NYE; £5pp deposit)",
     "World Darts Championship shown live, until 3 Jan",
     "Spin to Win in the Greene King app: chance of a free main, pud or pint",
-    "Festive hours: Christmas Eve 12-10pm (food 12-9pm); Christmas Day 11am-6pm; Boxing Day 12-10pm (food 12-8pm)"
+    "Festive hours: Christmas Day 11am-6pm (food 11:30am-4pm); Boxing Day 12-10pm (food 12-8pm); New Year's Eve 12pm-1am (food 12-8pm)"
    ],
    "src": "https://camra.org.uk/pubs/131494",
    "lat": 52.2276,
@@ -5785,7 +5788,7 @@
     "Spin to Win in the Greene King app: chance of a free main, pud or pint",
     "Weekend brunch menu",
     "Tub2Pub from 1 Jan: bring empty sweet/biscuit tubs to raise money for Macmillan",
-    "Festive hours: Christmas Eve 9am-11:30pm (food until 8pm); Christmas Day 11am-6pm; Boxing Day 9am-10:30pm (food until 7pm)"
+    "Festive hours: Christmas Day 11am-6pm; Boxing Day 9am-10:30pm (food until 7pm); New Year's Eve 9am-11:30pm (food until 9pm)"
    ],
    "src": "https://www.greeneking.co.uk/pubs/cambridgeshire/robin-hood",
    "lat": 52.183998,
@@ -5830,11 +5833,6 @@
     }
    ],
    "events": [
-    {
-     "date": "2026-12-24",
-     "title": "Breakfast with Santa (book ahead; £5 deposit per adult and child)",
-     "kind": "event"
-    },
     {
      "date": "2026-12-25",
      "title": "Christmas Day menu, open 11am-6pm (bookings close 23 Dec; £10 deposit per person)",
@@ -6050,7 +6048,7 @@
    ],
    "offers": [
     "Christmas set menus 16 Nov 2026-10 Jan 2027, from £18.95pp (tables of 4: £20/£25/£30; tables of 6 Mon-Thu: £20/£25/£30; Midweek Express £18.95)",
-    "Festive hours: closed 24-26 Dec; open 27-31 Dec; closed 1-2 Jan; reopens 3 Jan"
+    "Festive hours: closed 25-26 Dec; open 27-31 Dec; closed 1 Jan; open from Sat 2 Jan"
    ],
    "src": "https://camra.org.uk/pubs/131218",
    "lat": 52.189201,
@@ -6430,7 +6428,7 @@
    ],
    "offers": [
     "Corkage £14 per wine off the shelf; none on wines over £60 except fizz; £7 half-bottles",
-    "Christmas hours: 24 Dec 10am-5pm; closed 25-26 Dec; 27 Dec 11am-8pm; 31 Dec 10am-6pm; closed 1 Jan; 2-14 Jan 11am-8pm; closed 10 Jan (staff party)"
+    "Christmas hours: closed 25-26 Dec; 27 Dec 11am-8pm; 31 Dec 10am-6pm; closed 1 Jan; 2-14 Jan 11am-8pm; closed 10 Jan (staff party)"
    ],
    "notes": [
     "Pick any bottle off the shop shelves to drink in the bar (corkage applies)"
@@ -6489,7 +6487,7 @@
    "indie": true,
    "offers": [
     "Corkage £12 per wine off the shelf; none on still wines over £60 (fizz still charged); £5 half-bottles; £2 beers and ciders",
-    "Christmas hours: 24 Dec 10am-5pm; closed 25-26 Dec; 27 Dec 11am-7pm; 31 Dec 10am-6pm; closed 1 Jan; 2-14 Jan 11am-7pm; closed 10 Jan (staff party)"
+    "Christmas hours: closed 25-26 Dec; 27 Dec 11am-7pm; 31 Dec 10am-6pm; closed 1 Jan; 2-14 Jan 11am-7pm; closed 10 Jan (staff party)"
    ],
    "weekly": [],
    "checkSocials": "No upcoming events listed"
@@ -6553,7 +6551,7 @@
     "2 for £20 shop offers (ask staff)",
     "10% off drinking in for NHS staff and local businesses",
     "Corkage £12 per wine off the shelf; none on wines over £50; £2 on beers and ciders",
-    "Christmas hours: 24 Dec 10am-5pm; closed 25-26 Dec; 27 Dec 11am-7pm; 31 Dec 10am-6pm; closed 1 Jan; 2-14 Jan 11am-7pm; closed 10 Jan (staff party)"
+    "Christmas hours: closed 25-26 Dec; 27 Dec 11am-7pm; 31 Dec 10am-6pm; closed 1 Jan; 2-14 Jan 11am-7pm; closed 10 Jan (staff party)"
    ],
    "notes": [
     "The shop opens from 11am (Sat 10am)"
@@ -6712,8 +6710,7 @@
    },
    "indie": true,
    "offers": [
-    "Christmas set menu until 24 Dec: 2 courses £31, 3 courses £39",
-    "Festive hours: Christmas Eve 12-5:30pm, closed Christmas Day, Boxing Day 12-5:30pm, Twixmas 12-10:30pm, NYE 12pm-1am, New Year's Day 12-5:30pm"
+    "Festive hours: closed Christmas Day, Boxing Day 12-5:30pm, Twixmas 12-10:30pm, NYE 12pm-1am, New Year's Day 12-5:30pm"
    ]
   },
   {
@@ -6850,7 +6847,7 @@
    "offers": [
     "Christmas Kindness raffle, £5 a ticket, drawn in January",
     "Christmas celebrations, festive drinks menu and gift vouchers (see oldticketoffice.com/christmas)",
-    "Festive hours: Christmas Eve 12-8pm, closed Christmas Day & Boxing Day, 27-30 Dec normal hours, New Year's Eve 12-10.45pm, New Year's Day 12-9pm",
+    "Festive hours: closed Christmas Day & Boxing Day, 27-30 Dec normal hours, New Year's Eve 12-10.45pm, New Year's Day 12-9pm",
     "Six Nations 2027 (February)"
    ],
    "src": "https://camra.org.uk/pubs/131420",
@@ -6972,7 +6969,7 @@
    ],
    "offers": [
     "Free glass of champagne when you register (Rewards)",
-    "Festive hours: Christmas Eve 11am-11pm, Christmas Day 11:30am-6pm, Boxing Day 11am-10:30pm, NYE 11am-1am, New Year's Day 11am-10:30pm"
+    "Festive hours: Christmas Day 11:30am-6pm, Boxing Day 11am-10:30pm, NYE 11am-1am, New Year's Day 11am-10:30pm"
    ],
    "src": "https://camra.org.uk/pubs/131504",
    "lat": 52.176556,
@@ -7227,7 +7224,6 @@
    "group": "Star Pubs (Heineken)",
    "offers": [
     "Christmas Day fully booked",
-    "Festive menu until 24 Dec",
     "Party/group bookings: £10pp non-refundable deposit"
    ],
    "weekly": [
@@ -7255,9 +7251,7 @@
     "Roof terrace",
     "Fenced garden"
    ],
-   "offers": [
-    "Christmas party bookings 20 Nov-24 Dec (min 6 people, up to whole venue hire for 140)"
-   ],
+   "offers": [],
    "notes": [
     "Closed Tuesdays and Wednesdays"
    ],
@@ -7698,7 +7692,8 @@
    },
    "group": "Greene King-owned, run independently",
    "indie": false,
-   "offers": []
+   "offers": [],
+   "checkSocials": "Website could not be read for fixtures; it points to Instagram"
   },
   {
    "id": "architect",
@@ -7757,11 +7752,6 @@
     "Inglenook fireplace"
    ],
    "events": [
-    {
-     "date": "2026-12-24",
-     "title": "Quiz night (fortnightly Thursdays)",
-     "kind": "quiz"
-    },
     {
      "date": "2027-01-07",
      "title": "Quiz night (fortnightly Thursdays)",
@@ -8291,7 +8281,7 @@
    ],
    "offers": [
     "Free glass of champagne when you register for Rewards",
-    "Christmas hours: Christmas Eve 11-23:00, Christmas Day 11:30-18:00, Boxing Day 11-22:30, NYE 11-01:00, New Year's Day 11-22:30",
+    "Christmas hours: Christmas Day 11:30-18:00, Boxing Day 11-22:30, NYE 11-01:00, New Year's Day 11-22:30",
     "3 small plates and a bottle of wine for £35 (selected wines)"
    ],
    "src": "https://camra.org.uk/pubs/131238",
@@ -8330,12 +8320,12 @@
    ],
    "events": [
     {
-     "date": "2026-12-25",
+     "date": "2027-01-29",
      "title": "Pub quiz (last Friday of the month)",
      "kind": "quiz"
     },
     {
-     "date": "2027-01-29",
+     "date": "2027-02-26",
      "title": "Pub quiz (last Friday of the month)",
      "kind": "quiz"
     }
@@ -8506,11 +8496,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-24",
-     "title": "A Festival of Nine Lessons and Carols, 3pm (free tickets by ballot only, ballot now closed; no public queue)",
-     "kind": "classical"
-    },
-    {
      "date": "2027-02-26",
      "title": "The Choir of King's College, Cambridge in Concert",
      "kind": "classical"
@@ -8603,11 +8588,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-24",
-     "title": "Christmas Eve Crib Service, 3:30pm",
-     "kind": "event"
-    },
-    {
      "date": "2026-12-25",
      "title": "Christmas Day Eucharist, 9:30am",
      "kind": "event"
@@ -8673,11 +8653,6 @@
     "Free entry (retiring collection)"
    ],
    "events": [
-    {
-     "date": "2026-12-24",
-     "title": "Nativity Service 4pm; Midnight Mass 11:30pm (free, no booking)",
-     "kind": "classical"
-    },
     {
      "date": "2026-12-25",
      "title": "Christmas Day: Holy Communion 8am; Choral Eucharist 10am; Choral Mattins 11:45am",
