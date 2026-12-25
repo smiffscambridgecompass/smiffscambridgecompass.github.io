@@ -1,57 +1,78 @@
 {
   "_note": "The latest newsletter issue, shown on smiffs.uk/newsletter/. Replace this each Friday after the email goes out; the page rebuilds on push.",
   "subscribe_url": "https://justins-newsletter-bec391.beehiiv.com/subscribe",
-  "sent": "2026-12-11",
-  "title": "Carols at the Free Press: your week in Cambridge pubs",
-  "range": "Friday 11 to Thursday 17 December",
-  "web_url": "https://justins-newsletter-bec391.beehiiv.com/p/comedy-flamenco-and-a-star-wars-quiz-your-week-in-cambridge-pubs-1-1-1-1",
+  "sent": "2026-12-19",
+  "title": "Christmas jumpers at Byron's Bear: your week in Cambridge pubs",
+  "range": "Saturday 19 to Thursday 24 December",
+  "web_url": "https://justins-newsletter-bec391.beehiiv.com/p/comedy-flamenco-and-a-star-wars-quiz-your-week-in-cambridge-pubs-1-1-1-1-1",
   "pick": {
-    "what": "Christmas carols",
-    "venue": "free-press",
-    "venue_name": "The Free Press",
-    "detail": "Sunday 13 December, from 6pm. Carols in one of Cambridge's cosiest little pubs, with free mince pies, hot chocolate and mulled wine. Get there early, it's not a big room."
+    "what": "Christmas Jumper & Carols Party",
+    "venue": "byrons-bear",
+    "venue_name": "Byron's Bear",
+    "detail": "Sunday 20 December, from 6pm, free entry. Dig out the worst jumper you own and sing some carols. A proper way to kick off Christmas week."
   },
   "days": [
     {
-      "day": "Friday 11 Dec",
+      "day": "Saturday 19 Dec",
       "items": [
         {
-          "what": "Irish trad music",
-          "venue": "st-radegund",
-          "venue_name": "St Radegund",
+          "what": "Darkhorse",
+          "venue": "six-bells",
+          "venue_name": "The Six Bells",
+          "detail": "8.30pm (free)"
+        },
+        {
+          "what": "Little White Lies",
+          "venue": "town-gown",
+          "venue_name": "Town & Gown",
           "detail": "8pm"
         },
         {
-          "what": "Horace Andy & The Dub Asante Band",
-          "venue": "junction",
-          "venue_name": "Cambridge Junction",
-          "detail": ""
-        },
-        {
-          "what": "DJ Sessions: Freedom Sound!",
-          "venue": "hot-numbers",
-          "venue_name": "Hot Numbers",
-          "detail": "Gwydir St, 6 to 11pm"
-        }
-      ]
-    },
-    {
-      "day": "Saturday 12 Dec",
-      "items": [
-        {
-          "what": "The Sound Of Pop Art, free live music",
+          "what": "Allotment, free live music",
           "venue": "hudsons",
           "venue_name": "Hudson's Ale House",
-          "detail": "7.30 to 10.30pm"
-        },
+          "detail": "7.30 to 10pm"
+        }
+      ]
+    },
+    {
+      "day": "Sunday 20 Dec",
+      "items": [
         {
-          "what": "Music bingo",
-          "venue": "kings-head-fen-ditton",
-          "venue_name": "the Kings Head, Fen Ditton",
-          "detail": ""
-        },
+          "what": "Songsmith Sessions open mic",
+          "venue": "alma",
+          "venue_name": "The Alma",
+          "detail": "7.30pm (free)"
+        }
+      ]
+    },
+    {
+      "day": "Monday 21 Dec",
+      "items": [
         {
-          "what": "Mr Wilson's Second Liners",
+          "what": "Quiz night",
+          "venue": "six-bells",
+          "venue_name": "The Six Bells",
+          "detail": "8pm: £2 to play, with chocolate, cash or the jackpot to win"
+        }
+      ]
+    },
+    {
+      "day": "Tuesday 22 Dec",
+      "items": [
+        {
+          "what": "Mark's Big Brain Quiz",
+          "venue": "red-bull",
+          "venue_name": "The Red Bull",
+          "detail": "7pm"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday 23 Dec",
+      "items": [
+        {
+          "what": "Merry Skamas with Big 10 & The Dekkertones",
           "venue": "junction",
           "venue_name": "Cambridge Junction",
           "detail": ""
@@ -59,65 +80,21 @@
       ]
     },
     {
-      "day": "Sunday 13 Dec",
+      "day": "Thursday 24 Dec",
       "items": [
         {
-          "what": "The Fridgidaires",
-          "venue": "kingston-arms",
-          "venue_name": "The Kingston Arms",
-          "detail": "free"
-        }
-      ]
-    },
-    {
-      "day": "Monday 14 Dec",
-      "items": [
-        {
-          "what": "Pub quiz (second Monday of the month)",
-          "venue": "kingston-arms",
-          "venue_name": "The Kingston Arms",
-          "detail": "7.30pm"
-        }
-      ]
-    },
-    {
-      "day": "Tuesday 15 Dec",
-      "items": [
-        {
-          "what": "Festive quiz",
-          "venue": "green-man-grantchester",
-          "venue_name": "the Green Man, Grantchester",
-          "detail": "7.30pm: free entry, but book a table and add \"Quiz Night\" in the notes"
-        }
-      ]
-    },
-    {
-      "day": "Wednesday 16 Dec",
-      "items": [
-        {
-          "what": "Christmas movies quiz",
-          "venue": "byrons-bear",
-          "venue_name": "Byron's Bear",
-          "detail": "8pm: £3 entry and a £100 bar tab to win"
-        }
-      ]
-    },
-    {
-      "day": "Thursday 17 Dec",
-      "items": [
-        {
-          "what": "Carol concert",
-          "venue": "six-bells",
-          "venue_name": "The Six Bells",
-          "detail": "8pm (free): mulled wine, mince pies and a raffle for Jimmy's Nightshelter"
+          "what": "Christmas Eve quiz night",
+          "venue": "green-dragon",
+          "venue_name": "the Green Dragon",
+          "detail": ""
         }
       ]
     }
   ],
   "deal": {
-    "what": "Cocktail Club",
-    "venue": "carpenters-arms",
-    "venue_name": "The Carpenters Arms",
-    "detail": "£6 cocktails and mocktails from 4pm, Sunday to Thursday"
+    "what": "Prosecco",
+    "venue": "earl-beaconsfield",
+    "venue_name": "The Earl of Beaconsfield",
+    "detail": "a bottle of Prosecco or rosé for £19, Thursday to Saturday, 5 to 8pm"
   }
 }
