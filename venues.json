@@ -1,7 +1,7 @@
 {
  "meta": {
-  "checked": "2026-12-28",
-  "checkedLabel": "Mon 28 Dec 2026"
+  "checked": "2026-12-29",
+  "checkedLabel": "Tue 29 Dec 2026"
  },
  "venues": [
   {
@@ -268,7 +268,7 @@
    ],
    "notes": [
     "Festive menu from the end of November; booking strongly advised",
-    "New Year: closed 28 Dec, 31 Dec 12–8pm, closed 1 Jan",
+    "New Year: 31 Dec 12–8pm, closed 1 Jan",
     "Private “Press Room” for up to 18",
     "StreetSmart: a voluntary £1 is added to table bills in November and December, and all of it goes to fighting homelessness in Cambridge."
    ],
@@ -293,7 +293,7 @@
    "indie": false,
    "group": "Greene King",
    "offers": [
-    "New Year hours: closed Mon 28 Dec; 29-30 Dec bar 12-11pm (kitchen 12-2pm & 6-9pm); 31 Dec bar 12-8pm (kitchen 12-2pm); closed 1 Jan; 2 Jan bar 12-11pm (kitchen 12-4pm & 6-9pm)",
+    "New Year hours: 29-30 Dec bar 12-11pm (kitchen 12-2pm & 6-9pm); 31 Dec bar 12-8pm (kitchen 12-2pm); closed 1 Jan; 2 Jan bar 12-11pm (kitchen 12-4pm & 6-9pm)",
     "Christmas Pressed burger (£16): dry-aged beef, Stilton, lyonnaise onions, cranberry"
    ]
   },
@@ -766,7 +766,7 @@
     "Christmas 2026 festive party menu, sharers and drinks packages (£10pp food / £5pp drinks deposit)",
     "Christmas Kindness raffle (£5 tickets to charity), drawn in January",
     "Six Nations 2027 (February): book a table for match days",
-    "New Year hours: 28 Dec 10am-10pm, 29-30 Dec 12-11pm, NYE 12pm-1am, New Year's Day 12-11pm",
+    "New Year hours: 29-30 Dec 12-11pm, NYE 12pm-1am, New Year's Day 12-11pm",
     "Winter Set Menu launching January 2027"
    ],
    "events": [
@@ -953,7 +953,7 @@
    "events": [],
    "weekly": [],
    "offers": [
-    "New Year hours: closed 28-29 Dec, 30 Dec 4-11pm, NYE 12pm-12:30am, closed 1 Jan"
+    "New Year hours: closed 29 Dec, 30 Dec 4-11pm, NYE 12pm-12:30am, closed 1 Jan"
    ]
   },
   {
@@ -1094,7 +1094,8 @@
    "pos": "exact",
    "indie": false,
    "group": "Punch Pubs",
-   "offers": []
+   "offers": [],
+   "checkSocials": "Website blocks automatic reading"
   },
   {
    "id": "alexandra-arms",
@@ -1282,7 +1283,7 @@
    "indie": true,
    "events": [],
    "offers": [
-    "Closed 1-8 January"
+    "New Year hours: New Year's Eve closes 10pm (kitchen until 8pm); closed 1-8 January"
    ]
   },
   {
@@ -1318,7 +1319,7 @@
    "pos": "exact",
    "offers": [
     "Mikkeller Running Club (first Saturday of the month, 3pm): 10% off tap beer and soft drinks afterwards",
-    "New Year hours: 28 Dec 3-9pm, 29-30 Dec 3-11pm, 31 Dec 12pm-1am, New Year's Day closed"
+    "New Year hours: 29-30 Dec 3-11pm, 31 Dec 12pm-1am, New Year's Day closed"
    ],
    "events": [
     {
@@ -1478,7 +1479,8 @@
     "Six Nations live rugby, 4 Feb-27 May 2027 (no fixtures listed)",
     "Bottomless brunch menu (no details listed)",
     "New Year hours: New Year's Eve 10am-2am (kitchen 10am-7pm); closed New Year's Day"
-   ]
+   ],
+   "checkSocials": "Website blocks automatic reading"
   },
   {
    "id": "revolution",
@@ -1841,7 +1843,7 @@
     }
    ],
    "offers": [
-    "New Year hours: 28-30 Dec 5-11pm; New Year's Eve 1pm-late; closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
+    "New Year hours: 29-30 Dec 5-11pm; New Year's Eve 1pm-late; closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
    ]
   },
   {
@@ -1880,7 +1882,7 @@
     "£10 classic cocktails",
     "Beer & Burger, Wine & Dine and Steak Night deals (days and prices not stated)",
     "Cocktail masterclasses and private dining (no dates)",
-    "New Year hours: Mon 28 Dec bar 11am-5pm (food 12-4pm); NYE food until 9.45pm; closed 1-4 Jan and 11 Jan"
+    "New Year hours: NYE food until 9.45pm; closed 1-4 Jan and 11 Jan"
    ],
    "amen": {
     "garden": true,
@@ -2419,7 +2421,7 @@
    "lat": 52.203953,
    "lng": 0.11835,
    "pos": "exact",
-   "checkSocials": "Website has no listings",
+   "checkSocials": "Website blocks automatic reading",
    "events": [],
    "weekly": [],
    "offers": []
@@ -2577,7 +2579,8 @@
     "Website says the kitchen is temporarily closed for maintenance, so food deals may be paused",
     "Website says the kitchen is temporarily closed for maintenance"
    ],
-   "events": []
+   "events": [],
+   "checkSocials": "Website blocks automatic reading"
   },
   {
    "id": "junction",
@@ -3921,7 +3924,8 @@
    "lat": 52.190751,
    "lng": 0.136535,
    "weekly": [],
-   "offers": []
+   "offers": [],
+   "checkSocials": "Website blocks automatic reading"
   },
   {
    "id": "corn-exchange",
@@ -4373,7 +4377,8 @@
      "title": "New Year's Eve party in the Ballroom, from 10pm (£60pp, £99 per couple)",
      "kind": "event"
     }
-   ]
+   ],
+   "checkSocials": "Website blocks automatic reading"
   },
   {
    "id": "ivy",
@@ -4393,7 +4398,7 @@
    ],
    "offers": [
     "Christmas set menu, until 29 Dec",
-    "Showtime Set Menu £22.95, from 4 Jan",
+    "Showtime Set Menu £22.95, 4 Jan-2 Mar",
     "£100 gift card comes with a Christmas Bear, a half bottle of Cuvée and £10 extra"
    ],
    "src": "https://ivycollection.com/restaurants/the-ivy-cambridge-brasserie/",
@@ -4462,9 +4467,34 @@
      "kind": "event"
     },
     {
+     "date": "2027-01-29",
+     "title": "Friday Lates DJ Sessions: Freedom Sound! From King St & beyond, 5-11pm",
+     "kind": "music"
+    },
+    {
+     "date": "2027-02-04",
+     "title": "Kevin Flanagan Presents: Joe English Trio, 5-11pm",
+     "kind": "music"
+    },
+    {
+     "date": "2027-02-05",
+     "title": "Friday Lates DJ Sessions: Found a Cure, 5-11pm",
+     "kind": "music"
+    },
+    {
      "date": "2027-02-09",
      "title": "Drink & Draw, Gwydir St, 6:30-8:30pm",
      "kind": "event"
+    },
+    {
+     "date": "2027-02-11",
+     "title": "Discovery Sessions, 5-11pm",
+     "kind": "music"
+    },
+    {
+     "date": "2027-02-18",
+     "title": "University of Cambridge CMP poetry and songwriter showcase, Gwydir St, 5-11pm",
+     "kind": "music"
     },
     {
      "date": "2027-02-20",
@@ -4472,8 +4502,63 @@
      "kind": "event"
     },
     {
+     "date": "2027-02-25",
+     "title": "Mike De Souza, jazz guitarist with trio/quartet, Gwydir St, 5-11pm",
+     "kind": "music"
+    },
+    {
+     "date": "2027-02-26",
+     "title": "Friday Lates DJ Sessions: Freedom Sound! Latinaires, Gwydir St, 5-11pm",
+     "kind": "music"
+    },
+    {
+     "date": "2027-03-02",
+     "title": "Creative Comic Evening with Karin Eklud, Gwydir St, 6-9pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-03-04",
+     "title": "Kevin Flanagan Presents: Zak Barrett, Gwydir St, 5-11pm",
+     "kind": "music"
+    },
+    {
+     "date": "2027-03-05",
+     "title": "Friday Lates DJ Sessions: Freedom Sound! Celebrating JD Twitch, Gwydir St, 5-11pm",
+     "kind": "music"
+    },
+    {
+     "date": "2027-03-11",
+     "title": "Jack Pearce, tenor saxophonist with quintet, Gwydir St, 5-11pm",
+     "kind": "music"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "Journey from Bean to Cup: coffee roasting, tasting and pizza lunch, The Roastery, Shepreth",
+     "kind": "event"
+    },
+    {
      "date": "2027-03-16",
      "title": "Drink & Draw, Gwydir St, 6:30-8:30pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-03-18",
+     "title": "Discovery Sessions, 5-11pm",
+     "kind": "music"
+    },
+    {
+     "date": "2027-03-19",
+     "title": "Friday Lates DJ Sessions: Freedom Sound! \"Some Other Stuff\", Gwydir St, 5-11pm",
+     "kind": "music"
+    },
+    {
+     "date": "2027-04-01",
+     "title": "Kevin Flanagan Presents: Sam Plackett, Gwydir St, 5-11pm",
+     "kind": "music"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "Journey from Bean to Cup: coffee roasting, tasting and pizza lunch, The Roastery, Shepreth",
      "kind": "event"
     },
     {
@@ -4832,6 +4917,11 @@
      "kind": "offer"
     },
     {
+     "day": "Tue",
+     "title": "Lunch Club: 9-inch pizza or salad + drink £8, 12-3pm",
+     "kind": "offer"
+    },
+    {
      "day": "Wed",
      "title": "Hoppy Midweek: £4 Brewpoint pints 4-7pm",
      "kind": "offer"
@@ -4842,8 +4932,18 @@
      "kind": "offer"
     },
     {
+     "day": "Wed",
+     "title": "Lunch Club: 9-inch pizza or salad + drink £8, 12-3pm",
+     "kind": "offer"
+    },
+    {
      "day": "Thu",
      "title": "Cocktail Club: £6 cocktails & mocktails, 4pm until close",
+     "kind": "offer"
+    },
+    {
+     "day": "Thu",
+     "title": "Lunch Club: 9-inch pizza or salad + drink £8, 12-3pm",
      "kind": "offer"
     },
     {
@@ -4852,14 +4952,17 @@
      "kind": "offer"
     },
     {
+     "day": "Fri",
+     "title": "Lunch Club: 9-inch pizza or salad + drink £8, 12-3pm",
+     "kind": "offer"
+    },
+    {
      "day": "Sun",
      "title": "Cocktail Club: £6 cocktails & mocktails, 4pm until close",
      "kind": "offer"
     }
    ],
-   "offers": [
-    "Lunch Club: 9-inch pizza or salad + a drink £8, Tue-Fri 12-3pm"
-   ],
+   "offers": [],
    "group": "Wells & Co",
    "amen": {
     "garden": true,
@@ -5509,7 +5612,8 @@
     "wc": true,
     "note": "Ramped entrance"
    },
-   "pos": "exact"
+   "pos": "exact",
+   "checkSocials": "Website blocks automatic reading"
   },
   {
    "id": "bath-house",
@@ -6007,7 +6111,7 @@
    ],
    "offers": [
     "Christmas set menus 16 Nov 2026-10 Jan 2027, from £18.95pp (tables of 4: £20/£25/£30; tables of 6 Mon-Thu: £20/£25/£30; Midweek Express £18.95)",
-    "New Year hours: open 28-31 Dec; closed 1 Jan; open from Sat 2 Jan"
+    "New Year hours: open 29-31 Dec; closed 1 Jan; open from Sat 2 Jan"
    ],
    "src": "https://camra.org.uk/pubs/131218",
    "lat": 52.189201,
@@ -6366,7 +6470,7 @@
    "pos": "exact",
    "indie": true,
    "events": [],
-   "checkSocials": "Website has no dated listings (only the Sunday carvery)"
+   "checkSocials": "Website blocks automatic reading"
   },
   {
    "id": "bridge-street-wine-bar",
@@ -6804,7 +6908,7 @@
    ],
    "offers": [
     "Christmas Kindness raffle, £5 a ticket, drawn in January",
-    "New Year hours: 28-30 Dec normal hours, New Year's Eve 12-10.45pm, New Year's Day 12-9pm",
+    "New Year hours: 29-30 Dec normal hours, New Year's Eve 12-10.45pm, New Year's Day 12-9pm",
     "Six Nations 2027 (February)"
    ],
    "src": "https://camra.org.uk/pubs/131420",
@@ -6873,7 +6977,23 @@
      "kind": "offer"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "Hull City v Leeds, 7:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-29",
+     "title": "Tottenham v Brighton, 7:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-29",
+     "title": "Everton v Manchester City, 8:15pm (Sky Sports 2)",
+     "kind": "sport"
+    }
+   ],
    "offers": [
     "Lunch deal £10",
     "Kids meal deal £5.50",
@@ -6956,7 +7076,7 @@
      "kind": "offer"
     }
    ],
-   "checkSocials": "Website has no event listings"
+   "checkSocials": "Website blocks automatic reading"
   },
   {
    "id": "hudsons",
@@ -7008,7 +7128,8 @@
    },
    "indie": false,
    "weekly": [],
-   "offers": []
+   "offers": [],
+   "checkSocials": "Website blocks automatic reading"
   },
   {
    "id": "lord-byron",
@@ -7271,18 +7392,88 @@
    ],
    "events": [
     {
-     "date": "2026-12-28",
-     "title": "South Africa v England, cricket Test match, from 8am",
+     "date": "2026-12-29",
+     "title": "Wrexham v Blackburn Rovers, 6pm (Sky Sports 1)",
      "kind": "sport"
     },
     {
      "date": "2026-12-29",
-     "title": "South Africa v England, cricket Test match, from 8am",
+     "title": "Hull City v Leeds, 7:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-29",
+     "title": "Tottenham v Brighton, 7:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-29",
+     "title": "Everton v Manchester City, 8:15pm (Sky Sports 2)",
      "kind": "sport"
     },
     {
      "date": "2026-12-30",
-     "title": "South Africa v England, cricket Test match, from 8am",
+     "title": "Coventry v Brentford, 7:30pm (Sky Sports 7)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Crystal Palace v Bournemouth, 7:30pm (Sky Sports 5)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Fulham v Arsenal, 7:30pm (Sky Sports 3)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Manchester United v Sunderland, 7:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Newcastle v Nottingham Forest, 7:30pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Aston Villa v Liverpool, 8:15pm (Sky Sports 2)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Ipswich v Chelsea, 8:15pm (Sky Sports 4)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-01",
+     "title": "Burnley v Sheffield United, 5:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-01",
+     "title": "Leeds v Everton, 8pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "Brighton v Manchester United, 12:30pm (TNT Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "Bournemouth v Aston Villa, 5:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "Chelsea v Newcastle, 2pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "Manchester City v Tottenham, 4:30pm (Sky Sports 1)",
      "kind": "sport"
     }
    ],
@@ -7502,7 +7693,48 @@
      "kind": "quiz"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "PDC World Darts Championship, 12:30pm and 7pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-29",
+     "title": "Hull City v Leeds, 7:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-29",
+     "title": "Tottenham v Brighton, 7:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-29",
+     "title": "Everton v Manchester City, 8:15pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "PDC World Darts Championship, 12:30pm and 7pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Coventry v Brentford, 7:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Crystal Palace v Bournemouth, 7:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Fulham v Arsenal, 7:30pm",
+     "kind": "sport"
+    }
+   ],
    "src": "https://camra.org.uk/pubs/131278",
    "lat": 52.213402,
    "lng": 0.112128,
@@ -7514,8 +7746,7 @@
    },
    "group": "Greene King-owned, run independently",
    "indie": false,
-   "offers": [],
-   "checkSocials": "Website could not be read for fixtures; it points to Instagram"
+   "offers": []
   },
   {
    "id": "architect",
@@ -7748,8 +7979,7 @@
     "Board games, retro gaming and pool"
    ],
    "offers": [
-    "10% off collection orders placed by phone or at the bar",
-    "New Year hours: Mon 28 Dec 3-10pm"
+    "10% off collection orders placed by phone or at the bar"
    ],
    "src": "https://camra.org.uk/pubs/131458",
    "lat": 52.2094,
@@ -7773,11 +8003,6 @@
     "src": "https://www.thecornerhousepub.co/menu?menu=drinks"
    },
    "events": [
-    {
-     "date": "2026-12-28",
-     "title": "Harlequins v Northampton Saints, 5pm (ITV4)",
-     "kind": "sport"
-    },
     {
      "date": "2026-12-29",
      "title": "Hull City v Leeds, 7:30pm (Sky Sports)",
@@ -8169,7 +8394,7 @@
     "Tasting menus Thu-Sat: 3 courses £40, 5 courses £60, 7 courses £85 (wine flights £30/£50/£70)"
    ],
    "events": [],
-   "checkSocials": "Website lists menus but no events"
+   "checkSocials": "Website blocks automatic reading"
   },
   {
    "id": "starman",
@@ -8624,6 +8849,11 @@
      "kind": "event"
     },
     {
+     "date": "2027-03-16",
+     "title": "Teacher's Evening, 5-7:30pm",
+     "kind": "event"
+    },
+    {
      "date": "2027-03-18",
      "title": "Piers Lane, piano, 8pm",
      "kind": "classical"
@@ -8702,7 +8932,7 @@
    "offers": [
     "Exhibition: Sunil Gupta: Life with a Camera, 1970 - Now (until 31 Jan 2027)",
     "Exhibition: Christopher Wood: in love (opens 12 Feb 2027)",
-    "Closed 28 December and 1 January; house closed Tue 12 Jan 2027"
+    "Closed 1 January; house closed Tue 12 Jan 2027"
    ]
   },
   {
