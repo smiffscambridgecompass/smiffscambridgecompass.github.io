@@ -1,7 +1,7 @@
 {
  "meta": {
-  "checked": "2026-12-29",
-  "checkedLabel": "Tue 29 Dec 2026"
+  "checked": "2026-12-30",
+  "checkedLabel": "Wed 30 Dec 2026"
  },
  "venues": [
   {
@@ -293,7 +293,7 @@
    "indie": false,
    "group": "Greene King",
    "offers": [
-    "New Year hours: 29-30 Dec bar 12-11pm (kitchen 12-2pm & 6-9pm); 31 Dec bar 12-8pm (kitchen 12-2pm); closed 1 Jan; 2 Jan bar 12-11pm (kitchen 12-4pm & 6-9pm)",
+    "New Year hours: 30 Dec bar 12-11pm (kitchen 12-2pm & 6-9pm); 31 Dec bar 12-8pm (kitchen 12-2pm); closed 1 Jan; 2 Jan bar 12-11pm (kitchen 12-4pm & 6-9pm)",
     "Christmas Pressed burger (£16): dry-aged beef, Stilton, lyonnaise onions, cranberry"
    ]
   },
@@ -704,7 +704,8 @@
    "lat": 52.204208,
    "lng": 0.119004,
    "offers": [
-    "Kids' mains £6.95 (incl. 2 sides)"
+    "Kids' mains £6.95 (incl. 2 sides)",
+    "Bar & Garden basket meals £16.50 each, every day"
    ],
    "amen": {
     "garden": true,
@@ -747,7 +748,13 @@
    "src": "https://camra.org.uk/pubs/131202",
    "lat": 52.207401,
    "lng": 0.122242,
-   "weekly": [],
+   "weekly": [
+    {
+     "day": "Sun",
+     "title": "Sunday roasts",
+     "kind": "offer"
+    }
+   ],
    "amen": {
     "garden": false,
     "fire": false,
@@ -766,7 +773,7 @@
     "Christmas 2026 festive party menu, sharers and drinks packages (£10pp food / £5pp drinks deposit)",
     "Christmas Kindness raffle (£5 tickets to charity), drawn in January",
     "Six Nations 2027 (February): book a table for match days",
-    "New Year hours: 29-30 Dec 12-11pm, NYE 12pm-1am, New Year's Day 12-11pm",
+    "New Year hours: 30 Dec 12-11pm, NYE 12pm-1am, New Year's Day 12-11pm",
     "Winter Set Menu launching January 2027"
    ],
    "events": [
@@ -953,7 +960,7 @@
    "events": [],
    "weekly": [],
    "offers": [
-    "New Year hours: closed 29 Dec, 30 Dec 4-11pm, NYE 12pm-12:30am, closed 1 Jan"
+    "New Year hours: 30 Dec 4-11pm, NYE 12pm-12:30am, closed 1 Jan"
    ]
   },
   {
@@ -1319,7 +1326,7 @@
    "pos": "exact",
    "offers": [
     "Mikkeller Running Club (first Saturday of the month, 3pm): 10% off tap beer and soft drinks afterwards",
-    "New Year hours: 29-30 Dec 3-11pm, 31 Dec 12pm-1am, New Year's Day closed"
+    "New Year hours: 30 Dec 3-11pm, 31 Dec 12pm-1am, New Year's Day closed"
    ],
    "events": [
     {
@@ -1582,7 +1589,8 @@
     "Shots: three for £9; bombs: two for £9",
     "Greene King app Spin to Win: chance to win a main, pud or pint",
     "New Year hours: New Year's Eve 12pm-1am (food 12-8pm); New Year's Day 12-11pm (food 12-8pm)",
-    "Sky Sports and TNT Sports shown (football, rugby, NFL)"
+    "Sky Sports and TNT Sports shown (football, rugby, NFL)",
+    "Tub2Pub: recycle clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan Cancer Support"
    ],
    "weekly": [
     {
@@ -1843,7 +1851,7 @@
     }
    ],
    "offers": [
-    "New Year hours: 29-30 Dec 5-11pm; New Year's Eve 1pm-late; closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
+    "New Year hours: 30 Dec 5-11pm; New Year's Eve 1pm-late; closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
    ]
   },
   {
@@ -2338,7 +2346,8 @@
     "Seniors deal (60+) Mon-Fri 12-5pm: 2 courses from £8.45 / 3 for £9.95 (page also shows £9.95 and £11.95 for 2 courses)",
     "Spin to Win on the Greene King app: win free food or drink",
     "New Year hours: New Year's Eve 12-9pm (food 12-8pm); New Year's Day 9am-10:30pm (food 12-9pm)",
-    "Sky Sports and TNT Sports shown (no fixtures listed)"
+    "Sky Sports and TNT Sports shown (no fixtures listed)",
+    "Tub2Pub: recycle clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan Cancer Support"
    ],
    "notes": [
     "Live music and singalongs (“Live At Your Local”) and live sport, but no dates listed"
@@ -2447,7 +2456,8 @@
    "pos": "exact",
    "offers": [
     "Pre-theatre and set menus",
-    "Punt & Dine experience"
+    "Punt & Dine experience",
+    "New Year hours: closed New Year's Day; Sun 3 Jan 11:30am-3:30pm; closed Mon 4 Jan"
    ],
    "events": [],
    "checkSocials": "Website has no listings",
@@ -2681,7 +2691,7 @@
     },
     {
      "date": "2027-01-16",
-     "title": "Rob Rouse: Funny Bones",
+     "title": "Rob Rouse: Funny Bones (last few tickets)",
      "kind": "comedy"
     },
     {
@@ -4397,7 +4407,6 @@
     "Live music daily to 11 Dec"
    ],
    "offers": [
-    "Christmas set menu, until 29 Dec",
     "Showtime Set Menu £22.95, 4 Jan-2 Mar",
     "£100 gift card comes with a Christmas Bear, a half bottle of Cuvée and £10 extra"
    ],
@@ -4971,7 +4980,8 @@
    },
    "pos": "exact",
    "indie": false,
-   "events": []
+   "events": [],
+   "checkSocials": "Website blocks automatic reading"
   },
   {
    "id": "empress",
@@ -6111,7 +6121,8 @@
    ],
    "offers": [
     "Christmas set menus 16 Nov 2026-10 Jan 2027, from £18.95pp (tables of 4: £20/£25/£30; tables of 6 Mon-Thu: £20/£25/£30; Midweek Express £18.95)",
-    "New Year hours: open 29-31 Dec; closed 1 Jan; open from Sat 2 Jan"
+    "New Year hours: open 30-31 Dec (until 1am NYE); closed 1 Jan; open from Sat 2 Jan",
+    "New Year's Eve Fortune Fizz: £25.88 per table, includes prosecco on ice on arrival"
    ],
    "src": "https://camra.org.uk/pubs/131218",
    "lat": 52.189201,
@@ -6512,7 +6523,7 @@
    "pos": "exact",
    "eventsUrl": "https://www.cambridgewine.com/shop/products/events/page-1.html",
    "indie": true,
-   "checkSocials": "No upcoming events listed",
+   "checkSocials": "Events page could not be read (503)",
    "events": [],
    "weekly": []
   },
@@ -6553,7 +6564,7 @@
     "New Year hours: 31 Dec 10am-6pm; closed 1 Jan; 2-14 Jan 11am-7pm; closed 10 Jan (staff party)"
    ],
    "weekly": [],
-   "checkSocials": "No upcoming events listed"
+   "checkSocials": "Events page could not be read (503)"
   },
   {
    "id": "cwm-cherry-hinton-road",
@@ -6908,7 +6919,7 @@
    ],
    "offers": [
     "Christmas Kindness raffle, £5 a ticket, drawn in January",
-    "New Year hours: 29-30 Dec normal hours, New Year's Eve 12-10.45pm, New Year's Day 12-9pm",
+    "New Year hours: 30 Dec normal hours, New Year's Eve 12-10.45pm, New Year's Day 12-9pm",
     "Six Nations 2027 (February)"
    ],
    "src": "https://camra.org.uk/pubs/131420",
@@ -6979,18 +6990,108 @@
    ],
    "events": [
     {
-     "date": "2026-12-29",
-     "title": "Hull City v Leeds, 7:30pm (Sky Sports 1)",
+     "date": "2026-12-30",
+     "title": "South Africa v England (cricket), 8am (Sky Sports 4)",
      "kind": "sport"
     },
     {
-     "date": "2026-12-29",
-     "title": "Tottenham v Brighton, 7:30pm (Sky Sports 1)",
+     "date": "2026-12-30",
+     "title": "Coventry v Brentford, 7:30pm (Sky Sports 7)",
      "kind": "sport"
     },
     {
-     "date": "2026-12-29",
-     "title": "Everton v Manchester City, 8:15pm (Sky Sports 2)",
+     "date": "2026-12-30",
+     "title": "Crystal Palace v Bournemouth, 7:30pm (Sky Sports 5)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Fulham v Arsenal, 7:30pm (Sky Sports 3)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Manchester United v Sunderland, 7:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Newcastle v Nottingham Forest, 7:30pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Aston Villa v Liverpool, 8:15pm (Sky Sports 2)",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Ipswich v Chelsea, 8:15pm (Sky Sports 4)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-01",
+     "title": "Burnley v Sheffield United, 5:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-01",
+     "title": "PDC World Darts Championship, 7pm (Sky Sports F1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-01",
+     "title": "Gloucester v Bristol Bears (rugby), 7:45pm (TNT Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-01",
+     "title": "Leeds v Everton, 8pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "Brighton v Manchester United, 12:30pm (TNT Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "Saracens v Bath (rugby), 3:05pm (TNT Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "Leicester Tigers v Exeter Chiefs (rugby), 5:30pm (TNT Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "Bournemouth v Aston Villa, 5:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "PDC World Darts Championship semi-finals, 7:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "South Africa v England (cricket), 8:30am (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "Chelsea v Newcastle, 2pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "Manchester City v Tottenham, 4:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "PDC World Darts Championship final, 8pm (Sky Sports 1)",
      "kind": "sport"
     }
    ],
@@ -7076,7 +7177,7 @@
      "kind": "offer"
     }
    ],
-   "checkSocials": "Website blocks automatic reading"
+   "checkSocials": "Website has no events or regular nights listed"
   },
   {
    "id": "hudsons",
@@ -7392,26 +7493,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-29",
-     "title": "Wrexham v Blackburn Rovers, 6pm (Sky Sports 1)",
-     "kind": "sport"
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Hull City v Leeds, 7:30pm (Sky Sports 1)",
-     "kind": "sport"
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Tottenham v Brighton, 7:30pm (Sky Sports 1)",
-     "kind": "sport"
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Everton v Manchester City, 8:15pm (Sky Sports 2)",
-     "kind": "sport"
-    },
-    {
      "date": "2026-12-30",
      "title": "Coventry v Brentford, 7:30pm (Sky Sports 7)",
      "kind": "sport"
@@ -7695,26 +7776,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-29",
-     "title": "PDC World Darts Championship, 12:30pm and 7pm",
-     "kind": "sport"
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Hull City v Leeds, 7:30pm",
-     "kind": "sport"
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Tottenham v Brighton, 7:30pm",
-     "kind": "sport"
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Everton v Manchester City, 8:15pm",
-     "kind": "sport"
-    },
-    {
      "date": "2026-12-30",
      "title": "PDC World Darts Championship, 12:30pm and 7pm",
      "kind": "sport"
@@ -7732,6 +7793,16 @@
     {
      "date": "2026-12-30",
      "title": "Fulham v Arsenal, 7:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Manchester United v Sunderland, 7:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "Newcastle v Nottingham Forest, 7:30pm",
      "kind": "sport"
     }
    ],
@@ -8004,16 +8075,6 @@
    },
    "events": [
     {
-     "date": "2026-12-29",
-     "title": "Hull City v Leeds, 7:30pm (Sky Sports)",
-     "kind": "sport"
-    },
-    {
-     "date": "2026-12-29",
-     "title": "Tottenham v Brighton, 7:30pm (Sky Sports)",
-     "kind": "sport"
-    },
-    {
      "date": "2026-12-30",
      "title": "Fulham v Arsenal, 7:30pm (Sky Sports)",
      "kind": "sport"
@@ -8199,7 +8260,8 @@
    "events": [],
    "offers": [
     "Punt & Dine: punt tour + 2 courses £52 / 3 courses £63, daily 11:30am-5pm",
-    "Party set menu: 2 courses £32 / 3 courses £40"
+    "Party set menu: 2 courses £32 / 3 courses £40",
+    "New Year hours: closed New Year's Day; Sun 3 Jan 11:30am-3:30pm only; 4-7 Jan evenings only from 5pm"
    ]
   },
   {
