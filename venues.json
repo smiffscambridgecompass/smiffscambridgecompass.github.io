@@ -1,7 +1,7 @@
 {
  "meta": {
-  "checked": "2026-12-31",
-  "checkedLabel": "Thu 31 Dec 2026"
+  "checked": "2027-01-01",
+  "checkedLabel": "Fri 1 Jan 2027"
  },
  "venues": [
   {
@@ -27,9 +27,9 @@
    "group": "Greene King",
    "offers": [
     "Greene King app Spin to Win: chance to win free food or drink",
-    "Chapel Down competition: chance to win an experience for two at Chapel Down Vineyard (T&Cs apply)",
     "Tub2Pub is back for 2027: recycle clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan Cancer Support",
-    "New Year hours: New Year's Eve 12pm-12:30am (food 12-10pm); New Year's Day 12-10:30pm (food 12-9pm)"
+    "Free Lucky Saint alcohol-free beer this January: sign up online for a voucher, redeem at the bar or on the app",
+    "New Year's Day hours: 12-10:30pm (food 12-9pm)"
    ],
    "eventsUrl": "https://www.greeneking.co.uk/pubs/cambridgeshire/eagle/whats-on",
    "amen": {
@@ -65,7 +65,7 @@
    "postcode": "CB2 1RX",
    "website": "http://themillpubcambridge.com",
    "hours": "Mon–Sat 12–11pm · Sun 12–9pm",
-   "food": "Kitchen-cooked, locally sourced. Mon–Sat 12–8pm, Sun 12–5pm",
+   "food": "Kitchen-cooked, locally sourced. Mon–Sat 12–3pm & 4–8pm, Sun 12–5pm",
    "features": [
     "Quiz Mondays",
     "Board games",
@@ -101,12 +101,12 @@
     "src": "https://www.themillpubcambridge.com"
    },
    "offers": [
-    "Christmas Kindness charity raffle (£5 tickets, proceeds to charity), drawn in January",
     "Six Nations returns February 2027 (no fixtures listed)",
     "Winter Set Menu launching January 2027"
    ],
    "indie": false,
-   "events": []
+   "events": [],
+   "checkSocials": "Website's events calendar is empty this month"
   },
   {
    "id": "anchor",
@@ -118,7 +118,7 @@
    "postcode": "CB3 9EL",
    "website": "https://www.anchorcambridge.com/",
    "hours": "Mon–Wed 12–9pm · Thu–Fri 12–10pm · Sat 12–11pm · Sun 12–8pm",
-   "food": "Home-cooked. Mon–Wed 12–4pm & 6–8pm, Thu–Fri to 8:30pm, Sat 12–8:45pm, Sun 12–6pm",
+   "food": "Home-cooked. Mon–Thu 12–8pm, Fri 12–8:30pm, Sat 12–8:45pm, Sun 12–7pm",
    "features": [
     "Riverside",
     "Garden",
@@ -204,7 +204,7 @@
    "address": "20A Portugal Place",
    "postcode": "CB5 8AF",
    "website": "https://www.maypolefreehouse.co.uk",
-   "hours": "Mon–Thu & Sun 12–2:30pm, 5:30–11pm · Fri 12–2:30pm, 5:30pm–12am · Sat 12pm–12am",
+   "hours": "Mon–Thu & Sun 11:30am–2:30pm, 5:30–11pm · Fri 11:30am–2:30pm, 5:30pm–12am · Sat 11:30am–12am",
    "food": "Home-cooked Italian and pub food. 12–2pm & 5:30–9pm (Sat 12–9pm)",
    "features": [
     "Beer festivals",
@@ -235,7 +235,11 @@
     "src": "https://www.maypolefreehouse.co.uk/news"
    },
    "events": [],
-   "checkSocials": "Website lists food specials but no events"
+   "checkSocials": "Website lists food specials but no events",
+   "notes": [
+    "Temporarily closed: CAMRA says it is expected to reopen on or before 5 January 2027"
+   ],
+   "closedUntil": "2027-01-05"
   },
   {
    "id": "free-press",
@@ -266,10 +270,9 @@
     }
    ],
    "notes": [
-    "Festive menu from the end of November; booking strongly advised",
-    "New Year: 31 Dec 12–8pm, closed 1 Jan",
-    "Private “Press Room” for up to 18",
-    "StreetSmart: a voluntary £1 is added to table bills in November and December, and all of it goes to fighting homelessness in Cambridge."
+    "Booking strongly advised; some tables are left for walk-ins",
+    "New Year: closed 1 Jan",
+    "Private “Press Room” for up to 18"
    ],
    "eventsUrl": "https://www.freepresscambridge.com",
    "amen": {
@@ -292,8 +295,8 @@
    "indie": false,
    "group": "Greene King",
    "offers": [
-    "New Year hours: 31 Dec bar 12-8pm (kitchen 12-2pm); closed 1 Jan; 2 Jan bar 12-11pm (kitchen 12-4pm & 6-9pm)",
-    "Christmas Pressed burger (£16): dry-aged beef, Stilton, lyonnaise onions, cranberry"
+    "New Year hours: closed 1 Jan; 2 Jan bar 12-11pm (kitchen 12-4pm & 6-9pm)",
+    "Winter Pressed burger (£16): dry-aged beef, red onion marmalade, brie, rocket, horseradish sauce"
    ],
    "fav": true
   },
@@ -341,7 +344,7 @@
    "group": "Wells & Co",
    "offers": [
     "Quizzes on selected Tuesdays, run by Cambridge University Quiz Society, open to everyone (dates on social media)",
-    "New Year hours: open until 12:30am New Year's Eve; closed New Year's Day"
+    "New Year hours: closed New Year's Day"
    ],
    "events": []
   },
@@ -521,14 +524,14 @@
    "group": "Greene King",
    "offers": [
     "Greene King app Spin to Win: chance to win free food or drink",
-    "Chapel Down competition: chance to win an experience for two at Chapel Down Vineyard (T&Cs apply)",
     "Tub2Pub is back for 2027: recycle clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan Cancer Support",
-    "New Year hours: New Year's Eve 12pm-12:30am (food 12-8pm); New Year's Day 12-10pm (food 12-8pm)"
+    "Free Lucky Saint alcohol-free beer this January: sign up online for a voucher, redeem at the bar or on the app",
+    "New Year's Day hours: 12-10pm (food 12-8pm)"
    ],
    "weekly": [
     {
      "day": "Sun",
-     "title": "Sunday roast (food 12-8:30pm)",
+     "title": "Sunday roast (food 12-8pm)",
      "kind": "offer"
     },
     {
@@ -575,9 +578,9 @@
    "group": "Greene King",
    "offers": [
     "Greene King app Spin to Win: chance to win free food or drink",
-    "Chapel Down competition: chance to win an experience for two at Chapel Down Vineyard (T&Cs apply)",
     "Tub2Pub is back for 2027: recycle clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan Cancer Support",
-    "New Year hours: New Year's Eve 12pm-12:30am (food 12-9pm); New Year's Day 12-10:30pm (food 12-8pm)"
+    "Free Lucky Saint alcohol-free beer this January: sign up online for a voucher, redeem at the bar or on the app",
+    "New Year's Day hours: 12-10:30pm (food 12-8pm)"
    ],
    "amen": {
     "garden": true,
@@ -586,6 +589,16 @@
    },
    "pos": "exact",
    "events": [
+    {
+     "date": "2027-01-09",
+     "title": "Queer Beers (second Saturday evening of the month)",
+     "kind": "event"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "Queer Beers (second Saturday evening of the month)",
+     "kind": "event"
+    },
     {
      "date": "2027-03-17",
      "title": "St Patrick's Day",
@@ -611,7 +624,7 @@
    "address": "1 Ferry Path",
    "postcode": "CB4 1HB",
    "website": "http://www.theoldspring.co.uk",
-   "hours": "Mon–Sat 12–11:30pm · Sun 12–10pm",
+   "hours": "Mon–Sat 12–11pm · Sun 12–10:30pm",
    "food": "Full menu with specials. Mon–Fri 12–2:30pm & 6–9:30pm, Sat 12–9:30pm, Sun 12–8:30pm",
    "features": [
     "Garden",
@@ -671,17 +684,11 @@
     "10% off food and drinks on Cambridge United match days (show your ticket)",
     "Matchday meal before CUFC games: any burger, Greek skepasti or fish and chips plus any beer",
     "Live sport (FA Cup, Champions League, selected Premier League and rugby on TNT Sports); no fixtures listed",
-    "New Year hours: New Year's Eve kitchen until 11pm; New Year's Day 12-6pm (kitchen 12-4pm)"
+    "New Year's Day hours: 12-6pm (kitchen 12-4pm)"
    ],
    "indie": false,
    "group": "Greene King",
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve live music from The Lonely, 9:15pm till 12:30am (free entry)",
-     "kind": "music"
-    }
-   ]
+   "events": []
   },
   {
    "id": "pint-shop",
@@ -770,18 +777,11 @@
     "src": "https://www.kingstbrewhousecambridge.co.uk/"
    },
    "offers": [
-    "Christmas 2026 festive party menu, sharers and drinks packages (£10pp food / £5pp drinks deposit)",
-    "Christmas Kindness raffle (£5 tickets to charity), drawn in January",
     "Six Nations 2027 (February): book a table for match days",
-    "New Year hours: NYE 12pm-1am, New Year's Day 12-11pm",
-    "Winter Set Menu launching January 2027"
+    "Winter Set Menu launching January 2027",
+    "New Year's Day hours: 12-11pm"
    ],
    "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve: DJ 7pm-12:30am, favourite cocktails and spin-the-wheel giveaway, open until 1am (£5 table pre-authorisation, free bottle of Prosecco with table booking)",
-     "kind": "club"
-    },
     {
      "date": "2027-01-04",
      "title": "Festive Party Night for Christmas workers: welcome drinks and three courses",
@@ -789,7 +789,8 @@
     }
    ],
    "indie": false,
-   "group": "Young's"
+   "group": "Young's",
+   "checkSocials": "Website's events calendar is empty this month"
   },
   {
    "id": "petersfield",
@@ -898,9 +899,19 @@
      "kind": "quiz"
     },
     {
+     "date": "2027-01-27",
+     "title": "Trad jazz session (last Wednesday of the month)",
+     "kind": "music"
+    },
+    {
      "date": "2027-02-08",
      "title": "Pub quiz (second Monday of the month), 7:30pm",
      "kind": "quiz"
+    },
+    {
+     "date": "2027-02-24",
+     "title": "Trad jazz session (last Wednesday of the month)",
+     "kind": "music"
     }
    ],
    "amen": {
@@ -916,7 +927,13 @@
    },
    "pos": "exact",
    "indie": true,
-   "weekly": [],
+   "weekly": [
+    {
+     "day": "Tue",
+     "title": "Cribbage and skittles",
+     "kind": "event"
+    }
+   ],
    "offers": [],
    "checkSocials": "Website events page is out of date (last listings July/August 2026)"
   },
@@ -960,7 +977,7 @@
    "events": [],
    "weekly": [],
    "offers": [
-    "New Year hours: NYE 12pm-12:30am, closed 1 Jan"
+    "New Year hours: closed New Year's Day"
    ]
   },
   {
@@ -1009,15 +1026,9 @@
     "src": "http://sixbellspub.co.uk"
    },
    "indie": false,
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve: live music from Johnny Wright and Friends, 8:30pm (free)",
-     "kind": "music"
-    }
-   ],
+   "events": [],
    "offers": [],
-   "checkSocials": "Website has no listings"
+   "checkSocials": "Website could not be read (verification page)"
   },
   {
    "id": "geldart",
@@ -1053,11 +1064,6 @@
     }
    ],
    "events": [
-    {
-     "date": "2026-12-31",
-     "title": "Ezio and Les Savants NYE special, 10pm-12:30am (£23 adv/£25 door)",
-     "kind": "music"
-    },
     {
      "date": "2027-01-10",
      "title": "Ted Morcaldi Solo: jazz and exploratory music (second Sunday of the month), 8:30-10:30pm",
@@ -1101,7 +1107,8 @@
    "pos": "exact",
    "indie": false,
    "group": "Punch Pubs",
-   "offers": []
+   "offers": [],
+   "checkSocials": "Website could not be read (verification page)"
   },
   {
    "id": "alexandra-arms",
@@ -1289,8 +1296,9 @@
    "indie": true,
    "events": [],
    "offers": [
-    "New Year hours: New Year's Eve closes 10pm (kitchen until 8pm); closed 1-8 January"
-   ]
+    "New Year hours: closed 1-8 January"
+   ],
+   "closedUntil": "2027-01-09"
   },
   {
    "id": "thirsty",
@@ -1325,14 +1333,9 @@
    "pos": "exact",
    "offers": [
     "Mikkeller Running Club (first Saturday of the month, 3pm): 10% off tap beer and soft drinks afterwards",
-    "New Year hours: 31 Dec 12pm-1am, New Year's Day closed"
+    "New Year hours: closed New Year's Day"
    ],
    "events": [
-    {
-     "date": "2026-12-31",
-     "title": "NYE Taco Party, 7pm-1am, food till 11pm (£40pp incl. welcome drink, sharing nachos and non-stop Tacoman tacos; 18+)",
-     "kind": "event"
-    },
     {
      "date": "2027-01-02",
      "title": "Mikkeller Running Club, 3pm: 5k run, then 10% off tap beer and soft drinks",
@@ -1384,7 +1387,7 @@
    "address": "8 Market Passage",
    "postcode": "CB2 3PF",
    "website": "https://www.mcmullens.co.uk/local-pub/town-gown/",
-   "hours": "Mon–Wed 10am–11pm · Thu 10am–12am · Fri–Sat 10am–1am · Sun 10am–10pm",
+   "hours": "Mon–Tue 10am–11pm · Wed–Thu 10am–12am · Fri–Sat 10am–1am · Sun 10am–10pm",
    "food": "Full menu. Mon–Sat 10am–9pm, Sun 10am–8pm",
    "features": [
     "Live music",
@@ -1393,11 +1396,6 @@
    ],
    "src": "https://camra.org.uk/pubs/131340",
    "events": [
-    {
-     "date": "2026-12-31",
-     "title": "NYE party with live DJ, 9pm (open until 2am)",
-     "kind": "club"
-    },
     {
      "date": "2027-01-23",
      "title": "Live music with Dave Foster, 8pm",
@@ -1484,7 +1482,7 @@
    "offers": [
     "Six Nations live rugby, 4 Feb-27 May 2027 (no fixtures listed)",
     "Bottomless brunch menu (no details listed)",
-    "New Year hours: New Year's Eve 10am-2am (kitchen 10am-7pm); closed New Year's Day"
+    "New Year hours: closed New Year's Day"
    ]
   },
   {
@@ -1497,8 +1495,8 @@
    "address": "3-8 Downing Street",
    "postcode": "CB2 3DS",
    "website": "http://www.revolution-bars.co.uk/bar/cambridge/",
-   "hours": "Mon–Tue 11:30am–1am · Wed–Sun 11:30am–3am",
-   "food": "All day to 8:45pm Mon, 9:45pm Tue–Sun; late pizzas after",
+   "hours": "Mon–Thu 12pm–12am · Fri–Sun 12pm–3am",
+   "food": "Mon & Wed–Fri 12–9pm, Tue 12–8pm, Sat 12–9:30pm, Sun 12–9pm",
    "features": [
     "Late bar",
     "Function room"
@@ -1555,7 +1553,8 @@
     "Bottomless brunch (bookable; no details listed)",
     "Revolution chain offers page (Cambridge not named): Margs x Margs on Wednesdays, Margherita pizza and a Margarita £5 each",
     "Revolution chain offers page (Cambridge not named): Industry Club, 40% off food and drinks for hospitality workers on Sundays",
-    "Revolution chain offers page (Cambridge not named): lunch Mon-Fri until 5pm, salad bowl or sandwich + soft drink £9.95"
+    "Revolution chain offers page (Cambridge not named): lunch Mon-Fri until 5pm, salad bowl or sandwich + soft drink £9.95",
+    "Revolution chain offers page (Cambridge not named): students get 50% off pizza all day, every day, via the Revs app"
    ],
    "events": []
   },
@@ -1582,11 +1581,12 @@
    "lng": 0.126708,
    "group": "Greene King",
    "offers": [
+    "Free Lucky Saint alcohol-free beer in January (sign up for a voucher, redeem at the bar or in the app)",
     "Small plates: 3 for £18.95, 5 for £26.95, all day every day",
     "Lunch deal Mon-Fri 12-4pm: main and a soft drink £10.95 (alcoholic drink +£2)",
     "Shots: three for £9; bombs: two for £9",
     "Greene King app Spin to Win: chance to win a main, pud or pint",
-    "New Year hours: New Year's Eve 12pm-1am (food 12-8pm); New Year's Day 12-11pm (food 12-8pm)",
+    "New Year hours: New Year's Day 12-11pm (food 12-8pm)",
     "Sky Sports and TNT Sports shown (football, rugby, NFL)",
     "Tub2Pub: recycle clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan Cancer Support"
    ],
@@ -1683,13 +1683,7 @@
     "sport": false
    },
    "pos": "exact",
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve: DJs on two floors (Terrace bar and The Loft), 9pm-3am (from £20, 200 tickets)",
-     "kind": "club"
-    }
-   ],
+   "events": [],
    "indie": false,
    "group": "Knight Pub Company",
    "checkSocials": "Website could not be read (blank page)"
@@ -1837,17 +1831,10 @@
     "note": "Guinness is on their drinks list",
     "src": "https://www.stradegund.co.uk/drinks/"
    },
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Party, till late (last entry 11pm)",
-     "kind": "event"
-    }
-   ],
+   "events": [],
    "offers": [
-    "New Year hours: New Year's Eve 1pm-late; closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
-   ],
-   "checkSocials": "Website has no listings"
+    "New Year hours: closed New Year's Day; 2 Jan 1-11pm; 3 Jan 4-10:30pm"
+   ]
   },
   {
    "id": "orator",
@@ -1885,7 +1872,7 @@
     "£10 classic cocktails",
     "Beer & Burger, Wine & Dine and Steak Night deals (days and prices not stated)",
     "Cocktail masterclasses and private dining (no dates)",
-    "New Year hours: NYE food until 9.45pm; closed 1-4 Jan and 11 Jan"
+    "New Year hours: closed 1-4 Jan and 11 Jan"
    ],
    "amen": {
     "garden": true,
@@ -1898,7 +1885,8 @@
    },
    "pos": "exact",
    "indie": true,
-   "events": []
+   "events": [],
+   "closedUntil": "2027-01-05"
   },
   {
    "id": "portland-arms",
@@ -1937,6 +1925,11 @@
     {
      "date": "2027-01-22",
      "title": "Shit and Shine, with Twenty Three Hanging Trees and Swimming Wraith",
+     "kind": "music"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Higher Walls, with Spitballin",
      "kind": "music"
     },
     {
@@ -2170,7 +2163,7 @@
    "address": "2 Norfolk Street",
    "postcode": "CB1 2LF",
    "website": "http://cambridge.pub/blue-moon",
-   "hours": "Mon–Wed 4pm–12am · Thu 4pm–1am · Fri 4pm–2am · Sat 2pm–2am · Sun 2–10:30pm",
+   "hours": "Mon–Wed 4pm–12am · Thu 4pm–1am · Fri 4pm–2am · Sat 2pm–2am · Sun 4–11pm",
    "food": "Carmen's Pizzas. Mon–Fri 5–9:30pm, Sat 4–9:30pm, Sun 4–9pm",
    "features": [
     "Live music",
@@ -2192,6 +2185,7 @@
     }
    ],
    "notes": [
+    "Temporarily closed for redecoration, expected to reopen on or before 16 January (CAMRA)",
     "1st Thu: tap takeover",
     "1st Fri: The Calling (goth night)",
     "3rd Tue: Cam Creatives & Game Makers",
@@ -2213,21 +2207,6 @@
    },
    "pos": "exact",
    "events": [
-    {
-     "date": "2026-12-31",
-     "title": "Desperate Fleas open scratch night (last Thursday)",
-     "kind": "event"
-    },
-    {
-     "date": "2027-01-01",
-     "title": "The Calling goth club night (first Friday, sometimes until 2am)",
-     "kind": "club"
-    },
-    {
-     "date": "2027-01-07",
-     "title": "Monthly tap takeover: 10 kegs from one brewery (first Thursday)",
-     "kind": "event"
-    },
     {
      "date": "2027-01-19",
      "title": "Cam Creatives and Cambridge Game Makers (3rd Tuesday)",
@@ -2257,10 +2236,31 @@
      "date": "2027-02-16",
      "title": "Cam Creatives and Cambridge Game Makers (3rd Tuesday)",
      "kind": "event"
+    },
+    {
+     "date": "2027-02-25",
+     "title": "Desperate Fleas open scratch night (last Thursday)",
+     "kind": "event"
+    },
+    {
+     "date": "2027-02-28",
+     "title": "Non de Script improvised comedy (last Sunday)",
+     "kind": "comedy"
+    },
+    {
+     "date": "2027-03-04",
+     "title": "Monthly tap takeover: 10 kegs from one brewery (first Thursday)",
+     "kind": "event"
+    },
+    {
+     "date": "2027-03-05",
+     "title": "The Calling goth club night (first Friday, sometimes until 2am)",
+     "kind": "club"
     }
    ],
    "indie": true,
-   "offers": []
+   "offers": [],
+   "closedUntil": "2027-01-16"
   },
   {
    "id": "boathouse",
@@ -2337,11 +2337,12 @@
     }
    ],
    "offers": [
+    "Free Lucky Saint alcohol-free beer in January (sign up for a voucher, redeem at the bar or in the app)",
     "33% off your food bill, 5-31 January, any day (min spend £10; register for Rewards in the Greene King app and opt in)",
     "Lunch Club Mon-Fri 12-5pm (T&Cs say 12-4pm): lunch from £10.95",
     "Seniors deal (60+) Mon-Fri 12-5pm: 2 courses from £8.45 / 3 for £9.95 (page also shows £9.95 and £11.95 for 2 courses)",
     "Spin to Win on the Greene King app: win free food or drink",
-    "New Year hours: New Year's Eve 12-9pm (food 12-8pm); New Year's Day 9am-10:30pm (food 12-9pm)",
+    "New Year hours: New Year's Day 9am-10:30pm (food 12-9pm)",
     "Sky Sports and TNT Sports shown (no fixtures listed)",
     "Tub2Pub: recycle clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan Cancer Support"
    ],
@@ -2400,7 +2401,6 @@
    "indie": false,
    "group": "Young's",
    "offers": [
-    "Christmas Kindness raffle for charity (Wooden Spoon), drawn in January",
     "Winter Set Menu launching January 2027"
    ],
    "checkSocials": "Website has no listings (What's On calendar empty)",
@@ -2426,7 +2426,7 @@
    "lat": 52.203953,
    "lng": 0.11835,
    "pos": "exact",
-   "checkSocials": "Website has no listings",
+   "checkSocials": "Website could not be read",
    "events": [],
    "weekly": [],
    "offers": []
@@ -2582,14 +2582,23 @@
    "pos": "exact",
    "indie": false,
    "notes": [
-    "Website says the kitchen is temporarily closed for maintenance, so food deals may be paused",
-    "Website says the kitchen is temporarily closed for maintenance"
+    "Website says the kitchen is temporarily closed for maintenance, so food deals may be paused"
    ],
    "events": [
+    {
+     "date": "2027-01-29",
+     "title": "Live music (last Friday of the month, per CAMRA; check with the pub)",
+     "kind": "music"
+    },
     {
      "date": "2027-02-14",
      "title": "Super Bowl party: tailgate from 8pm (£5), main event from 10pm (£10 incl. first pint and popcorn), game live from 11:30pm",
      "kind": "sport"
+    },
+    {
+     "date": "2027-02-26",
+     "title": "Live music (last Friday of the month, per CAMRA; check with the pub)",
+     "kind": "music"
     }
    ]
   },
@@ -2662,7 +2671,7 @@
     },
     {
      "date": "2027-01-14",
-     "title": "Gazelle (film screening, just announced)",
+     "title": "Gazelle (film screening)",
      "kind": "event"
     },
     {
@@ -2717,12 +2726,12 @@
     },
     {
      "date": "2027-01-18",
-     "title": "Seed Talks: The History of Folk Horror (talk)",
+     "title": "Seed Talks: The History of Folk Horror (talk, last few tickets)",
      "kind": "event"
     },
     {
      "date": "2027-01-18",
-     "title": "Seed Talks: Gothic Literature & Women: The Female History of Horror (talk)",
+     "title": "Seed Talks: Gothic Literature & Women: The Female History of Horror (talk, last few tickets)",
      "kind": "event"
     },
     {
@@ -2752,7 +2761,7 @@
     },
     {
      "date": "2027-01-23",
-     "title": "Nick Cope: I've Lost My Bobble Hat…Again! (family, to 24 Jan, last few tickets)",
+     "title": "Nick Cope: I've Lost My Bobble Hat…Again! (family, to 24 Jan)",
      "kind": "music"
     },
     {
@@ -2862,7 +2871,7 @@
     },
     {
      "date": "2027-02-08",
-     "title": "Peter Antoniou: Brain Teaser (sold out)",
+     "title": "Peter Antoniou: Brain Teaser",
      "kind": "comedy"
     },
     {
@@ -2902,7 +2911,7 @@
     },
     {
      "date": "2027-02-13",
-     "title": "4am Kru",
+     "title": "4am Kru (sold out)",
      "kind": "music"
     },
     {
@@ -2922,7 +2931,7 @@
     },
     {
      "date": "2027-02-15",
-     "title": "Stornoway (last few tickets)",
+     "title": "Stornoway",
      "kind": "music"
     },
     {
@@ -2947,7 +2956,7 @@
     },
     {
      "date": "2027-02-20",
-     "title": "Aurie Styla: Maverick (sold out)",
+     "title": "Aurie Styla: Maverick (last few tickets)",
      "kind": "comedy"
     },
     {
@@ -3017,7 +3026,7 @@
     },
     {
      "date": "2027-02-28",
-     "title": "Natalie Haynes: Irresistible Monster (spoken word)",
+     "title": "Natalie Haynes: Irresistible Monster (spoken word, sold out)",
      "kind": "event"
     },
     {
@@ -3067,7 +3076,7 @@
     },
     {
      "date": "2027-03-05",
-     "title": "Will Mars: Life's A Joke",
+     "title": "Will Mars: Life's A Joke (last few tickets)",
      "kind": "comedy"
     },
     {
@@ -3112,7 +3121,7 @@
     },
     {
      "date": "2027-03-12",
-     "title": "Rob Auton: Jupiter (last few tickets)",
+     "title": "Rob Auton: Jupiter",
      "kind": "comedy"
     },
     {
@@ -3172,7 +3181,7 @@
     },
     {
      "date": "2027-03-19",
-     "title": "Amy Gledhill: Thanks For Having Me (sold out)",
+     "title": "Amy Gledhill: Thanks For Having Me",
      "kind": "comedy"
     },
     {
@@ -3197,7 +3206,7 @@
     },
     {
      "date": "2027-03-20",
-     "title": "Sambroso All Stars Perform: The Buena Vista (just announced)",
+     "title": "Sambroso All Stars Perform: The Buena Vista",
      "kind": "music"
     },
     {
@@ -3242,7 +3251,7 @@
     },
     {
      "date": "2027-03-28",
-     "title": "Andy C",
+     "title": "Andy C (last few tickets)",
      "kind": "club"
     },
     {
@@ -3347,7 +3356,7 @@
     },
     {
      "date": "2027-04-11",
-     "title": "Three Travelling Talesmen: Reg Meuross, Boo Hewerdine & Findlay Napier",
+     "title": "Three Travelling Talesmen: Boo Hewerdine & Findlay Napier",
      "kind": "music"
     },
     {
@@ -3502,7 +3511,7 @@
     },
     {
      "date": "2027-04-30",
-     "title": "Matt Bragg",
+     "title": "Matt Bragg (last few tickets)",
      "kind": "comedy"
     },
     {
@@ -3512,7 +3521,7 @@
     },
     {
      "date": "2027-05-01",
-     "title": "Jeff Innocent: Leaning In",
+     "title": "Jeff Innocent: Leaning In (last few tickets)",
      "kind": "comedy"
     },
     {
@@ -3617,12 +3626,12 @@
     },
     {
      "date": "2027-05-22",
-     "title": "Martin Kemp: Back 2 The 80s (last few tickets)",
+     "title": "Martin Kemp: Back 2 The 80s (sold out)",
      "kind": "club"
     },
     {
      "date": "2027-05-22",
-     "title": "The Greatest Musicals Disco",
+     "title": "The Greatest Musicals Disco (last few tickets)",
      "kind": "club"
     },
     {
@@ -4128,13 +4137,7 @@
     "Cocktails",
     "No door charge"
    ],
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "We Fix Disco on NYE, 1pm-1am (from £5.50)",
-     "kind": "club"
-    }
-   ],
+   "events": [],
    "offers": [
     "Cocktail Experience vouchers (Original for four, Ultimate for two) on sale until 30 Aug 2027",
     "Bar open Fri & Sat 6.30pm (last orders 9.30pm)"
@@ -4143,7 +4146,8 @@
    "lat": 52.208231,
    "lng": 0.119909,
    "pos": "exact",
-   "weekly": []
+   "weekly": [],
+   "checkSocials": "Website has no upcoming listings"
   },
   {
    "id": "vinyl",
@@ -4178,13 +4182,7 @@
    "lat": 52.206434,
    "lng": 0.121038,
    "pos": "exact",
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve, open 9pm-3am",
-     "kind": "club"
-    }
-   ]
+   "events": []
   },
   {
    "id": "mash",
@@ -4376,18 +4374,7 @@
    "src": "https://www.parkerstavern.com",
    "lat": 52.202183,
    "lng": 0.125376,
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve Gala Dinner: reception, five-course dinner, live music in the Ballroom and midnight toast",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve party in the Ballroom, from 10pm (£60pp, £99 per couple)",
-     "kind": "event"
-    }
-   ]
+   "events": []
   },
   {
    "id": "ivy",
@@ -4406,28 +4393,12 @@
     "Live music daily to 11 Dec"
    ],
    "offers": [
-    "Showtime Set Menu £22.95, 4 Jan-2 Mar",
-    "£100 gift card comes with a Christmas Bear, a half bottle of Cuvée and £10 extra"
+    "Showtime Set Menu £22.95, 4 Jan-2 Mar"
    ],
    "src": "https://ivycollection.com/restaurants/the-ivy-cambridge-brasserie/",
    "lat": 52.206666,
    "lng": 0.118125,
    "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve drinks: 'step into the age of disco'",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve lunch, 2 courses £34.95",
-     "kind": "event"
-    },
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve set menu (lunch or dinner)",
-     "kind": "event"
-    },
     {
      "date": "2027-01-01",
      "title": "New Year's Day lunch, 2 courses £34.95pp",
@@ -4438,7 +4409,13 @@
     "note": "Guinness is on their drinks list",
     "src": "https://ivycollection.com/restaurants-near-me/the-ivy-south-east/the-ivy-cambridge-brasserie/drinks-menu"
    },
-   "weekly": []
+   "weekly": [
+    {
+     "day": "Sun",
+     "title": "The Ivy Sunday Roast (until 28 Mar)",
+     "kind": "offer"
+    }
+   ]
   },
   {
    "id": "hot-numbers",
@@ -4777,6 +4754,11 @@
      "date": "2027-01-30",
      "title": "Live music (monthly, usually last Saturday; details on Facebook)",
      "kind": "music"
+    },
+    {
+     "date": "2027-02-27",
+     "title": "Live music (monthly, usually last Saturday; details on Facebook)",
+     "kind": "music"
     }
    ],
    "indie": false,
@@ -4874,9 +4856,79 @@
    "group": "Star Pubs (Heineken)",
    "events": [
     {
-     "date": "2026-12-31",
-     "title": "New Year's Eve Disco and Karaoke with Zenny, 8pm",
-     "kind": "event"
+     "date": "2027-02-05",
+     "title": "Ireland v England (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-06",
+     "title": "Scotland v Italy (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-06",
+     "title": "France v Wales (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "Italy v Ireland (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "Scotland v Wales (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-14",
+     "title": "England v France (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-20",
+     "title": "Wales v Ireland (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-20",
+     "title": "England v Italy (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-21",
+     "title": "France v Scotland (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-05",
+     "title": "Scotland v Ireland (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-06",
+     "title": "Italy v France (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-06",
+     "title": "Wales v England (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "Italy v Wales (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "England v Scotland (Six Nations; check with the pub)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "Ireland v France (Six Nations; check with the pub)",
+     "kind": "sport"
     }
    ],
    "offers": [
@@ -5082,7 +5134,18 @@
    },
    "pos": "exact",
    "indie": false,
-   "events": [],
+   "events": [
+    {
+     "date": "2027-01-21",
+     "title": "Open mic night (third Thursday of the month, per CAMRA; check with the pub)",
+     "kind": "music"
+    },
+    {
+     "date": "2027-02-18",
+     "title": "Open mic night (third Thursday of the month, per CAMRA; check with the pub)",
+     "kind": "music"
+    }
+   ],
    "offers": [
     "Free drink voucher when you sign up on the website (Mon-Fri 12-7pm)"
    ]
@@ -5123,10 +5186,27 @@
    "group": "Everards",
    "offers": [
     "Pizza & pies served all day every day",
-    "Weekly speakeasy jazz jam night and monthly folk night (days not listed; check social media)"
+    "Monthly folk night (date not listed; check social media)"
    ],
-   "events": [],
-   "weekly": [],
+   "events": [
+    {
+     "date": "2027-01-19",
+     "title": "Comedy night (third Tuesday of the month, per CAMRA)",
+     "kind": "comedy"
+    },
+    {
+     "date": "2027-02-16",
+     "title": "Comedy night (third Tuesday of the month, per CAMRA)",
+     "kind": "comedy"
+    }
+   ],
+   "weekly": [
+    {
+     "day": "Sun",
+     "title": "Jazz, evening (per CAMRA)",
+     "kind": "music"
+    }
+   ],
    "checkSocials": "Website gives no dates for its regular nights (points to Facebook/Instagram)"
   },
   {
@@ -5186,13 +5266,12 @@
    "src": "https://camra.org.uk/pubs/131308",
    "offers": [
     "Drink, Dine & Unwind two-night stay offer, until 31 Mar 2027",
-    "December Stays: one-night stay with supper (December)",
     "Dinner, Bed & Breakfast: £30pp towards dinner plus breakfast",
     "Sunday Stays (Sun) and Eat & Sleep (Mon): one-night stay, pub meal and breakfast",
     "One Night On Us room offer (no terms listed)",
-    "Christmas Kindness raffle for charity, £5 tickets (draw in January)",
     "Six Nations 2027 (February) on the big screen (no fixtures listed)",
-    "Winter Set Menu launching January 2027"
+    "Winter Set Menu launching January 2027",
+    "Slow Seasons Sleep: reduced room rate (no terms listed)"
    ],
    "lat": 52.2141,
    "lng": 0.125455,
@@ -5214,20 +5293,15 @@
    },
    "indie": false,
    "group": "Young's",
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve: live acoustic music, 6-8pm",
-     "kind": "music"
-    }
-   ],
+   "events": [],
    "weekly": [
     {
      "day": "Sun",
      "title": "Sunday roasts",
      "kind": "offer"
     }
-   ]
+   ],
+   "checkSocials": "Website calendar has no events this month"
   },
   {
    "id": "burleigh-arms",
@@ -5333,8 +5407,9 @@
     "Spin to Win in the Greene King app: chance of a free main, pud or pint",
     "Tub2Pub: bring clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan",
     "Live sport on Sky Sports & TNT Sports (fixtures list not loading)",
-    "New Year hours: New Year's Eve 12pm-1am (food 12-9pm); New Year's Day 12-11pm (food 12-9pm)",
-    "Student discount: 20% off food and drink with a student discount card"
+    "New Year's Day hours: 12-11pm (food 12-9pm)",
+    "Student discount: 20% off food and drink with a student discount card",
+    "Free Lucky Saint alcohol-free beer in January: sign up online for a voucher, redeem at the bar or in the app"
    ],
    "amen": {
     "garden": true,
@@ -5442,8 +5517,9 @@
     "Spin to Win in the Greene King app: chance of a free main, pud or pint",
     "Tub2Pub: bring clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan",
     "Live sport on Sky Sports & TNT Sports (no fixtures listed)",
-    "New Year hours: New Year's Eve 11am-1am (food 12-9pm); New Year's Day 11am-10pm (food 12-8pm)",
-    "Student discount: 20% off food and drink with a student discount card"
+    "New Year's Day hours: 11am-10pm (food 12-8pm)",
+    "Student discount: 20% off food and drink with a student discount card",
+    "Free Lucky Saint alcohol-free beer in January: sign up online for a voucher, redeem at the bar or in the app"
    ],
    "amen": {
     "garden": true,
@@ -5498,7 +5574,7 @@
    "postcode": "CB2 3PP",
    "website": "https://www.brewboard.co.uk/peas-hill-taproom/",
    "hours": "Mon–Thu 4–11pm · Fri–Sat 12pm–12am · Sun 12–6pm",
-   "food": "Burgers delivered from Steak & Honour",
+   "food": "Burgers from Honest Burgers, ordered by QR code at your table",
    "features": [
     "DJ nights",
     "Events",
@@ -5518,7 +5594,11 @@
    "indie": true,
    "events": [],
    "weekly": [],
-   "offers": []
+   "offers": [],
+   "notes": [
+    "Temporarily closed since 24 December 2026 while the Arts Theatre builds a rooftop theatre above; expected to reopen on or before 1 June 2027 (CAMRA)"
+   ],
+   "closedUntil": "2027-06-01"
   },
   {
    "id": "cambridge-tap",
@@ -5549,11 +5629,6 @@
     }
    ],
    "events": [
-    {
-     "date": "2026-12-31",
-     "title": "NYE Party, 9pm (free entry)",
-     "kind": "club"
-    },
     {
      "date": "2027-01-25",
      "title": "Harry Potter Quiz, 8pm (free entry)",
@@ -5603,11 +5678,16 @@
      "date": "2027-03-29",
      "title": "Marvel Quiz, 8pm (free entry)",
      "kind": "quiz"
+    },
+    {
+     "date": "2027-04-29",
+     "title": "Karaoke night, 8pm",
+     "kind": "event"
     }
    ],
    "offers": [
     "Six Nations live rugby, 4 Feb-27 May 2027 (no fixtures listed)",
-    "New Year hours: New Year's Eve 12pm-2am (kitchen 12-8pm); closed New Year's Day"
+    "Closed New Year's Day"
    ],
    "amen": {
     "garden": false,
@@ -5643,8 +5723,9 @@
     "Shots 3 for £9; bombs 2 for £9",
     "Spin to Win in the Greene King app: chance of a free main, pud or pint",
     "Tub2Pub: bring clean empty sweet/biscuit tubs from 1 Jan to raise money for Macmillan",
-    "New Year hours: New Year's Eve 12pm-12:30am (food 12-9pm); New Year's Day 12-10pm (food 12-8pm)",
-    "Student discount: 20% off food and drink with a student discount card"
+    "New Year's Day hours: 12-10pm (food 12-8pm)",
+    "Student discount: 20% off food and drink with a student discount card",
+    "Free Lucky Saint alcohol-free beer in January: sign up online for a voucher, redeem at the bar or in the app"
    ],
    "src": "https://www.greeneking.co.uk/pubs/cambridgeshire/bath-house",
    "lat": 52.204089,
@@ -5704,8 +5785,8 @@
    "address": "355 Milton Road",
    "postcode": "CB4 1SP",
    "website": "https://www.greeneking.co.uk/pubs/cambridgeshire/golden-hind",
-   "hours": "Mon–Thu 12–11pm · Fri 12pm–12am · Sat 9am–12am · Sun 9am–11pm",
-   "food": "Greene King menu. Mon–Fri 12–9pm, Sat–Sun 9am–9pm (weekend breakfast from 9am until midday)",
+   "hours": "Mon–Thu 12–11pm · Fri–Sat 12pm–12am · Sun 12–11pm",
+   "food": "Greene King menu, 12–9pm daily",
    "features": [
     "Cambridge Folk Club on Fridays",
     "Garden",
@@ -5819,10 +5900,11 @@
     "3 small plates for £15.25, every day",
     "Three shots for £6",
     "Spirit & mixer from £4.50",
-    "Festive Fayre menu until 3 Jan 2027 (excl. Christmas Day & NYE; £5pp deposit)",
+    "Festive Fayre menu until 3 Jan 2027",
     "World Darts Championship shown live, until 3 Jan",
-    "Spin to Win in the Greene King app: chance of a free main, pud or pint",
-    "New Year hours: New Year's Eve 12pm-1am (food 12-8pm); New Year's Day 12-10pm (food 12-8pm)"
+    "Free Lucky Saint alcohol-free beer in January (sign up for a voucher)",
+    "New Year's Day hours: 12-10pm (food 12-8pm)",
+    "Tub2Pub from 1 Jan: bring empty sweet/biscuit tubs to raise money for Macmillan"
    ],
    "src": "https://camra.org.uk/pubs/131494",
    "lat": 52.2276,
@@ -5835,11 +5917,6 @@
    },
    "pos": "exact",
    "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve menu (book ahead; £5pp deposit)",
-     "kind": "event"
-    },
     {
      "date": "2027-03-17",
      "title": "St Patrick's Day",
@@ -5867,10 +5944,10 @@
    ],
    "offers": [
     "33% off your food bill, 5-31 January, any day (min spend £10; register for Rewards in the Greene King app and opt in)",
-    "Spin to Win in the Greene King app: chance of a free main, pud or pint",
+    "2 mains for £20, Mon-Fri 18-29 January (sign up to their emails by 4 Jan for the voucher)",
     "Weekend brunch menu",
     "Tub2Pub from 1 Jan: bring empty sweet/biscuit tubs to raise money for Macmillan",
-    "New Year hours: New Year's Eve 9am-11:30pm (food until 9pm); New Year's Day 9am-10pm (food until 7pm)"
+    "New Year's Day hours: 9am-10pm (food until 7pm)"
    ],
    "src": "https://www.greeneking.co.uk/pubs/cambridgeshire/robin-hood",
    "lat": 52.183998,
@@ -5912,14 +5989,19 @@
      "day": "Fri",
      "title": "Lunch deal until 5pm (2 courses £12.99 / 3 courses £16.49); bottle of prosecco £12.99 all day",
      "kind": "offer"
+    },
+    {
+     "day": "Thu",
+     "title": "Happiest Hours: £5 drinks incl. a pint of Guinness, Level Head or Birra Moretti, 4-7pm (7 Jan-2 Apr)",
+     "kind": "offer"
+    },
+    {
+     "day": "Fri",
+     "title": "Happiest Hours: £5 drinks incl. a pint of Guinness, Level Head or Birra Moretti, 4-7pm (7 Jan-2 Apr)",
+     "kind": "offer"
     }
    ],
    "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve menu (book ahead; £5 deposit per person)",
-     "kind": "event"
-    },
     {
      "date": "2027-03-17",
      "title": "St Patrick's Day",
@@ -6031,9 +6113,7 @@
    "indie": true,
    "checkSocials": "Website has no listings (only hours and menu)",
    "events": [],
-   "offers": [
-    "Sunday roasts £15-£22 (e.g. turkey £17, lamb shoulder £18)"
-   ]
+   "offers": []
   },
   {
    "id": "rock",
@@ -6077,7 +6157,8 @@
     }
    ],
    "notes": [
-    "Open mic night on alternate Tuesdays"
+    "Open mic night on alternate Tuesdays",
+    "Live bands on some Saturday nights"
    ],
    "src": "https://camra.org.uk/pubs/131268",
    "lat": 52.187519,
@@ -6110,8 +6191,8 @@
    "address": "59 Perne Road",
    "postcode": "CB1 3RX",
    "website": "https://www.thedumplingtree.com",
-   "hours": "Mon–Thu 11:30am–10pm · Fri–Sat 11:30am–10:30pm · Sun 11:30am–9pm",
-   "food": "Yunnan and south-western Chinese: handmade dumplings, small plates. Mon–Thu 11:30am–8:45pm, Fri–Sat to 9:30pm, Sun to 8pm",
+   "hours": "Mon–Thu 12–2:30pm & 5–10pm · Fri–Sat 12–11pm · Sun 12–9pm",
+   "food": "Yunnan and south-western Chinese: handmade dumplings, small plates. Mon–Thu 12–2:30pm & 5–9pm, Fri–Sat 12–9:15pm, Sun 12–8pm",
    "features": [
     "Cocktails",
     "Garden",
@@ -6120,8 +6201,7 @@
    ],
    "offers": [
     "Christmas set menus 16 Nov 2026-10 Jan 2027, from £18.95pp (tables of 4: £20/£25/£30; tables of 6 Mon-Thu: £20/£25/£30; Midweek Express £18.95)",
-    "New Year hours: open 31 Dec until 1am; closed 1 Jan; open from Sat 2 Jan",
-    "New Year's Eve Fortune Fizz: £25.88 per table, includes prosecco on ice on arrival"
+    "New Year hours: closed 1 Jan; open from Sat 2 Jan"
    ],
    "src": "https://camra.org.uk/pubs/131218",
    "lat": 52.189201,
@@ -6137,13 +6217,7 @@
     "src": "https://www.thedumplingtree.com/drinks-menu"
    },
    "indie": true,
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve dinner: festive sharing menu from £20pp (tables of 4 or 6), music till late, open until 1am",
-     "kind": "event"
-    }
-   ],
+   "events": [],
    "weekly": []
   },
   {
@@ -6302,10 +6376,19 @@
      "day": "Mon",
      "title": "Pub quiz",
      "kind": "quiz"
+    },
+    {
+     "day": "Fri",
+     "title": "DJ night, from 10pm",
+     "kind": "club"
+    },
+    {
+     "day": "Sat",
+     "title": "DJ night, from 10pm",
+     "kind": "club"
     }
    ],
    "offers": [
-    "Christmas menu until 31 Dec",
     "New Year hours: 8am-1am every day until 3 Jan",
     "January Sale, 4-14 Jan: includes a pint of Worthington's from 99p (prices vary by pub)"
    ],
@@ -6337,8 +6420,8 @@
    "postcode": "CB4 3AX",
    "website": "https://www.thetivoli.co.uk/",
    "eventsUrl": "https://www.thetivoli.co.uk/whats-on",
-   "hours": "Mon–Thu 12–11pm · Fri 12pm–12am · Sat 10am–12am · Sun 10am–10pm",
-   "food": "Pizzas and burgers: Mon–Thu 12–9pm, Fri 12–10pm, Sat 10am–10pm, Sun 10am–8pm",
+   "hours": "Mon–Thu 11am–11pm · Fri–Sat 11am–12am · Sun 11am–10pm",
+   "food": "Pizzas and burgers: Mon–Thu 12–9pm, Fri–Sat 12–10pm, Sun 12–8pm",
    "features": [
     "Riverside decked terrace",
     "Roof terrace",
@@ -6358,7 +6441,6 @@
     }
    ],
    "offers": [
-    "Christmas Kindness raffle (with Wooden Spoon): every £5 on tickets goes to charity; prizes incl. trips to Rome and Barcelona; draw in January",
     "Six Nations 2027 match-day spots from February (no fixtures listed)"
    ],
    "src": "https://camra.org.uk/pubs/131297",
@@ -6380,13 +6462,7 @@
    },
    "pos": "exact",
    "indie": false,
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "New Year's Eve: Monte Carlo on the Cam, blackjack, roulette, bubbles, bites and live music; mini golf until 11:45pm, then midnight countdown in the Assembly Hall (tickets)",
-     "kind": "event"
-    }
-   ]
+   "events": []
   },
   {
    "id": "station-tavern",
@@ -6419,9 +6495,9 @@
     }
    ],
    "offers": [
-    "Christmas Kindness raffle (with Wooden Spoon), £5 a ticket, drawn in January (proceeds to charity)",
+    "New Year's Day: closed",
     "Six Nations 2027 shown on screens in February (book seats; no fixtures listed)",
-    "Winter Set Menu launching 2027"
+    "Winter Set Menu for January and February (see website)"
    ],
    "src": "https://camra.org.uk/pubs/131413",
    "lat": 52.194679,
@@ -6467,7 +6543,7 @@
     }
    ],
    "offers": [
-    "Christmas 2026 page and Cheese & Wine experiences (see website)"
+    "Cheese and wine tastings for groups of six or more, £20-£25pp"
    ],
    "src": "https://camra.org.uk/pubs/131464",
    "lat": 52.207199,
@@ -6500,7 +6576,7 @@
    ],
    "offers": [
     "Corkage £14 per wine off the shelf; none on wines over £60 except fizz; £7 half-bottles",
-    "New Year hours: 31 Dec 10am-6pm; closed 1 Jan; 2-14 Jan 11am-8pm; closed 10 Jan (staff party)"
+    "New Year hours: closed 1 Jan; 2-14 Jan 11am-8pm; closed 10 Jan (staff party)"
    ],
    "notes": [
     "Pick any bottle off the shop shelves to drink in the bar (corkage applies)"
@@ -6559,7 +6635,7 @@
    "indie": true,
    "offers": [
     "Corkage £12 per wine off the shelf; none on still wines over £60 (fizz still charged); £5 half-bottles; £2 beers and ciders",
-    "New Year hours: 31 Dec 10am-6pm; closed 1 Jan; 2-14 Jan 11am-7pm; closed 10 Jan (staff party)"
+    "New Year hours: closed 1 Jan; 2-14 Jan 11am-7pm; closed 10 Jan (staff party)"
    ],
    "weekly": [],
    "checkSocials": "Events page lists no upcoming events"
@@ -6623,7 +6699,7 @@
     "2 for £20 shop offers (ask staff)",
     "10% off drinking in for NHS staff and local businesses",
     "Corkage £12 per wine off the shelf; none on wines over £50; £2 on beers and ciders",
-    "New Year hours: 31 Dec 10am-6pm; closed 1 Jan; 2-14 Jan 11am-7pm; closed 10 Jan (staff party)"
+    "New Year hours: closed 1 Jan; 2-14 Jan 11am-7pm; closed 10 Jan (staff party)"
    ],
    "notes": [
     "The shop opens from 11am (Sat 10am)"
@@ -6729,7 +6805,7 @@
    "postcode": "CB5 8AQ",
    "website": "https://byronsbear.co.uk/",
    "hours": "Mon–Thu 12–11pm · Fri–Sat 12pm–12am · Sun 12–11pm",
-   "food": "Burgers, pub classics, sandwiches and Sunday roasts, 12–9pm daily; pizzas from the Bear Hatch outside",
+   "food": "Burgers, pub classics, sandwiches and Sunday roasts, 12–9pm daily; pizzas from the Bear Hatch outside (back in April 2027)",
    "features": [
     "Riverside",
     "Large patio garden",
@@ -6751,18 +6827,83 @@
    ],
    "events": [
     {
-     "date": "2026-12-31",
-     "title": "Masquerade New Year's Eve party with The Rising Blues Band, 9:30pm till after midnight (free entry)",
-     "kind": "music"
-    },
-    {
      "date": "2027-01-13",
      "title": "Big Fat Quiz of the Year, 8-10pm (£3pp cash, £100 bar tab prize)",
      "kind": "quiz"
     },
     {
      "date": "2027-02-05",
-     "title": "Six Nations 2027: all games shown live, 5 Feb-13 Mar",
+     "title": "Ireland v England (Six Nations rugby), 8:10pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-06",
+     "title": "Scotland v Italy (Six Nations rugby), 2:10pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-06",
+     "title": "France v Wales (Six Nations rugby), 4:40pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "Italy v Ireland (Six Nations rugby), 2:10pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "Scotland v Wales (Six Nations rugby), 4:40pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-14",
+     "title": "England v France (Six Nations rugby), 3:10pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-20",
+     "title": "Wales v Ireland (Six Nations rugby), 2:10pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-20",
+     "title": "England v Italy (Six Nations rugby), 4:40pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-02-21",
+     "title": "France v Scotland (Six Nations rugby), 3:10pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-05",
+     "title": "Scotland v Ireland (Six Nations rugby), 8:10pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-06",
+     "title": "Italy v France (Six Nations rugby), 2:10pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-06",
+     "title": "Wales v England (Six Nations rugby), 4:40pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "Italy v Wales (Six Nations rugby), 2:10pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "England v Scotland (Six Nations rugby), 4:40pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "Ireland v France (Six Nations rugby), 8:10pm",
      "kind": "sport"
     }
    ],
@@ -6782,7 +6923,7 @@
    },
    "indie": true,
    "offers": [
-    "New Year hours: NYE 12pm-1am, New Year's Day 12-5:30pm"
+    "New Year's Day hours: 12-5:30pm"
    ]
   },
   {
@@ -6796,7 +6937,7 @@
    "address": "37 St Andrew's Street",
    "postcode": "CB2 3AR",
    "website": "https://www.thecastlebarcambridge.com/",
-   "hours": "Mon–Wed 12pm–12am · Thu 12pm–2am · Fri–Sat 12pm–3am · Sun 12pm–12am",
+   "hours": "Fri 5pm–3am · Sat 2pm–3am (closed Sun–Thu)",
    "food": null,
    "features": [
     "Late-night music bar",
@@ -6916,8 +7057,7 @@
     "Monthly craft beer tap takeovers"
    ],
    "offers": [
-    "Christmas Kindness raffle, £5 a ticket, drawn in January",
-    "New Year hours: New Year's Eve 12-10.45pm, New Year's Day 12-9pm",
+    "New Year's Day hours: 12-9pm",
     "Six Nations 2027 (February)"
    ],
    "src": "https://camra.org.uk/pubs/131420",
@@ -6947,8 +7087,8 @@
    "address": "20 Mill End Road, Cherry Hinton",
    "postcode": "CB1 9JP",
    "website": "http://www.theredlioncherryhinton.co.uk",
-   "hours": "Mon–Wed 12–11pm · Thu 11am–11pm · Fri–Sat 11am–11:30pm · Sun 11am–10:30pm",
-   "food": "Greene King pub menu: Mon–Thu 12–3pm and 5–9pm, Fri–Sat 12–9pm, Sun 12–4pm",
+   "hours": "Mon–Thu 11am–11pm · Fri–Sat 11am–11:30pm · Sun 11am–10:30pm",
+   "food": "Greene King pub menu: Mon–Thu 12–3pm and 5–8:30pm, Fri–Sun 12–8:30pm",
    "features": [
     "16th-century village pub",
     "Large, partly covered garden",
@@ -7051,6 +7191,71 @@
      "date": "2027-01-03",
      "title": "PDC World Darts Championship final, 8pm (Sky Sports 1)",
      "kind": "sport"
+    },
+    {
+     "date": "2027-01-04",
+     "title": "South Africa v England (cricket), 8:30am (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-05",
+     "title": "South Africa v England (cricket), 8:30am (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-05",
+     "title": "Arsenal v Brentford, 7:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-05",
+     "title": "Brighton v Bournemouth, 7:30pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-05",
+     "title": "Everton v Aston Villa, 7:30pm (Sky Sports 3)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-05",
+     "title": "Nottingham Forest v Hull City, 7:30pm (Sky Sports 4)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-05",
+     "title": "Sunderland v Liverpool, 8:15pm (Sky Sports 2)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-06",
+     "title": "South Africa v England (cricket), 8:30am (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-06",
+     "title": "Crystal Palace v Chelsea, 7:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-06",
+     "title": "Fulham v Tottenham, 7:30pm (Sky Sports 3)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-06",
+     "title": "Ipswich v Coventry, 7:30pm (Sky Sports Plus)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-06",
+     "title": "Leeds v Manchester City, 8:15pm (Sky Sports 2)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-07",
+     "title": "South Africa v England (cricket), 8:30am (Sky Sports 1)",
+     "kind": "sport"
     }
    ],
    "offers": [
@@ -7089,7 +7294,7 @@
    ],
    "offers": [
     "Free glass of champagne when you register (Rewards)",
-    "New Year hours: NYE 11am-1am, New Year's Day 11am-10:30pm"
+    "New Year's Day hours: 11am-10:30pm"
    ],
    "src": "https://camra.org.uk/pubs/131504",
    "lat": 52.176556,
@@ -7106,32 +7311,32 @@
    "weekly": [
     {
      "day": "Mon",
-     "title": "2 for £16 cocktails, all day (not 17–31 Dec)",
+     "title": "2 for £16 cocktails or 2 for £8 alcohol-free cocktails, all day",
      "kind": "offer"
     },
     {
      "day": "Tue",
-     "title": "2 for £16 cocktails, all day (not 17–31 Dec)",
+     "title": "2 for £16 cocktails or 2 for £8 alcohol-free cocktails, all day",
      "kind": "offer"
     },
     {
      "day": "Wed",
-     "title": "2 for £16 cocktails, all day (not 17–31 Dec)",
+     "title": "2 for £16 cocktails or 2 for £8 alcohol-free cocktails, all day",
      "kind": "offer"
     },
     {
      "day": "Thu",
-     "title": "2 for £16 cocktails, all day (not 17–31 Dec)",
+     "title": "2 for £16 cocktails or 2 for £8 alcohol-free cocktails, all day",
      "kind": "offer"
     },
     {
      "day": "Fri",
-     "title": "2 for £16 cocktails, all day (not 17–31 Dec)",
+     "title": "2 for £16 cocktails or 2 for £8 alcohol-free cocktails, all day",
      "kind": "offer"
     },
     {
      "day": "Fri",
-     "title": "Sparkling Fridays: 30% off selected champagne and sparkling wine via the Rewards app (not 18–25 Dec)",
+     "title": "Sparkling Fridays: 30% off selected champagne and sparkling wine via the Rewards app",
      "kind": "offer"
     }
    ],
@@ -7153,11 +7358,6 @@
     "Real ales"
    ],
    "events": [
-    {
-     "date": "2026-12-31",
-     "title": "Hudson's New Year's Eve Party, 7:30pm-1am (£10, sold out)",
-     "kind": "event"
-    },
     {
      "date": "2027-01-06",
      "title": "Hudson's Quiz Night, 7-9:30pm",
@@ -7198,8 +7398,8 @@
    "address": "22 Church Lane, Trumpington",
    "postcode": "CB2 9LA",
    "website": "http://www.lordbyroninn.co.uk",
-   "hours": "Mon 4–11pm · Tue–Sat 12–11pm · Sun 12–10:30pm",
-   "food": "Mon–Fri 4–9pm, Sat 12–9pm, Sun 12–5pm",
+   "hours": "Mon–Sat 12–11pm · Sun 12–9:45pm",
+   "food": "Mon–Sat 12–9:45pm, Sun 12–9pm",
    "features": [
     "17th-century inn",
     "Big garden with play area",
@@ -7232,7 +7432,10 @@
     "sport": false
    },
    "checkSocials": "Website could not be read (503)",
-   "events": []
+   "events": [],
+   "notes": [
+    "Now called the Meadow Lark (Heartwood Inns): reopened 1 December 2026 after a refurbishment; check the quiz and deals are still running"
+   ]
   },
   {
    "id": "red-lion-grantchester",
@@ -7244,7 +7447,7 @@
    "postcode": "CB3 9NF",
    "website": "https://www.redliongrantchester.co.uk",
    "hours": "Mon–Fri 12–10pm · Sat 11am–11pm · Sun 11am–10pm",
-   "food": "Gastropub menu with local, seasonal produce: Mon–Sat 12–9pm, Sun 12–8pm",
+   "food": "Gastropub menu with local, seasonal produce: Mon–Thu 12–8pm, Fri–Sat 12–9pm, Sun 12–7pm",
    "features": [
     "Thatched village pub",
     "Rear patio garden",
@@ -7308,11 +7511,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-31",
-     "title": "Before the Bells: candlelit NYE dinner (last reservations 8pm), drinks until 11pm",
-     "kind": "event"
-    },
-    {
      "date": "2027-01-01",
      "title": "New Year's Day lunch (booking advised)",
      "kind": "event"
@@ -7336,7 +7534,8 @@
    "indie": false,
    "group": "Star Pubs (Heineken)",
    "offers": [
-    "Party/group bookings: £10pp non-refundable deposit"
+    "Party/group bookings: £10pp non-refundable deposit",
+    "Monthly pub quiz mentioned (no date)"
    ],
    "weekly": [
     {
@@ -7344,7 +7543,8 @@
      "title": "Sunday lunch (kitchen open until 8pm)",
      "kind": "offer"
     }
-   ]
+   ],
+   "checkSocials": "Website could not be read (502)"
   },
   {
    "id": "rupert-brooke",
@@ -7356,7 +7556,7 @@
    "address": "2 Broadway, Grantchester",
    "postcode": "CB3 9NQ",
    "website": "http://www.therupertbrooke.com",
-   "hours": "Mon 12–10:30pm · Thu 12–10:30pm · Fri–Sat 12–11pm · Sun 12–9pm",
+   "hours": "Mon 12–10:30pm · Wed–Thu 12–10:30pm · Fri–Sat 12–11pm · Sun 12–9pm",
    "food": "Seasonal local menu: Mon and Thu–Sat 12–9pm, Sun 12–7pm",
    "features": [
     "Dining pub",
@@ -7365,7 +7565,7 @@
    ],
    "offers": [],
    "notes": [
-    "Closed Tuesdays and Wednesdays"
+    "Closed Tuesdays"
    ],
    "src": "https://camra.org.uk/pubs/131274",
    "lat": 52.181156,
@@ -7402,15 +7602,15 @@
    "address": "57 Broadway, Grantchester",
    "postcode": "CB3 9NQ",
    "website": "http://www.blueballgrantchester.co.uk",
-   "hours": "Wed–Sat 12–10pm · Sun 12–7pm",
-   "food": "Soup, sandwiches and home-cooked meals: Wed–Fri 12–2:30pm and 5–8:30pm, Sat 12–8:30pm, Sun 12–4pm",
+   "hours": "Tue–Sat 12–10pm · Sun 12–9pm",
+   "food": "Soup, sandwiches and home-cooked meals: Tue–Fri 12–2:30pm and 5–8:30pm, Sat 12–8:30pm, Sun 12–5pm",
    "features": [
     "Historic two-bar village pub",
     "Walled garden",
     "Four hand pumps"
    ],
    "notes": [
-    "Closed Mondays and Tuesdays"
+    "Closed Mondays"
    ],
    "src": "https://camra.org.uk/pubs/131357",
    "lat": 52.1833,
@@ -7430,7 +7630,11 @@
    "checkSocials": "Website could not be read (404)",
    "indie": true,
    "events": [],
-   "weekly": []
+   "weekly": [],
+   "guinness": {
+    "note": "Guinness is on tap, according to CAMRA",
+    "src": "https://camra.org.uk/pubs/131357"
+   }
   },
   {
    "id": "ship",
@@ -7456,6 +7660,16 @@
     },
     {
      "date": "2027-01-01",
+     "title": "PDC World Darts Championship, 7pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-01",
+     "title": "Gloucester v Bristol Bears (rugby), 7:45pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-01",
      "title": "Leeds v Everton, 8pm (Sky Sports 1)",
      "kind": "sport"
     },
@@ -7466,7 +7680,37 @@
     },
     {
      "date": "2027-01-02",
+     "title": "Dundee v Dundee United, 12:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "Saracens v Bath (rugby), 3:05pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
      "title": "Bournemouth v Aston Villa, 5:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "Leicester Tigers v Exeter Chiefs (rugby), 5:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "PDC World Darts Championship semi-finals, 7:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "South Africa v England (cricket), 8:30am",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "Rangers v Celtic, 12pm",
      "kind": "sport"
     },
     {
@@ -7477,6 +7721,21 @@
     {
      "date": "2027-01-03",
      "title": "Manchester City v Tottenham, 4:30pm (Sky Sports 1)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "PDC World Darts Championship final, 8pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-04",
+     "title": "South Africa v England (cricket), 8:30am",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-05",
+     "title": "South Africa v England (cricket), 8:30am",
      "kind": "sport"
     },
     {
@@ -7506,6 +7765,11 @@
     },
     {
      "date": "2027-01-06",
+     "title": "South Africa v England (cricket), 8:30am",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-06",
      "title": "Crystal Palace v Chelsea, 7:30pm (Sky Sports 1)",
      "kind": "sport"
     },
@@ -7522,6 +7786,11 @@
     {
      "date": "2027-01-06",
      "title": "Leeds v Manchester City, 8:15pm (Sky Sports 2)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-07",
+     "title": "South Africa v England (cricket), 8:30am",
      "kind": "sport"
     }
    ],
@@ -7627,18 +7896,12 @@
    "postcode": "CB4 1XG",
    "website": null,
    "hours": "Mon–Fri 12–11pm · Sat–Sun 10am–11pm",
-   "food": "Great-value food and lots of offers. Mon–Fri 12–10pm, Sat–Sun 10am–10pm",
+   "food": "Southern USA smokehouse menu. Mon–Fri 12–10pm, Sat–Sun 10am–10pm",
    "features": [
     "Family pub",
     "Garden with play area"
    ],
-   "weekly": [
-    {
-     "day": "Thu",
-     "title": "Bingo",
-     "kind": "event"
-    }
-   ],
+   "weekly": [],
    "src": "https://camra.org.uk/pubs/131220",
    "lat": 52.222698,
    "lng": 0.136568,
@@ -7751,6 +8014,51 @@
      "date": "2027-01-01",
      "title": "Leeds v Everton, 8pm",
      "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "Brighton v Manchester United, 12:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "Bournemouth v Aston Villa, 5:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "PDC World Darts Championship, 7:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "PDC World Darts Championship (pub's site says 12:30pm)",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "Chelsea v Newcastle, 2pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-03",
+     "title": "Manchester City v Tottenham, 4:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-05",
+     "title": "Arsenal v Brentford, 7:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-05",
+     "title": "Brighton v Bournemouth, 7:30pm",
+     "kind": "sport"
+    },
+    {
+     "date": "2027-01-05",
+     "title": "Everton v Aston Villa, 7:30pm",
+     "kind": "sport"
     }
    ],
    "src": "https://camra.org.uk/pubs/131278",
@@ -7801,7 +8109,13 @@
     "note": "Single-level bar; ring ahead for the ramp at busy times"
    },
    "indie": false,
-   "weekly": [],
+   "weekly": [
+    {
+     "day": "Fri",
+     "title": "Live music",
+     "kind": "music"
+    }
+   ],
    "checkSocials": "Website has no listings (events page loads dynamically, nothing readable)",
    "events": [],
    "offers": []
@@ -7815,7 +8129,7 @@
    "address": "5 Water Street, Chesterton",
    "postcode": "CB4 1NZ",
    "website": "http://greendragoncambridge.co.uk",
-   "hours": "Tue–Wed 4–10pm · Thu 4–11pm · Fri–Sat 12–11pm · Sun 12–6pm",
+   "hours": "Tue–Thu 3–10pm · Fri–Sat 11am–10pm · Sun 11am–6pm",
    "food": "Lebanese street food by Shawarma: Tue–Thu 4–8:30pm, Fri–Sat 12–9pm, Sun 12–5pm",
    "features": [
     "One of Cambridge's oldest pubs",
@@ -7989,8 +8303,8 @@
    "address": "231 Newmarket Road",
    "postcode": "CB5 8JE",
    "website": "https://thecornerhousepub.co/",
-   "hours": "Mon–Thu 3–10pm · Fri–Sat 12–11pm · Sun 12–10pm",
-   "food": "Mostly Nepalese food plus pub classics: Mon–Thu 3–10pm, Fri 12–3pm and 5–10pm, Sat 12–11pm, Sun 12–9pm",
+   "hours": "Mon–Thu 3–10pm · Fri 3–11pm · Sat 12–11pm · Sun 12–10pm",
+   "food": "Mostly Nepalese food plus pub classics: Mon–Fri 3–10pm, Sat 12–11pm, Sun 12–9pm",
    "features": [
     "1930s pub",
     "Covered and open garden",
@@ -8151,6 +8465,16 @@
      "date": "2027-01-31",
      "title": "Live music (last Sunday of the month)",
      "kind": "music"
+    },
+    {
+     "date": "2027-02-26",
+     "title": "Karaoke (fourth Friday of the month)",
+     "kind": "event"
+    },
+    {
+     "date": "2027-02-28",
+     "title": "Live music (last Sunday of the month)",
+     "kind": "music"
     }
    ]
   },
@@ -8219,7 +8543,7 @@
    "weekly": [
     {
      "day": "Mon",
-     "title": "2 for £16 cocktails, all day (not 17-31 Dec)",
+     "title": "2 for £16 cocktails, all day",
      "kind": "offer"
     },
     {
@@ -8229,7 +8553,7 @@
     },
     {
      "day": "Tue",
-     "title": "2 for £16 cocktails, all day (not 17-31 Dec)",
+     "title": "2 for £16 cocktails, all day",
      "kind": "offer"
     },
     {
@@ -8239,7 +8563,7 @@
     },
     {
      "day": "Wed",
-     "title": "2 for £16 cocktails, all day (not 17-31 Dec)",
+     "title": "2 for £16 cocktails, all day",
      "kind": "offer"
     },
     {
@@ -8249,7 +8573,7 @@
     },
     {
      "day": "Thu",
-     "title": "2 for £16 cocktails, all day (not 17-31 Dec)",
+     "title": "2 for £16 cocktails, all day",
      "kind": "offer"
     },
     {
@@ -8259,7 +8583,7 @@
     },
     {
      "day": "Fri",
-     "title": "2 for £16 cocktails, all day (not 17-31 Dec)",
+     "title": "2 for £16 cocktails, all day",
      "kind": "offer"
     },
     {
@@ -8269,13 +8593,13 @@
     },
     {
      "day": "Fri",
-     "title": "Sparkling Fridays: 30% off selected champagne and sparkling wine for Rewards app members (not 18 or 25 Dec)",
+     "title": "Sparkling Fridays: 30% off selected champagne and sparkling wine for Rewards app members",
      "kind": "offer"
     }
    ],
    "offers": [
     "Free glass of champagne when you register for Rewards",
-    "New Year hours: NYE 11am-1am, New Year's Day 11am-10:30pm",
+    "New Year's Day hours: 11am-10:30pm",
     "3 small plates and a bottle of wine for £35 (selected wines)"
    ],
    "src": "https://camra.org.uk/pubs/131238",
@@ -8648,14 +8972,34 @@
      "kind": "classical"
     },
     {
+     "date": "2027-01-10",
+     "title": "Choral Eucharist with Holy Baptism, 10am; Choral Evensong, 4pm",
+     "kind": "classical"
+    },
+    {
      "date": "2027-01-17",
      "title": "Evensong, 4pm: choristers sing Britten's A Ceremony of Carols",
+     "kind": "classical"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "Choral Mattins, 11:30am: Parish Choir sings Stanford and Harris",
      "kind": "classical"
     },
     {
      "date": "2027-01-24",
      "title": "Shared service of word, worship and silence, 3pm",
      "kind": "event"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "University Sermon, 11:30am: Revd Canon Jamie Hawkey",
+     "kind": "event"
+    },
+    {
+     "date": "2027-01-27",
+     "title": "Choral Compline, 8pm: Youth Choir",
+     "kind": "classical"
     },
     {
      "date": "2027-01-31",
@@ -8666,6 +9010,36 @@
      "date": "2027-01-31",
      "title": "Candlemas candlelit service, 4pm, processing to Michaelhouse",
      "kind": "event"
+    },
+    {
+     "date": "2027-02-12",
+     "title": "Organ Meditation for Lent, 1pm (free, retiring collection)",
+     "kind": "classical"
+    },
+    {
+     "date": "2027-02-19",
+     "title": "Organ Meditation for Lent, 1pm (free, retiring collection)",
+     "kind": "classical"
+    },
+    {
+     "date": "2027-02-26",
+     "title": "Organ Meditation for Lent, 1pm (free, retiring collection)",
+     "kind": "classical"
+    },
+    {
+     "date": "2027-03-05",
+     "title": "Organ Meditation for Lent, 1pm (free, retiring collection)",
+     "kind": "classical"
+    },
+    {
+     "date": "2027-03-12",
+     "title": "Organ Meditation for Lent, 1pm (free, retiring collection)",
+     "kind": "classical"
+    },
+    {
+     "date": "2027-03-19",
+     "title": "Organ Meditation for Lent, 1pm (free, retiring collection)",
+     "kind": "classical"
     }
    ],
    "weekly": [
@@ -8738,6 +9112,11 @@
      "kind": "event"
     },
     {
+     "date": "2027-01-21",
+     "title": "Friends Event: curator-led tour of the Linklaters Collection, 6-7:30pm (sold out)",
+     "kind": "event"
+    },
+    {
      "date": "2027-01-27",
      "title": "In Conversation: Sunil Gupta and Hal Fischer, 7-8:15pm",
      "kind": "event"
@@ -8755,6 +9134,21 @@
     {
      "date": "2027-01-31",
      "title": "Studio Sunday: Relaxed Session, 12-1pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-01-31",
+     "title": "Friends-only Hours, 11am-12pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-02-02",
+     "title": "Friends Event: visit to The Brown Collection, 5-7pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-02-04",
+     "title": "The Cave: preview screening and in-conversation, 6-8pm (at King's College)",
      "kind": "event"
     },
     {
@@ -8805,6 +9199,21 @@
     {
      "date": "2027-02-28",
      "title": "Studio Sunday, 1-4pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-02-28",
+     "title": "Friends-only Hours, 11am-12pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-03-01",
+     "title": "Friends Event: studio visit, Sunil Gupta, 3:30-5pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-03-01",
+     "title": "Friends Event: London studio visit, Sir Frank Bowling, 6-7:30pm (sold out)",
      "kind": "event"
     },
     {
@@ -8863,6 +9272,11 @@
      "kind": "event"
     },
     {
+     "date": "2027-03-28",
+     "title": "Friends-only Hours, 11am-12pm",
+     "kind": "event"
+    },
+    {
      "date": "2027-04-02",
      "title": "Lunchtime Lecture: Beach Life: Christopher Wood's Bathers, 1925-26, 1pm",
      "kind": "event"
@@ -8916,6 +9330,16 @@
      "date": "2027-06-03",
      "title": "The Michael Harrison Memorial Concert - New Music: Adam Swayne, 8pm",
      "kind": "classical"
+    },
+    {
+     "date": "2027-06-11",
+     "title": "Lunchtime Lecture: Christopher Wood with Ben and Winifred Nicholson: an artistic friendship, 1pm",
+     "kind": "event"
+    },
+    {
+     "date": "2027-07-13",
+     "title": "Teacher's Evening, 5-7:30pm",
+     "kind": "event"
     }
    ],
    "notes": [
@@ -8925,7 +9349,9 @@
    "weekly": [],
    "offers": [
     "Exhibition: Sunil Gupta: Life with a Camera, 1970 - Now (until 31 Jan 2027)",
-    "Exhibition: Christopher Wood: in love (opens 12 Feb 2027)",
+    "Exhibition: Christopher Wood: in love (13 Feb-27 Jun 2027)",
+    "Exhibition: Mona Hatoum: So much I want to say (10 Jul-24 Oct 2027)",
+    "Exhibition: Joan Miró: Theatre of Dreams (13 Nov 2027-12 Mar 2028)",
     "Closed 1 January; house closed Tue 12 Jan 2027"
    ]
   },
